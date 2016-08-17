@@ -9,7 +9,7 @@ ______________________
 
   Este documento elencará todos os tipos de comunicação utilziados durante o projeto, qualquer mensagem trocada em um dos meios de comunicação aqui declarados como oficiais, são automaticamentes consideraas lidas.
 
-  ### Slack
+### Slack
 
   Slack será a principal ferramenta de comunicação do projeto, será usada por todos de acordo com a seguinte organização:
 
