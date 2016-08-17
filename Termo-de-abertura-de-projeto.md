@@ -3,7 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |16/08/2016|0.1|Criação do documento e tópico 7|Luis Henrique|
-|17/08/2016|0.2|Adicionando dados faltantes no tópico 7, tópico 5|Luis Henrique|
+|17/08/2016|0.2|Melhorando tabela do tópico 7, tópico 5|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
