@@ -35,7 +35,7 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 |João Gabriel|MDS|Joao.saliba2@gmail.com|joaosaliba|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 
 #### 7.2 Descrição dos pápeis
-|Pápel|Responsabilidade|
+|Papel|Responsabilidade|
 |----|------|
 |Analista de Requisitos|Manter, elicitar e controlar os requisitos do projeto.|
 |Arquiteto de Software|Desenvolver a arquitetura do sistema, seguindo os padrões para melhor desenvolvimento e manutenção.|
