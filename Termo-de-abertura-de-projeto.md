@@ -3,6 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |16/08/2016|0.1|Criação do documento e tópico 7|Luis Henrique|
+|17/08/2016|0.2|Adicionando dados faltantes no tópico 7|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
@@ -23,15 +24,19 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 #### 7.1 Membros
 |Integrante|Disciplina|E-mail|Github|Papel ou papéis|
 |----|------|---------|-------|-------------|
-|Luis Henrique|GPP|luishng123@gmail.com|luishng|Analista de Requisitos, Gerente de Projeto|
-|Vinicius Bandeira|GPP|bandeiravinicius0@gmail.com|viniciusbandeira|Analista de Requisitos, Gerente de Projeto|
-|Thiago Ramires|GPP|thiagor.kairala@gmail.com|thiagokairala|Analista de Requisitos, Gerente de Projeto|
 |Laércio Silva|GPP|laerciossjr@gmail.com|laercios|Analista de Requisitos, Gerente de Projeto|
-|Ulysses Bernard|MDS||ulyssesBML|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
-|Iago Vasconcelos|MDS|IagoVC_2012@hotmail.com|IagoCarvalho|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
-|João Gabriel|MDS|Joao.saliba2@gmail.com|joaosaliba|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
+|Luis Henrique|GPP|luishng123@gmail.com|luishng|Analista de Requisitos, Gerente de Projeto|
+|Thiago Ramires|GPP|thiagor.kairala@gmail.com|thiagokairala|Analista de Requisitos, Gerente de Projeto|
+|Vinicius Bandeira|GPP|bandeiravinicius0@gmail.com|viniciusbandeira|Analista de Requisitos, Gerente de Projeto|
 |Caio Gabriel|MDS|caiohgabriel@gmail.com|CaioGabrielAraujo|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
-|Fernando Ribeiro|MDS||fernand0aguilar|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
+|Iago Vasconcelos|MDS|IagoVC_2012@hotmail.com|IagoCarvalho|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
+|Ulysses Bernard|MDS|Ulysses3353@gmail.com|ulyssesBML|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
+|João Gabriel|MDS|Joao.saliba2@gmail.com|joaosaliba|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
+
+
+
+
+|Fernando Ribeiro|MDS|Fernando@aguilar.net.br|fernand0aguilar|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 
 #### 7.2 Descrição dos pápeis
 |Pápel|Responsabilidade|
