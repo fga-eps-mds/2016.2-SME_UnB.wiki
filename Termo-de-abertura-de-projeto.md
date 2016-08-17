@@ -6,13 +6,19 @@
 ----
 
 ### 1. Introdução e justificativa
+
 ### 2. Objetivos do Projeto
+
 ### 3. Escopo do projeto
+
 ### 4. Projetos semelhantes
+
 ### 5. Cronograma de marcos
+
 ### 6. Orçamento sumarizado
+
 ### 7. Equipe básica
-A equipe é composta por duas subequipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders, que são o cliente, a professora das disciplinas e o monitor do grupo, denominado coach.
+A equipe é composta por duas subequipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders.
 
 #### 7.1 Membros
 |Integrante|Disciplina|E-mail|Github|Papel ou papéis|
@@ -37,7 +43,9 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 |Testador|Desenvolver e manter testes para o sistema, seguindo especificações estabelecidas.|
 
 ### 8. Influência dos stakeholders
+
 ### 9. Premissas
+
 ### 10. Gerente do projeto
 
 ---
