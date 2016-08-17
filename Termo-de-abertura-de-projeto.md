@@ -32,17 +32,64 @@ Esse cronograma mostra as principais datas do projeto.
 A equipe é composta por duas subequipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders.
 
 #### 7.1 Membros
-|Integrante|Disciplina|E-mail|Github|Papel ou papéis|
-|----|------|---------|-------|-------------|
-|Laércio Silva|GPP|laerciossjr@gmail.com|laercios|Analista de Requisitos, Gerente de Projeto|
-|Luis Henrique|GPP|luishng123@gmail.com|luishng|Analista de Requisitos, Gerente de Projeto|
-|Thiago Ramires|GPP|thiagor.kairala@gmail.com|thiagokairala|Analista de Requisitos, Gerente de Projeto|
-|Vinicius Bandeira|GPP|bandeiravinicius0@gmail.com|viniciusbandeira|Analista de Requisitos, Gerente de Projeto|
-|Caio Gabriel|MDS|caiohgabriel@gmail.com|CaioGabrielAraujo|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
-|Fernando Ribeiro|MDS|Fernando@aguilar.net.br|fernand0aguilar|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
-|Iago Vasconcelos|MDS|IagoVC_2012@hotmail.com|IagoCarvalho|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
-|Ulysses Bernard|MDS|Ulysses3353@gmail.com|ulyssesBML|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
-|João Gabriel|MDS|Joao.saliba2@gmail.com|joaosaliba|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
+<table class="tg">
+  <tr>
+    <th class="tg-yw4l">Integrante</th>
+    <th class="tg-yw4l">Disciplina</th>
+    <th class="tg-yw4l">E-mail</th>
+    <th class="tg-yw4l">Github</th>
+    <th class="tg-yw4l">Papel ou papéis</th>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Laércio Silva</td>
+    <td class="tg-yw4l" rowspan="4">GPP</td>
+    <td class="tg-yw4l">laerciossjr@gmail.com</td>
+    <td class="tg-yw4l">laercios</td>
+    <td class="tg-yw4l" rowspan="4">Analista de Requisitos, Gerente de Projeto</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Luis Henrique</td>
+    <td class="tg-yw4l">luishng123@gmail.com</td>
+    <td class="tg-yw4l">luishng</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Thiago Ramires</td>
+    <td class="tg-yw4l">thiagor.kairala@gmail.com</td>
+    <td class="tg-yw4l">thiagokairala</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Vinicius Bandeira</td>
+    <td class="tg-yw4l">bandeiravinicius0@gmail.com</td>
+    <td class="tg-yw4l">viniciusbandeira</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Caio Gabriel</td>
+    <td class="tg-yw4l" rowspan="5">MDS</td>
+    <td class="tg-yw4l">caiohgabriel@gmail.com</td>
+    <td class="tg-yw4l">CaioGabrielAraujo</td>
+    <td class="tg-yw4l" rowspan="5">Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Fernando Ribeiro</td>
+    <td class="tg-yw4l">Fernando@aguilar.net.br</td>
+    <td class="tg-yw4l">fernand0aguilar</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Iago Vasconcelos</td>
+    <td class="tg-yw4l">IagoVC_2012@hotmail.com</td>
+    <td class="tg-yw4l">IagoCarvalho</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Ulysses Bernard</td>
+    <td class="tg-yw4l">Ulysses3353@gmail.com</td>
+    <td class="tg-yw4l">ulyssesBML</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">João Gabriel</td>
+    <td class="tg-yw4l">Joao.saliba2@gmail.com</td>
+    <td class="tg-yw4l">joaosaliba</td>
+  </tr>
+</table>
 
 #### 7.2 Descrição dos pápeis
 |Papel|Responsabilidade|
