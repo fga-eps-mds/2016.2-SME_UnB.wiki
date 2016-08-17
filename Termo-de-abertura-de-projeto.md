@@ -75,6 +75,11 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
     <td class="tg-yw4l">fernand0aguilar</td>
   </tr>
   <tr>
+    <td class="tg-yw4l">João Gabriel</td>
+    <td class="tg-yw4l">Joao.saliba2@gmail.com</td>
+    <td class="tg-yw4l">joaosaliba</td>
+  </tr>
+  <tr>
     <td class="tg-yw4l">Iago Vasconcelos</td>
     <td class="tg-yw4l">IagoVC_2012@hotmail.com</td>
     <td class="tg-yw4l">IagoCarvalho</td>
@@ -83,11 +88,6 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
     <td class="tg-yw4l">Ulysses Bernard</td>
     <td class="tg-yw4l">Ulysses3353@gmail.com</td>
     <td class="tg-yw4l">ulyssesBML</td>
-  </tr>
-  <tr>
-    <td class="tg-yw4l">João Gabriel</td>
-    <td class="tg-yw4l">Joao.saliba2@gmail.com</td>
-    <td class="tg-yw4l">joaosaliba</td>
   </tr>
 </table>
 
