@@ -30,7 +30,7 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 |Ulysses Bernard|MDS||ulyssesBML|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 |Iago Vasconcelos|MDS|IagoVC_2012@hotmail.com|IagoCarvalho|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 |João Gabriel|MDS|Joao.saliba2@gmail.com|joaosaliba|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
-|Caio Gabriel|MDS||CaioGabrielAraujo|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
+|Caio Gabriel|MDS|caiohgabriel@gmail.com|CaioGabrielAraujo|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 |Fernando Ribeiro|MDS||fernand0aguilar|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 
 #### 7.2 Descrição dos pápeis
