@@ -29,14 +29,10 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 |Thiago Ramires|GPP|thiagor.kairala@gmail.com|thiagokairala|Analista de Requisitos, Gerente de Projeto|
 |Vinicius Bandeira|GPP|bandeiravinicius0@gmail.com|viniciusbandeira|Analista de Requisitos, Gerente de Projeto|
 |Caio Gabriel|MDS|caiohgabriel@gmail.com|CaioGabrielAraujo|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
+|Fernando Ribeiro|MDS|Fernando@aguilar.net.br|fernand0aguilar|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 |Iago Vasconcelos|MDS|IagoVC_2012@hotmail.com|IagoCarvalho|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 |Ulysses Bernard|MDS|Ulysses3353@gmail.com|ulyssesBML|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 |João Gabriel|MDS|Joao.saliba2@gmail.com|joaosaliba|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
-
-
-
-
-|Fernando Ribeiro|MDS|Fernando@aguilar.net.br|fernand0aguilar|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 
 #### 7.2 Descrição dos pápeis
 |Pápel|Responsabilidade|
