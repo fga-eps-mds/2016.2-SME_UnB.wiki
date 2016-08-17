@@ -26,7 +26,7 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 |Luis Henrique|GPP|luishng123@gmail.com|luishng|Analista de Requisitos, Gerente de Projeto|
 |Vinicius Bandeira|GPP||viniciusbandeira|Analista de Requisitos, Gerente de Projeto|
 |Thiago Ramires|GPP|thiagor.kairala@gmail.com|thiagokairala|Analista de Requisitos, Gerente de Projeto|
-|Laércio Silva|GPP||laercios|Analista de Requisitos, Gerente de Projeto|
+|Laércio Silva|GPP|laerciossjr@gmail.com|laercios|Analista de Requisitos, Gerente de Projeto|
 |Ulysses Bernard|MDS||ulyssesBML|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 |Iago Vasconcelos|MDS|IagoVC_2012@hotmail.com|IagoCarvalho|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
 |João Gabriel|MDS|Joao.saliba2@gmail.com|joaosaliba|Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador|
