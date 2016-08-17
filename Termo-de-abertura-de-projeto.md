@@ -3,7 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |16/08/2016|0.1|Criação do documento e tópico 7|Luis Henrique|
-|17/08/2016|0.2|Melhorando tabela do tópico 7, tópico 5|Luis Henrique|
+|17/08/2016|0.2|Melhorando tabela do tópico 7, tópico 5, tópico 10|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
@@ -105,5 +105,6 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 ### 9. Premissas
 
 ### 10. Gerente do projeto
+Os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(**GPP**), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento quanto os próprios gestores.
 
 ---
