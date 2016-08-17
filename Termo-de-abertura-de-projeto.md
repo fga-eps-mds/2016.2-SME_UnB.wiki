@@ -3,7 +3,7 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |16/08/2016|0.1|Criação do documento e tópico 7|Luis Henrique|
-|17/08/2016|0.2|Adicionando dados faltantes no tópico 7|Luis Henrique|
+|17/08/2016|0.2|Adicionando dados faltantes no tópico 7, tópico 5|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
@@ -15,6 +15,16 @@
 ### 4. Projetos semelhantes
 
 ### 5. Cronograma de marcos
+Esse cronograma mostra as principais datas do projeto.
+
+* Marco 1: 16-17/08/2016
+  * Definição do tema e primeira reunião com o cliente.
+
+* Marco 2: 24-25/09/2016
+  * Entrega da release 1 e fim do desenvolvimento tradicional com o processo unificado.
+
+* Marco 3: 29/11/2016
+  * Entrega da release 2 e fim do desenvolvimento utilizando metodologias ágeis.
 
 ### 6. Orçamento sumarizado
 
