@@ -4,7 +4,7 @@
 |----|------|---------|-------|
 |16/08/2016|0.1|Criação do documento e tópico 7|Luis Henrique|
 |17/08/2016|0.2|Melhorando tabela do tópico 6, tópico 4, tópico 8|Luis Henrique|
-|17/08/2016|0.3|Tópico 1, tópico 2, tópico 3, tópico 5, tópico 7|Luis Henrique|
+|17/08/2016|0.3|Tópico 1, tópico 2, tópico 3, tópico 5(incompleto), tópico 7|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
