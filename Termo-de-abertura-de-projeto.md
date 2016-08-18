@@ -37,7 +37,7 @@ Esse cronograma mostra as principais datas do projeto.
 * Marco 3: 29/11/2016
   * Entrega da release 2 e fim do desenvolvimento utilizando metodologias ágeis.
 
-### 5. Orçamento sumarizado
+### 5. Custo
 De acordo com o [relatório de gestão](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf) de 2015 da **UnB** o custo médio por aluno anual é de R$12.100,00.
 
 ### 6. Equipe básica
