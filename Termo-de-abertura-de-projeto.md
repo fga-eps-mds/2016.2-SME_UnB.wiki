@@ -38,7 +38,7 @@ Esse cronograma mostra as principais datas do projeto.
   * Entrega da release 2 e fim do desenvolvimento utilizando metodologias ágeis.
 
 ### 5. Orçamento sumarizado
-R$ 12,10 mil para o custo médio por aluno na Universidade de Brasília.
+De acordo com o [relatório de gestão](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf) de 2015 da **UnB** o custo médio por aluno é de R$12.100,00.
 
 ### 6. Equipe básica
 A equipe é composta por duas subequipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders.
