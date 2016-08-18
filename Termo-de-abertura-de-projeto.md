@@ -25,9 +25,7 @@ A ideia do projeto surgiu a partir da necessidade da Universidade de Brasília(*
 * Sistema de alarme para eventos indesejados.
 * Monitoramento temporal de transdutores.
 
-### 4. Projetos semelhantes
-
-### 5. Cronograma de marcos
+### 4. Cronograma de marcos
 Esse cronograma mostra as principais datas do projeto.
 
 * Marco 1: 16-17/08/2016
@@ -39,13 +37,13 @@ Esse cronograma mostra as principais datas do projeto.
 * Marco 3: 29/11/2016
   * Entrega da release 2 e fim do desenvolvimento utilizando metodologias ágeis.
 
-### 6. Orçamento sumarizado
+### 5. Orçamento sumarizado
 R$ 12,10 mil para o custo médio por aluno na Universidade de Brasília.
 
-### 7. Equipe básica
+### 6. Equipe básica
 A equipe é composta por duas subequipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders.
 
-#### 7.1 Membros
+#### 6.1 Membros
 <table class="tg">
   <tr>
     <th class="tg-yw4l">Integrante</th>
@@ -105,7 +103,7 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
   </tr>
 </table>
 
-#### 7.2 Descrição dos pápeis
+#### 6.2 Descrição dos pápeis
 |Papel|Responsabilidade|
 |----|------|
 |Analista de Requisitos|Manter, elicitar e controlar os requisitos do projeto.|
@@ -114,7 +112,7 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 |Gerente de Projeto|Controlar, planejar e monitorar o andamento do projeto, levando em consideração o risco e custo.|
 |Testador|Desenvolver e manter testes para o sistema, seguindo especificações estabelecidas.|
 
-### 8. Influência dos stakeholders
+### 7. Influência dos stakeholders
 A influência de pessoas no desenvolvimento do projeto afeta diretamente e indiretamente nos resultados, as pessoas envolvidas possuem diferentes formas de se envolver no projeto, porém, mesmo assim elas devem ser levadas em consideração.
 
 |Stakeholder|Envolvimento|
@@ -126,7 +124,7 @@ A influência de pessoas no desenvolvimento do projeto afeta diretamente e indir
 |Professores|Médio|
 |Comunidade contribuidora|Baixo|
 
-### 9. Gerente do projeto
+### 8. Gerente do projeto
 Os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(**GPP**), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento quanto os próprios gestores.
 
 ---
