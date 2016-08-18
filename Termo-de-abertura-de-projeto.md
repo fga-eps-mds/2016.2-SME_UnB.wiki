@@ -4,13 +4,26 @@
 |----|------|---------|-------|
 |16/08/2016|0.1|Criação do documento e tópico 7|Luis Henrique|
 |17/08/2016|0.2|Melhorando tabela do tópico 7, tópico 5, tópico 10|Luis Henrique|
+|17/08/2016|0.3|Tópico 1, tópico 2, tópico 3, tópico 6, tópico 8|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
+O Sistema de Monitoramento Energético - Universidade de Brasília(**SME-UnB**), consiste em uma aplicação web desenvolvida para auxiliar o monitoramento energético de transdutores instalados em quadros da Universidade de Brasília. 
+A ideia do projeto surgiu a partir da necessidade da Universidade de Brasília(**UnB**) de controlar tanto a quantidade de energia que é gasta em suas dependências, quanto pela necessidade de monitorar o estado dos quadros de energia a qualquer momento.
 
 ### 2. Objetivos do Projeto
+É visado que cada campus contido na **UnB**, possa ser capaz de utilizar a ferramenta e ter um maior conhecimento de como está o seu consumo energético ao longo do tempo, possibilitando, assim, elaborar possíveis estratégias que auxiliem em sua economia.
 
-### 3. Escopo do projeto
+### 3. Escopo(e não escopo) do projeto
+**É escopo do projeto:**
+* Login.
+* Geração de relatórios.
+* Gráficos de consumo, demanda e afins.
+
+**Não é escopo do projeto:**
+* Simulação de fatura.
+* Sistema de alarme para eventos indesejados.
+* Monitoramento temporal de transdutores.
 
 ### 4. Projetos semelhantes
 
@@ -27,6 +40,7 @@ Esse cronograma mostra as principais datas do projeto.
   * Entrega da release 2 e fim do desenvolvimento utilizando metodologias ágeis.
 
 ### 6. Orçamento sumarizado
+R$ 12,10 mil para o custo médio por aluno na Universidade de Brasília.
 
 ### 7. Equipe básica
 A equipe é composta por duas subequipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders.
@@ -101,10 +115,18 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 |Testador|Desenvolver e manter testes para o sistema, seguindo especificações estabelecidas.|
 
 ### 8. Influência dos stakeholders
+A influência de pessoas no desenvolvimento do projeto afeta diretamente e indiretamente nos resultados, as pessoas envolvidas possuem diferentes formas de se envolver no projeto, porém, mesmo assim elas devem ser levadas em consideração.
 
-### 9. Premissas
+|Stakeholder|Envolvimento|
+|-----------|-----|
+|Integrantes de MDS|Alto|
+|Integrantes de GPP|Alto|
+|Cliente|Médio|
+|Coaches|Médio|
+|Professores|Médio|
+|Comunidade contribuidora|Baixo|
 
-### 10. Gerente do projeto
+### 9. Gerente do projeto
 Os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(**GPP**), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento quanto os próprios gestores.
 
 ---
