@@ -40,7 +40,7 @@ Esse cronograma mostra as principais datas do projeto.
 ### 5. Custo
 De acordo com o [relatório de gestão](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf) de 2015 da **UnB** o custo médio por aluno anual é de R$12.100,00.
 
-### 6. Equipe básica
+### 6. Equipe
 A equipe é composta por duas subequipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders.
 
 #### 6.1 Membros
