@@ -6,7 +6,7 @@
 |17/08/2016|0.2|Melhorando tabela do tópico 6, tópico 4, tópico 8|Luis Henrique|
 |17/08/2016|0.3|Tópico 1, tópico 2, tópico 3, tópico 5(incompleto), tópico 7|Luis Henrique|
 |18/08/2016|0.4|Tópico 5|Laércio Silva|
-|18/08/2016|0.5|Refinando o documento|Luis Henrique|
+|19/08/2016|0.5|Refinando o documento|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
