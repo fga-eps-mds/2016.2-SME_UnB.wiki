@@ -5,6 +5,9 @@
 |16/08/2016|0.1|Criação do documento e tópico 7|Luis Henrique|
 |17/08/2016|0.2|Melhorando tabela do tópico 6, tópico 4, tópico 8|Luis Henrique|
 |17/08/2016|0.3|Tópico 1, tópico 2, tópico 3, tópico 5(incompleto), tópico 7|Luis Henrique|
+|18/08/2016|0.4|Tópico 5|Laércio Silva|
+|19/08/2016|0.5|Refinando o documento|Luis Henrique|
+|21/08/2016|0.6|Adicionando tópicos novos, prazos, riscos, premissas e restrições|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
@@ -12,7 +15,7 @@ O Sistema de Monitoramento Energético - Universidade de Brasília(**SME-UnB**),
 A ideia do projeto surgiu a partir da necessidade da Universidade de Brasília(**UnB**) de controlar tanto a quantidade de energia que é gasta em suas dependências, quanto pela necessidade de monitorar o estado dos quadros de energia a qualquer momento.
 
 ### 2. Objetivos do Projeto
-É visado que cada campus contido na **UnB**, possa ser capaz de utilizar a ferramenta e ter um maior conhecimento de como está o seu consumo energético ao longo do tempo, possibilitando, assim, elaborar possíveis estratégias que auxiliem em sua economia.
+É visado que cada campus contido na **UnB** possa ser capaz de utilizar a ferramenta e ter um maior conhecimento de como está o seu consumo energético ao longo do tempo, possibilitando assim, elaborar possíveis estratégias que auxiliem em sua economia.
 
 ### 3. Escopo(e não escopo) do projeto
 **É escopo do projeto:**
@@ -32,16 +35,28 @@ Esse cronograma mostra as principais datas do projeto.
   * Definição do tema e primeira reunião com o cliente.
 
 * Marco 2: 24-25/09/2016
-  * Entrega da release 1 e fim do desenvolvimento tradicional com o processo unificado.
+  * Entrega da release 1 e fim do desenvolvimento utilizando metodologia tradicional com o processo unificado.
 
 * Marco 3: 29/11/2016
   * Entrega da release 2 e fim do desenvolvimento utilizando metodologias ágeis.
 
 ### 5. Custo
-De acordo com o [relatório de gestão](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf) de 2015 da **UnB** o custo médio por aluno anual é de R$12.100,00.
+De acordo com o [relatório de gestão](http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf) de 2015 da **UnB** o custo médio por aluno anual é de R$12.100,00. 
 
-### 6. Equipe básica
-A equipe é composta por duas subequipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders.
+Considerando que o curso de _Engenharia de Software_, no qual os alunos das disciplinas estão matriculados, exige 240 créditos para um aluno se formar em 5 anos(10 semestres) e que cada crédito corresponde à 15 horas/aula.
+Sendo assim o custo de formar um aluno na UnB é de 5 vezes o custo anual(R$12.100,00),ou seja, R$60.500,00.
+ 
+Diante disso, é possível concluir que se multiplicarmos 240(créditos) por 15(horas/aula) obtemos o valor total de horas para se formar um aluno da UnB, sendo esse valor total de 3.600 horas. Se dividirmos o custo total de formação(R$60.500,00) pelo total de horas(3.600) teremos o custo da hora de um aluno da UnB, sendo esse valor R$16,80 (reais/hora). 
+
+O projeto ocorrerá em um período de 15 semanas durante um semestre com data final a apresentação da 2 Release, projeto que no qual cada estudante irá dedicar 10 horas por semana a disciplina, ou seja, haverá um esforço de 150 horas para a disciplina durante o semestre.
+
+Deste modo cada aluno irá custar R$2.520 ao projeto, visto que R$2.520,00 é o resultado da multiplicação de 150 (horas) e de R$16,80 (reais/hora).
+
+Sendo que a equipe é composta por 9 integrantes(Equipe),estudantes de engenharia de software.
+Sendo assim se multiplicarmos os 9 integrantes pelo custo de cada integrante, teremos o custo total do projeto, que é de  R$22.980,00. 
+
+### 6. Equipe
+A equipe é composta por duas sub-equipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders.
 
 #### 6.1 Membros
 <table class="tg">
@@ -113,7 +128,7 @@ A equipe é composta por duas subequipes que realizam disciplinas diferentes, on
 |Testador|Desenvolver e manter testes para o sistema, seguindo especificações estabelecidas.|
 
 ### 7. Influência dos stakeholders
-A influência de pessoas no desenvolvimento do projeto afeta diretamente e indiretamente nos resultados, as pessoas envolvidas possuem diferentes formas de se envolver no projeto, porém, mesmo assim elas devem ser levadas em consideração.
+A influência de pessoas no desenvolvimento do projeto afeta diretamente e indiretamente nos resultados, as pessoas envolvidas possuem diferentes formas de se envolver no projeto, porém, mesmo assim, elas devem ser levadas em consideração.
 
 |Stakeholder|Envolvimento|
 |-----------|-----|
@@ -125,6 +140,14 @@ A influência de pessoas no desenvolvimento do projeto afeta diretamente e indir
 |Comunidade contribuidora|Baixo|
 
 ### 8. Gerente do projeto
-Os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(**GPP**), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento quanto os próprios gestores.
+Os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(**GPP**), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento(**MDS**) quanto os próprios gestores.
+
+### 9. Prazos
+
+### 10. Riscos
+
+### 11. Premissas
+
+### 12. Restrições
 
 ---
