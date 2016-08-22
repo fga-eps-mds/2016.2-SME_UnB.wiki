@@ -7,6 +7,7 @@
 |17/08/2016|0.3|Tópico 1, tópico 2, tópico 3, tópico 5(incompleto), tópico 7|Luis Henrique|
 |18/08/2016|0.4|Tópico 5|Laércio Silva|
 |19/08/2016|0.5|Refinando o documento|Luis Henrique|
+|21/08/2016|0.6|Adicionando tópicos novos, prazos, riscos, premissas e restrições|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
@@ -140,5 +141,13 @@ A influência de pessoas no desenvolvimento do projeto afeta diretamente e indir
 
 ### 8. Gerente do projeto
 Os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(**GPP**), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento(**MDS**) quanto os próprios gestores.
+
+### 9. Prazos
+
+### 10. Riscos
+
+### 11. Premissas
+
+### 12. Restrições
 
 ---
