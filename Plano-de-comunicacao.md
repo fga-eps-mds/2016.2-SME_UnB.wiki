@@ -42,7 +42,7 @@ A análise dos requisitos de comunicação tem como objetico categorizar quais i
 |Decisões estruturais do código|Cliente, integrantes de MDS, integrantes de GPP|
 
 
-# Técnologias de comunicação
+# Tecnologias de comunicação
 
   Dependendo da informação que se queira ser transmitida será utilizada uma ferramenta diferente.
 
@@ -71,8 +71,18 @@ A análise dos requisitos de comunicação tem como objetico categorizar quais i
 
   Esta ferramenta do *Google* será a feramenta utilizada para realizar reuniões não presenciais via video-conferência, permitindo assim uma maior fluidez e facilidade para a equipe se reunir dada as circunstâncias de horários dos membros.
 
+  Este modo de comunicação apenas será utilizado quando necessário uma conferência por algum motivo específico.
+
 ## Reuniões presenciais
 
   O grupo como um todo irá se reunir duas vezes por semana, uma todas as quartas feiras no horário do almoço para alinhar pequenas questões e tirar dúvidas, e outra nos sábados durante a tarde.
 
   Estas reuniões existem para que o grupo possa trabalhar junto, e facilitar perguntas e pasasgens de tarefas.
+
+## Google drive
+
+  Outra ferramenta do *Google* que será utilizada no projeto, será o repositório primário de documentos e arquivos que tenham que ser mantidos, além de permitir edição simultânea.
+
+## Telefonia
+
+  Ligações celulares durante o projeto somente serão feitas em casos extremos, quando por algum motivo outros meios de comunicação falharem.
