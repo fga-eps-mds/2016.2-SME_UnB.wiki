@@ -8,6 +8,7 @@
 |18/08/2016|0.4|Tópico 5|Laércio Silva|
 |19/08/2016|0.5|Refinando o documento|Luis Henrique|
 |21/08/2016|0.6|Adicionando tópicos novos, prazos, riscos, premissas e restrições|Luis Henrique|
+|22/08/2016|0.7|Tópico 9|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
@@ -143,6 +144,7 @@ A influência de pessoas no desenvolvimento do projeto afeta diretamente e indir
 Os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(**GPP**), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento(**MDS**) quanto os próprios gestores.
 
 ### 9. Prazos
+O prazo total do projeto levando em consideração apenas na disciplina, tem o total de 76 dias. Onde a primeira release definimos que ela começou no dia 16/07/2016 após determinamos o projeto escolhido e conversarmos com o cliente, onde essa release vai até o dia 25/09/2016 totalizando em 40 dias. E a segunda release começa logo após o encerramento da que se passou, onde se dá início dia 26/09/2016 até o dia 01/12/2016 totalizando em 36 dias.
 
 ### 10. Riscos
 
