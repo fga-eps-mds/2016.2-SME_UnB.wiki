@@ -5,11 +5,57 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |17/08/2016|0.1|Criação do documento de comunicação |Thiago Kairala|
+|21/08/2016|0.2|Correção do documento para incluir a frequência das reuniões e das comunicações|
+|22/08/2016|1.0|Inclusão de embasamento teórico com o PMBOK|
 ______________________
 
-  Este documento elencará todos os tipos de comunicação utilziados durante o projeto, qualquer mensagem trocada em um dos meios de comunicação aqui declarados como oficiais, são automaticamentes consideraas lidas.
+# Objetivo
 
-### Slack
+  O plano de comunicação tem como principal objetivo elencar e categorizar todos os meios de comunicação autorizados para serem utilizados durante um projeto, visando garantir uma comunicação eficaz e segura durante o projeto.
+
+# Introdução
+
+  Segundo o PMBOK o sucesso do gerenciamento de projeto é extremamente dependente de uma comunicação eficaz, podendo esta ser presencial ou online.
+
+  O mal gerenciamento da comunicação em um projeto pode causar uma série de problemas, pr exemplo:
+
+* A má interepretações de mensagens;
+
+  Este erro pode acarretar e uma ação indesejada que pode vir a gastar recursos financeiros e humanos desnecessariamente.
+
+* A entrega de mensagem a um público errado;
+
+  Este erro pode ser o motivo de vazamento acidental de informações classificadas, o que pode vir a causar multas e até mesmo quebras de contrato.
+
+* Atraso na entrega de mensagens.
+
+  Este erro pode causar ações retardadas, o que poderia aumentar o tamanho de prejuízos causados por ações executadas fora da hora.
+
+# Análise dos requisitos de comunicação
+
+A análise dos requisitos de comunicação tem como objetico categorizar quais informações devem ser compartilhadas com cada parte interessada.
+
+
+|Informações|Partes interessadas|
+|:---------:|:-----------------:|
+|Andamento do projeto|Cliente, professores, integrantes de MDS, integrantes de GPP, coaches|
+|Decisões estruturais do código|Cliente, integrantes de MDS, integrantes de GPP|
+
+
+# Técnologias de comunicação
+
+  Dependendo da informação que se queira ser transmitida será utilizada uma ferramenta diferente.
+
+|Ferrameta|Urgência|Método de comunicação|Objetivo|
+|:-------:|:------:|:-------------------:|:------:|
+|Slack|Média|Comunicação interativa|Troca de mensagens para comunicação rápida entre grupos ou membros específicos|
+|Google drive|Baixa|Comunicação passiva|Troca de documentos antes de estarem prontos, para serem entregues|
+|Hangout|Alta|Comunicação interativa|Reuniões online para troca de informações ou instruções|
+|Telefonia|Extremamente alta|Comunicação interativa|Troca de instruções de alta urgência ou imacto|
+|Reuniões presenciais|Média|Comunicação interativa|Apresentação de resultados, planejamento de novas tarefas, e apresentação de novas instruções|
+
+
+## Slack
 
   Slack será a principal ferramenta de comunicação do projeto, será usada por todos de acordo com a seguinte organização:
 
@@ -24,3 +70,9 @@ ______________________
 ## Hangout
 
   Esta ferramenta do *Google* será a feramenta utilizada para realizar reuniões não presenciais via video-conferência, permitindo assim uma maior fluidez e facilidade para a equipe se reunir dada as circunstâncias de horários dos membros.
+
+## Reuniões presenciais
+
+  O grupo como um todo irá se reunir duas vezes por semana, uma todas as quartas feiras no horário do almoço para alinhar pequenas questões e tirar dúvidas, e outra nos sábados durante a tarde.
+
+  Estas reuniões existem para que o grupo possa trabalhar junto, e facilitar perguntas e pasasgens de tarefas.
