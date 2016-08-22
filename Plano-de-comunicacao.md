@@ -5,8 +5,8 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |17/08/2016|0.1|Criação do documento de comunicação |Thiago Kairala|
-|21/08/2016|0.2|Correção do documento para incluir a frequência das reuniões e das comunicações|
-|22/08/2016|1.0|Inclusão de embasamento teórico com o PMBOK|
+|21/08/2016|0.2|Correção do documento para incluir a frequência das reuniões e das comunicações|Thiago Kairala|
+|22/08/2016|1.0|Inclusão de embasamento teórico com o PMBOK|Thiago Kairala|
 ______________________
 
 # Objetivo
