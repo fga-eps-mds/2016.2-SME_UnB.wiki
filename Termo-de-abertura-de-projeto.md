@@ -9,6 +9,7 @@
 |19/08/2016|0.5|Refinando o documento|Luis Henrique|
 |21/08/2016|0.6|Adicionando tópicos novos, prazos, riscos, premissas e restrições|Luis Henrique|
 |22/08/2016|0.7|Tópico 9|Luis Henrique|
+|23/08/2016|0.8|Tópico 10, tópico 11, tópico 12|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
@@ -147,9 +148,15 @@ Os gerentes do projetos são os integrantes do curso que estão realizando a dis
 O prazo total do projeto levando em consideração apenas na disciplina, tem o total de 76 dias. Onde a primeira release definimos que ela começou no dia 16/07/2016 após determinamos o projeto escolhido e conversarmos com o cliente, onde essa release vai até o dia 25/09/2016 totalizando em 40 dias. E a segunda release começa logo após o encerramento da que se passou, onde se dá início dia 26/09/2016 até o dia 01/12/2016 totalizando em 36 dias.
 
 ### 10. Riscos
+O Plano de Riscos contempla os riscos do projeto, seus impactos e estratégias para solve-los. 
 
 ### 11. Premissas
+Há premissas em todo projeto, que na falta delas, ocorre um grande risco ao andamento do projeto, desta forma, é necessário garantir que as mesmas não falhem: 
+* O prazo para a entrega do projeto não será alterado.
+* A quantidade de membros da equipe não será alterada.
 
 ### 12. Restrições
+* Sistema é desenvolvido em Python.
+* Os dados disponibilizados pela aplicação não serão públicos.
 
 ---
