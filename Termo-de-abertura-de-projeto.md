@@ -10,7 +10,7 @@
 |21/08/2016|0.6|Adicionando tópicos novos, prazos, riscos, premissas e restrições|Luis Henrique|
 |22/08/2016|0.7|Tópico 9|Luis Henrique|
 |23/08/2016|0.8|Tópico 10, tópico 11, tópico 12|Luis Henrique|
-|23/08/2016|0.9|Adicionando 5W2H.|
+|23/08/2016|0.9|Adicionando 5W2H.|Laércio Silva|
 ----
 
 ### 1. Introdução e justificativa
