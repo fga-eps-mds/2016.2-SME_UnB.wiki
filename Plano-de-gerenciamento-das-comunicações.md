@@ -1,4 +1,4 @@
-# Plano de comunicação
+# Plano de gerenciamento das comunicações
 
 #### Histórico de Revisões
 
