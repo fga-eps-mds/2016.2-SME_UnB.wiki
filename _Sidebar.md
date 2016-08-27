@@ -3,9 +3,9 @@
 #### GPP
 ##Artefatos gerenciais
 > [Termo de abertura de projeto](https://github.com/fga-gpp-mds/2016.2-Time07/wiki/Termo-de-abertura-de-projeto) <br>
-> [Estrutura analítica do projeto]()
-> [Cronograma]()
-> [Reuniões]()
+> [Estrutura analítica do projeto]() <br>
+> [Cronograma]() <br>
+> [Reuniões]() <br>
 
 ##Planos do projeto
 > [Plano de gerenciamento do escopo]() <br>
