@@ -33,14 +33,13 @@
 1. Foi garantido que todos os integrante de MDS possuem o linux instalado em sua maquinas e foi pedido que preparassem seus ambientes usando o vagrant tendo o vagrant file disponibilizado no drive da equipe.
 
 1. Inicialmente foram definidas as seguintes Ferramentas de Apoio/ Ambiente:
-
-* Ambiente: Sistema Operacional Linux; 
-* Banco de Dados: MySQL
-* Repositório (código): GitHub
-* Repositório (documentos): Google Drive e Wiki (Redmine)
-* Gestão do Projeto: Redmine
-* Cronograma do Projeto: dotProject
-* Comunicação não presencial: facebook, email, skype
+ - Ambiente: Sistema Operacional Linux; 
+ - Banco de Dados: MySQL
+ - Repositório (código): GitHub
+ - Repositório (documentos): Google Drive e Wiki (Redmine)
+ - Gestão do Projeto: Redmine
+ - Cronograma do Projeto: dotProject
+ - Comunicação não presencial: facebook, email, skype
 
 ## 4 - Próximas atividades
 
