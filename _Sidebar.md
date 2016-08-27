@@ -9,9 +9,6 @@
 
 ## Planos do projeto
 > [Plano de gerenciamento do escopo]() <br>
-> [Plano de gerenciamento dos requisitos*]() <br>
-> [Plano de gerenciamento das aquisições*]() <br>
-> [Plano de gerenciamento das partes interessadas*]() <br>
 > [Plano de gerenciamento do projeto]() <br>
 > [Plano de gerenciamento dos riscos]() <br>
 > [Plano de gerenciamento do escopo]() <br>
