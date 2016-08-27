@@ -7,6 +7,7 @@
 > [Cronograma]() <br>
 > [Reuniões]() <br>
 
+---
 ## Planos do projeto
 > [Plano de gerenciamento do escopo]() <br>
 > [Plano de gerenciamento do projeto]() <br>
@@ -17,6 +18,7 @@
 > [Plano de gerenciamento dos custos]() <br>
 > [Plano de gerenciamento do cronograma]() <br>
 
+---
 ### MDS
 ## Artefatos do desenvolvimento
 > [Documento de Visão]() <br>
