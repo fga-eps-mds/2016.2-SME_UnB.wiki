@@ -51,14 +51,14 @@ Para o grupo que irá ajudar no desenvolvimento das funcionalidades do sistema e
     <td class="tg-yw4l">thiagokairala</td>
   </tr>
   <tr>
-    <td class="tg-yw4l">Vinicius Bandeira</td>
-    <td class="tg-yw4l">bandeiravinicius0@gmail.com</td>
-    <td class="tg-yw4l">viniciusbandeira</td>
-  </tr>
-  <tr>
     <td class="tg-yw4l">Tiago Assunção</td>
     <td class="tg-yw4l">thiagoribeironiquel@hotmail.com</td>
     <td class="tg-yw4l">tiagoassuncao</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Vinicius Bandeira</td>
+    <td class="tg-yw4l">bandeiravinicius0@gmail.com</td>
+    <td class="tg-yw4l">viniciusbandeira</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Caio Gabriel</td>
