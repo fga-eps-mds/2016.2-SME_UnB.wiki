@@ -1,13 +1,12 @@
 ## 1 - Identificação da reunião
 
-Data: 12/08/2016
+**Data:** 12/08/2016
 
-Hora de Início: 13:00 hrs
+**Hora de Início:** 13:00 hrs
 
-Hora de Término: 13:30 hrs
+**Hora de Término:** 13:30 hrs
 
-Pauta:
-* Definição Horário e local da Reunião
+**Pauta:** Definição Horário e local da Reunião
 
 ## 2 - Participantes
 
