@@ -81,15 +81,20 @@ A equipe é composta por duas sub-equipes que realizam disciplinas diferentes, o
   </tr>
   <tr>
     <td class="tg-yw4l">Laércio Silva</td>
-    <td class="tg-yw4l" rowspan="4">GPP</td>
+    <td class="tg-yw4l" rowspan="5">GPP</td>
     <td class="tg-yw4l">laerciossjr@gmail.com</td>
     <td class="tg-yw4l">laercios</td>
-    <td class="tg-yw4l" rowspan="4">Analista de Requisitos, Gerente de Projeto</td>
+    <td class="tg-yw4l" rowspan="5">Analista de Requisitos, Gerente de Projeto</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Luis Henrique</td>
     <td class="tg-yw4l">luishng123@gmail.com</td>
     <td class="tg-yw4l">luishng</td>
+  </tr>
+  <tr>
+    <td class="tg-yw4l">Tiago Assunção</td>
+    <td class="tg-yw4l">thiagoribeironiquel@hotmail.com</td>
+    <td class="tg-yw4l">tiagoassuncao</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Thiago Ramires</td>
