@@ -36,27 +36,22 @@ Este documento deve ser utilizado para uma melhor avaliação no desenvolvimento
 Ha uma oportunidade de expansão do software em instituições que utilizam os mesmos tipos de transdutores e quadros de energia similares aos dos campos da UnB, assim como para a área industrial onde há um grande  gasto energético.
 
 ###4.2 Descrição do Problema 
-
+| |
 | Problema   | Devido ao alto gasto de energia e falta de gestão sobre transdutores instalados.|
-| ---------  | --------------------------------------------------------------------------------|
 |  Impacto   | Gasto de energia sem o devido controle e a pouca praticidade na manutenção de   |
 |            | quadros de energia.                                                             | 
-| ---------- | --------------------------------------------------------------------------------|
 |  Solução   | Desenvolvimento de uma aplicação capaz de auxiliar e ter um maior conhecimento  |
 |            | de como está o consumo energético do campus ao longo do tempo, possibilitando,  |
 |            | assim, elaborar possíveis estratégias que auxiliem em sua economia.             | 
 
 ###4.3 Sentença de Posição do Produto
+| |
 |     Para      | Cada campus da Universidade de Brasília.                                       |
-| ------------- | ------------------------------------------------------------------------------ |
 |     O SME     | Aplicação web de gerenciamento de energia.                                     | 
-| ------------- | ------------------------------------------------------------------------------ |
-|               | Garante o controle de energia, assim como a possibilidade de proporcionar      |
-|     Que       | uma manutenção eficaz e rápida dos quadros de distribuição de energia. Melhora |
+|     Que          | Garante o controle de energia, assim como a possibilidade de proporcionar      |
+|            | uma manutenção eficaz e rápida dos quadros de distribuição de energia. Melhora |
 |               | substancialmente a confiabilidade e a eficiência da operação energética.       | 
-| ------------- | ------------------------------------------------------------------------------ |
 | Diferente do  | ***************************                                                    |
-| ------------- | ------------------------------------------------------------------------------ |
 | Nosso produto | Atenderá a um pedido da Universidade de Brasília que trata do desejo da        | 
 |               | Universidade de Brasília referente ao tratamento e informação em tempo real    |
 |               | dos quadros de distribuição de energia dos campis da universidade.             |
