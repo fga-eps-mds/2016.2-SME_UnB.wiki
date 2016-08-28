@@ -27,7 +27,7 @@ O objetivo deste documento é visualizar a necessidade de uma ferramenta para mo
 O projeto se constitui de um sistema de login e cadastro de usuários sendo responsável também pela geração de relatórios, gráficos de consumo e afins para o monitoramento do consumo dos transdutores garantindo a sua funcionalidade. Possibilitando elaborar estratégias que auxiliem na sua economia e definir a estrutura necessária para criação do SME, assim como as restrições e limitações que decorrem no desenvolvimento do software.
 
 ##3. Objetivos
-Este documento deve ser utilizado para uma melhor avaliação no desenvolvimento do software, possibilitando uma melhor noção das necessidades e características que serão descritas no documento de requisitos. Dessa forma visando esclarecer os objetivos e decisões a serem tomadas na construção e implementação do software.
+Este documento deve ser utilizado para uma melhor avaliação no desenvolvimento do software, possibilitando uma maior noção das necessidades e características que serão descritas no documento de requisitos. Dessa forma, visa esclarecer os objetivos e decisões a serem tomadas na construção e implementação do software.
 
 ------------------------------------------------
 
@@ -42,9 +42,9 @@ Ha uma oportunidade de expansão do software em instituições que utilizam os m
 | Problema   | Devido ao alto gasto de energia e falta de gestão sobre transdutores instalados.|
 |  Impacto   | Gasto de energia sem o devido controle e a pouca praticidade na manutenção de   |
 |            | quadros de energia.         | 
-|  Solução   | Desenvolvimento de uma aplicação capaz de auxiliar e ter um maior conhecimento  |
-|            | de como está o consumo energético do campus ao longo do tempo, possibilitando,  |
-|            | assim, elaborar possíveis estratégias que auxiliem em sua economia.             | 
+|  Solução   | Desenvolvimento de uma aplicação capaz de auxiliar em alguns casos especificos
+|            | e permite o conhecimento de como está o consumo energético do campus ao longo do tempo.   |
+|            | Possibilitando,assim, elaborar possíveis estratégias que auxiliem em sua economia.             | 
 
 ###4.3 Sentença de Posição do Produto
 ***
@@ -56,8 +56,8 @@ Ha uma oportunidade de expansão do software em instituições que utilizam os m
 |               | uma manutenção eficaz e rápida dos quadros de distribuição de energia. Melhora |
 |               | substancialmente a confiabilidade e a eficiência da operação energética.       | 
 | Diferente do  | ***************************                    |
-| Nosso produto | Atenderá a um pedido da Universidade de Brasília que trata do desejo da      | 
-|               | Universidade de Brasília referente ao tratamento e informação em tempo real   |
+| Nosso produto | Atenderá a um pedido da Universidade de Brasília que trata do interesse da UnB |
+|                |  referente ao tratamento dos dados e informação em tempo real   |
 |               | dos quadros de distribuição de energia dos campis da universidade.         |
 
 ##5. Descrições dos Envolvidos e Usuários
