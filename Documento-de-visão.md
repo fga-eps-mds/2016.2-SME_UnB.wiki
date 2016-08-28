@@ -36,7 +36,7 @@ Este documento deve ser utilizado para uma melhor avaliação no desenvolvimento
 Ha uma oportunidade de expansão do software em instituições que utilizam os mesmos tipos de transdutores e quadros de energia similares aos dos campos da UnB, assim como para a área industrial onde há um grande  gasto energético.
 
 ###4.2 Descrição do Problema 
-|     -       |    |                                                                            
+|     Tipo   | Descrição |                           
 | Problema   | Devido ao alto gasto de energia e falta de gestão sobre transdutores instalados.|
 |  Impacto   | Gasto de energia sem o devido controle e a pouca praticidade na manutenção de   |
 |            | quadros de energia.                                                             | 
@@ -45,7 +45,7 @@ Ha uma oportunidade de expansão do software em instituições que utilizam os m
 |            | assim, elaborar possíveis estratégias que auxiliem em sua economia.             | 
 
 ###4.3 Sentença de Posição do Produto
-|  -            |  -                                                                                      |
+|  Posição      |  Consequencia                                                                  |
 |     Para      | Cada campus da Universidade de Brasília.                                       |
 |     O SME     | Aplicação web de gerenciamento de energia.                                     | 
 |     Que       | Garante o controle de energia, assim como a possibilidade de proporcionar      |
