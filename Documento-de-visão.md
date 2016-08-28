@@ -36,10 +36,17 @@ Este documento deve ser utilizado para uma melhor avaliação no desenvolvimento
 Ha uma oportunidade de expansão do software em instituições que utilizam os mesmos tipos de transdutores e quadros de energia similares aos dos campos da UnB, assim como para a área industrial onde há um grande  gasto energético.
 
 ###4.2 Descrição do Problema 
-<br><br>
+| Problema   | Devido ao alto gasto de energia e falta de 
+gestão sobre transdutores instalados |
+| Impacto | ------------- | ---------- | 
+| Solução | ------------- | ---------- | 
 
 ###4.3 Sentença de Posição do Produto
-<br><br>
+| Para | ------------- | ---------- | 
+| O SME | ------------- | ---------- | 
+| Que | ------------- | ---------- | 
+| Diferente do | ------------- | ---------- | 
+| Nosso produto | ------------- | ---------- | 
 
 ##5. Descrições dos Envolvidos e Usuários
 Os envolvidos do projeto em questão, são primeiramente Professor e Aluno da  UNB a pedido da Prefeitura da Universidade de Brasília. Tendo em vista que se trara de código open-source e de caráter auxiliador para uma instituição federal, houve a  necessidade de envolver mais pessoas e com isso buscou-se o apoio de alunos de Métodos de desenvolvimento de Software e de Gestão de Portfólio  e Projetos de software, da Universidade de Brasília.Em geral os envolvidos se tratam tanto de quem gere e administram a Prefeitura da Universidade quanto quem faz manutenção dos quadros de energia.
