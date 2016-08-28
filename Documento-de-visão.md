@@ -78,7 +78,7 @@ Os envolvidos do projeto em questão, são primeiramente Professor e Aluno da UN
 
 | Nome     | Descrição         | Responsabilidades | Envolvidos |
 | ------------- | ------------- | ---------- | ---------- |
-| Administrador   | Administrador do e  Gerenciamento (permissão ilimitada).  | Inclusão e exclusão no sistema, fazer backup, imprimir Relatórios, adicionar novos funcionários ,administrar o que cada funcionário ver/tem acesso | Consultor técnico e Funcionários representam os interesses dos administradores.  |
+| Administrador   | Administrar e gerenciar as permissões.(Permissão Ilimitada  | Inclusão e exclusão no sistema, fazer backup, imprimir Relatórios, adicionar novos funcionários ,administrar o que cada funcionário ver/tem acesso | Consultor técnico e Funcionários representam os interesses dos administradores.  |
 | Funcionário | Funcionário que tenha permissão  limitada (restrição) para a utilização do sistema.  | Analise de dados a respeito dos quadros. | Consultor técnico e Funcionários.  |
 
 ###5.3 Principais Necessidades dos Usuários ou dos Envolvidos
@@ -96,10 +96,10 @@ Esta seção oferece uma visão de nível superior dos recursos do produto.
 Permitir uma maior noção de algumas informações essenciais referentes  aos transdutores, sensores que serão futuramente instalados nos quadros de energia de toda a UnB.
 
 ###6.2 Funções do produto
-O software proposto inicialmente, tem como funcionalidade principal servir como  uma plataforma de controle e informação sobre a situação da energia elétrica referente aos 4 diferente campis da Universidade de Brasília. Podendo gerar relatórios, alertas e visualizar os dados e a situação em tempo real, sendo estes atualizado em um pequeno período de tempo.
+O software proposto inicialmente, tem como funcionalidade principal servir como uma plataforma de controle e manejo das informações que se referem à situação da energia elétrica dos 4 diferente campis da Universidade de Brasília. Podendo gerar relatórios, alertas e visualizar os dados e a situação em tempo real, sendo estes atualizado em um pequeno período de tempo.
 
 ###6.3 Suposições e dependências
-O sistema depende de conexão com servidores e com sensores que medem os valores do quadro de energia  qualquer avaria nessas dependências podem acarretar em mal funcionamento no programa, no caso dos sensores pode ocorrer a armazenagem indevida de dados o que pode gerar relatórios e gráficos inválidos e erros nos servidores pode ocorrer que o sistema fique fora do ar.  
+O sistema depende de conexão com servidores e sensores que medem os valores do quadro de energia.  Qualquer avaria nessas dependências podem acarretar em um mal funcionamento do programa. Caso os sensores forem de alguma forma danificados, pode ocorrer a armazenagem indevida de dados o que possibilita gerar relatórios e gráficos inválidos. Prováveis erros nos servidores podem ocorrer, tais como sobrecarga ou perca de conexão. Neste caso, o sistema ficará temporariamente fora do ar.  
 
 ###6.4 Estimativa do Custo Inicial
 ??
