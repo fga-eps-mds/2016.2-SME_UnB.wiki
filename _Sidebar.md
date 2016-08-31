@@ -6,6 +6,7 @@
 > [~Estrutura analítica do projeto](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Estrutura-anal%C3%ADtica-do-projeto) <br>
 > [~Cronograma](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Cronograma) <br>
 > [~Reuniões](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Reuni%C3%B5es) <br>
+>[~EAP](https://github.com/fga-gpp-mds/2016.2-Time07-SMW_UnB/wiki/imgs/eap.svg) <br>
 
 ---
 ## Planos do projeto
