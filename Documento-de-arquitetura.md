@@ -27,6 +27,7 @@ Serão descritos no Documento de arquitetura os componentes de software, padrõe
 ----------------------------------------
 ----------------------------------------
 #2. Visão Geral
+Será apresentado inicialmente neste documento uma visão geral da arquitetura do software com suas respectivas características seguido de uma explicação de seus objetivos e restrições, sendo detalhado posteriormente os modelos de visões que ajudam a compreender a estrutura do sistema.
 
-
+----------------------------------------
 ----------------------------------------
