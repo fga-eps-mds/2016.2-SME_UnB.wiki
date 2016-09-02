@@ -22,12 +22,12 @@ A ideia do projeto surgiu a partir da necessidade da Universidade de Brasília(*
 
 Para ter uma visão clara foi usado o mapeamento de atividade no modelo 5W2H:
 
-* What: Aplicação Web.
-* Why: Disponibilizar em tempo real o gasto energético de cada setor, sendo possível receber avisos quando algo anormal acontecer.
-* Where: UnB - Darcy Ribeiro
-* Who: Alunos do curso de Engenharia de Software, nos quais estão cursando a matérias de Métodos de Desenvolvimento de Software e Gestão de Portfólio e Projeto de Software. 
-* When: Parte do projeto será realizado no período de um semestre, ou seja, 15 semanas.
-* How: O PMBOK será a referência principal em relação a gerencia de projetos. Sendo que esse projeto será desenvolvidos em duas releases, a primeira em metodologia tradicional e a segunda em metodologia ágil.
+* **What:** Aplicação Web.
+* **Why:** Disponibilizar em tempo real o gasto energético de cada setor, sendo possível receber avisos quando algo anormal acontecer.
+* **Where:** UnB - Darcy Ribeiro
+* **Who:** Alunos do curso de Engenharia de Software, nos quais estão cursando a matérias de Métodos de Desenvolvimento de Software e Gestão de Portfólio e Projeto de Software. 
+* **When:** Parte do projeto será realizado no período de um semestre, ou seja, 15 semanas.
+* **How:** O PMBOK será a referência principal em relação a gerencia de projetos. Sendo que esse projeto será desenvolvidos em duas releases, a primeira em metodologia tradicional e a segunda em metodologia ágil.
 
 ### 3. Escopo(e não escopo) do projeto
 **É escopo do projeto:**
