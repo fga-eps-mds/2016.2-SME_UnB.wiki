@@ -1,1 +1,1 @@
-![eap do projeto](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/imgs/eap.svg)
+<img src="https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/imgs/eap.svg" />
