@@ -39,4 +39,4 @@ Durante o projeto que estaremos desenvolvendo, passaremos por todas as fases, te
 
   O projeto será efetuado em iterações fixas de 2 semanas, e tendo em vista que o tempo destinado ao projeto por todos os integrantes seja constante, e ainda levando em consideração a entrada tardia de um dos membros da equipe, teremos o custo seguindo o seguinte gráfico.
 
-  [gráfico custo](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/imgs/grafico_de_custo.png)
+![](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/imgs/grafico_de_custo.png)
