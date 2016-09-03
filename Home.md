@@ -73,7 +73,7 @@ Para o grupo que irá ajudar no desenvolvimento das funcionalidades do sistema e
   </tr>
   <tr>
     <td class="tg-yw4l">João Gabriel</td>
-    <td class="tg-yw4l">joao.saliba2@gmail.com</td>
+    <td class="tg-yw4l">joao_salibaa@hotmail.com</td>
     <td class="tg-yw4l">joaosaliba</td>
   </tr>
   <tr>
