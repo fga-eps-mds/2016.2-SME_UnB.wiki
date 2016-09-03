@@ -58,7 +58,7 @@ O sistema será desenvolvido com base no modelo de arquitetura conhecido como MT
 ##Metas e Restrições da Arquitetura 
 A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibilidade em elaborar estratégias que auxiliem a definir a estrutura necessária para o desenvolvimento do SME, assim como as restrições e limitações que decorrem no desenvolvimento do software.
 
-* Utilização do Framework Django
+* Utilização do Framework Django 1.10.8
 * Utilização do Banco de dados PostgreSQL
 * Utilização do modelo MTV 
 
