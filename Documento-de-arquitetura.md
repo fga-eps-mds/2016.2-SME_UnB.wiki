@@ -9,6 +9,7 @@
 | 0.1           | 01/09/2016    |      Desenvolvimento Visão lógica, Representação arquitetural, Metas e Restrições, Visão de caso de uso e Visão Lógica   | Caio Gabriel    |
 |0.2  | 02/09/2016        |Realizações de caso de uso    | João Gabriel   |
 |0.3       |  02/09/2016       | Desenvolvimento Visão da Implementação (Visão Geral, Camadas)   | Ulysses Lara |
+|0.4           | 03/09/2016    | Implementação na wiki, correções | Iago Carvalho |
 
 ----------------------------------------
 
