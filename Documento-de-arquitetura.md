@@ -50,9 +50,9 @@ Será apresentado inicialmente neste documento uma visão geral da arquitetura d
 ----------------------------------------
 #4. Representação Arquitetural
 O sistema será desenvolvido com base no modelo de arquitetura conhecido como MTV(Model-Template-View), que pode ser considerado como uma variação do modelo MVC (Model, View, Controller).
-    *Model: Gerencia diretamente os dados, a lógica da aplicação assim como as regras dela.
-    *View: Representa a parte vista pelo usuário, contém todos os elementos da interface como por exemplo botões, caixas de texto, etc.
-    *Controller: É a conexão entre as camadas de Model e View. É utilizada como comunicação entre essas duas camadas de forma a mostrar os dados contidos na camada Model para o usuário na camada View, por exemplo.
+* Model: Gerencia diretamente os dados, a lógica da aplicação assim como as regras dela.
+* View: Representa a parte vista pelo usuário, contém todos os elementos da interface como por exemplo botões, caixas de texto, etc.
+* Controller: É a conexão entre as camadas de Model e View. É utilizada como comunicação entre essas duas camadas de forma a mostrar os dados contidos na camada Model para o usuário na camada View, por exemplo.
 
 
 ##Metas e Restrições da Arquitetura 
