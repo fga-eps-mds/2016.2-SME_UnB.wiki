@@ -7,7 +7,8 @@ Cadastro de um novo usuário para utilização do sistema. Funcionalidades liber
 ###Atores:
 Administrador
 
-***
+* * *
+
 ##Fluxos:
 ###Principal
 1. O administrador insere dados no campo do formulário. [RN 01]
@@ -22,7 +23,8 @@ FA1 - No passo 2 do fluxo principal, o sistema invalida um dos dados inseridos n
 3. O administrador reenvia os dados.
 4. Retorna  para 2 do fluxo principal.
 
----
+- - -
+
 ###Precondições:
 Existir um administrador no sistema.
 ###Pós-condições:
