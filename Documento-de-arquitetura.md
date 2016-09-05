@@ -17,13 +17,26 @@
 
 #1. Introdução
 ---------------------------------------
-##Finalidade
-Este documento visa fornecer uma visão geral da arquitetura do Sistema de monitoramento de energia através do detalhamento dos componentes da mesma para descrever diferentes aspectos do sistema e justificar as decisões arquiteturais tomadas no desenvolvimento do projeto.
+##1.1 Finalidade
+Este documento oferece uma visão geral da arquitetura do sistema, explicando detalhadamente as diversas e abrangentes subdivisões arquiteturais no projeto. Objetivando capturar e definir as decisões arquiteturais que foram tomadas em relação ao produto. Podendo assim fornecer aos envolvidos no desenvolvimento do projeto, uma visão ampla sobre tais aspectos. 
+
+Facilita o entendimento, o desenvolvimento, a manutenção e a evolução do mesmo, seja pela equipe descrita nas outras documentações ou seja por futuros envolvidos. Vale ressaltar o fato de que devido ao ambiente dinâmico de produção, esta pode não ser a versão final deste documento.
 
 
-##Escopo
-Serão descritos no Documento de arquitetura os componentes de software, padrões,  plataformas de desenvolvimento, hardware e frameworks utilizados para o desenvolvimento do SME, assim como as restrições, metas, representações arquiteturais e seus diversos requisitos. É também objetivo deste documento orientar os envolvidos no desenvolvimento do projeto com diferentes modelos de visão para representação da estrutura do software.
+##1.2 Escopo
+Serão descritos neste documento, os componentes de software, padrões,  plataformas de desenvolvimento, hardware e frameworks utilizados para o desenvolvimento do SME. Assim como as restrições, metas, representações arquiteturais e seus diversos requisitos. 
+É também objetivo deste, orientar os envolvidos no desenvolvimento do projeto com diferentes modelos de visão para representação da estrutura do software. Possuindo dependências com outros documentos, é diretamente influenciado pelo documento de visão e servirá como apoio para a definição das especificações de casos de uso.
 
+##1.3 Visão Geral
+Este documento foi estruturado da seguinte forma:
+* Introdução
+* Definições
+* Representação Arquitetural
+* Visão da Implementação
+* Visão de casos de uso
+* Realizações de Casos de Uso
+* Visão Lógica
+* Visão de dados
 
 ----------------------------------------
 
@@ -37,32 +50,41 @@ Serão descritos no Documento de arquitetura os componentes de software, padrõe
 * GPP - Gestão de Portifólio e Produto
 * MVC - Model View Controller
 * MVT - Model View Templates 
-* CRUD -  Create / Read / Update / Delete 
+* CRUD - Create / Read / Update / Delete 
+
 
 ----------------------------------------
-
-----------------------------------------
-#3. Visão Geral
-Será apresentado inicialmente neste documento uma visão geral da arquitetura do software com suas respectivas características seguido de uma explicação de seus objetivos e restrições, sendo detalhado posteriormente os modelos de visões que ajudam a compreender a estrutura do sistema.
-
-----------------------------------------
-
-----------------------------------------
-#4. Representação Arquitetural
+#3. Representação Arquitetural
 O sistema será desenvolvido com base no modelo de arquitetura conhecido como MTV(Model-Template-View), que pode ser considerado como uma variação do modelo MVC (Model, View, Controller).
 * Model: Gerencia diretamente os dados, a lógica da aplicação assim como as regras dela.
 * View: Representa a parte vista pelo usuário, contém todos os elementos da interface como por exemplo botões, caixas de texto, etc.
 * Controller: É a conexão entre as camadas de Model e View. É utilizada como comunicação entre essas duas camadas de forma a mostrar os dados contidos na camada Model para o usuário na camada View, por exemplo.
 
-
-##Metas e Restrições da Arquitetura 
+### Metas e Restrições da Arquitetura 
 A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibilidade em elaborar estratégias que auxiliem a definir a estrutura necessária para o desenvolvimento do SME, assim como as restrições e limitações que decorrem no desenvolvimento do software.
 
+* Utilização do Python 2.7
 * Utilização do Framework Django 1.10.8
 * Utilização do Banco de dados PostgreSQL
 * Utilização do modelo MTV 
 
 ----------------------------------------
+#4. Visão da Implementação  
+
+A arquitetura _model templates view_ (MTV) como discutido anteriormente, é uma variação do modelo _model view controller_ (MVC). Essa mudança ocorre pois no framework django algumas lógicas que ficariam na controller estão localizadas na model. Explicando de forma não tão detalhada, a _view_ no django se assemelha ao que conhecemos pela _controller_ do MVC, enquanto os _templates_ do django é algo proximo da _view_ no MVC. Esta modificação mantém a estrutura do MVC. Todavia, algumas coisas são alteradas, como a ausência da camada controller e o surgimento da camada templates. <br><br/>
+
+Apesar de não haver controller em django, o encargo atribuído por essa camada ainda é existente. O papel dela é repassado para os vários módulos do framework, com principal destaque para View. Essa camada funciona através de funções com parâmetros específicos que recebem requisições e retornam respostas. As chamadas requisições (request) são ações que dizem o que fazer, como por exemplo, _GET, DELETE, POST_. As respostas são encarregadas pelo retorno do estado do sistema ao usuário. <br><br/>
+
+Diferente da View do MVC que tem o encargo da comunicação com o usuário, no caso do MTV essa função fica com a camada dos templates que são os responsáveis por tais interações. Essas podem ser compostas por HTML, CSS, javascript e etc, todas linguagens voltadas a comunicação visual para o usuário. <br><br/>
+
+O workflow desse modelo começa na requisição do usuário junto ao browser e então ao site. Ao realizar essa ação o arquivo de urls vai redirecioná-lo para a view do aplicativo especifico da requisição feita, esta irá então fazer as manipulações necessárias junto a model que então apresenta as templates, possibilitando assim o usuário visualizar e realizar diferentes operações, como desejar.
+--------TODO--------- FALAR SOBRE OS APPS
+##Camadas
+
+* **Model**: A camada Model é a camada que ira ser responsável pela leitura e escrita dos dados, ela contem a nossas classes que irão se relacionar com o banco de dados, como o framework do django utiliza do Mapeamento de Objetos Relacionais (OMR) para o mapeamento dos dados não sera necessário utilizar de comando SQL para se ter a persistência dos dados no banco de dados.
+* **View**: A camada View sera responsável pela implementação das regras de negocio e das regras de apresentação do nosso sistema, nela é onde vamos nos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas e retornando para o usuário uma resposta,como HTMLs,XML,ou erros encontrados.
+* **Templates**: Os templates são a camada que retorna a visão para o usuário do programa essa camada é composta por, HTML,CSS, javascript e etc,  geralmente linguagens focadas na visualização do site para o usuário. 
+
 ----------------------------------------
 #5. Visão de casos de uso <br><br/>
 Add imagem após correção <br><br/>
@@ -95,21 +117,6 @@ O SME utiliza a base de arquitetura MTV e design responsivo, em que o site se ad
 
 ---------------------------------------
 ---------------------------------------
-#8. Visão da Implementação 
-* Como mencionado sera utilizado a arquitetura de camadas Model-View-Templates <br><br/>
-
-add imagem <br><br/>
-
-A arquitetura model templates view (mtv) como discutido anteriormente é uma variação do modelo model view controller (mvc), essa mudança ocorre pois o framework django obriga a utilização dessa modelo, essa modificação permanece com algumas camadas do mvc como as models porem ela altera algumas coisas, como a ausência da camada controller e o surgimento da camada templates. <br><br/>
-Apesar de não haver controller em django o encargo atribuído por essa camada ainda é existente porem o papel dela e repassado para o vários módulos do framework com principal destaque para View que tem um papel parecido com a da controller, essa camada funciona através de funções que tem como parâmetros requisições(request) para pode passar o estado pelo sistema e retornam respostas são responsáveis pela comunicação com os templates. <br><br/>
-Diferente da View do mvc que tem o encargo da comunicação como usuário no caso do mtv essa função fica com a camada dos templates que são os responsáveis por essa interação,essas são compostas por HTML,CSS, javascript e etc, todas linguagens voltadas a comunicação visual para o usuário. <br><br/>
-O workflow desse modelo começa na requisição do usuário junto ao browser ao site, ao realizar essa ação o arquivo de urls vai redirecioná-lo para a view do aplicativo especifico da requisição feita, esta ira então fazer as manipulações necessárias junto a model e a templates para apresentar e realizar as operações desejadas pelo usuário. 
-
-##Camadas
-
-* **Model**: A camada Model é a camada que ira ser responsável pela leitura e escrita dos dados, ela contem a nossas classes que irão se relacionar com o banco de dados, como o framework do django utiliza do Mapeamento de Objetos Relacionais (OMR) para o mapeamento dos dados não sera necessário utilizar de comando SQL para se ter a persistência dos dados no banco de dados.
-* **View**: A camada View sera responsável pela implementação das regras de negocio e das regras de apresentação do nosso sistema, nela é onde vamos nos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas e retornando para o usuário uma resposta,como HTMLs,XML,ou erros encontrados.
-* **Templates**: Os templates são a camada que retorna a visão para o usuário do programa essa camada é composta por, HTML,CSS, javascript e etc,  geralmente linguagens focadas na visualização do site para o usuário. 
 
 
 ----------------------------------------
