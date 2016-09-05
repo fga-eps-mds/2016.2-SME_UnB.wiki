@@ -72,14 +72,12 @@ A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibi
 #4. Visão da Implementação  
 
 A arquitetura _model templates view_ (MTV) como discutido anteriormente, é uma variação do modelo _model view controller_ (MVC). Essa mudança ocorre pois no framework django algumas lógicas que ficariam na controller estão localizadas na model. Explicando de forma não tão detalhada, a _view_ no django se assemelha ao que conhecemos pela _controller_ do MVC, enquanto os _templates_ do django é algo proximo da _view_ no MVC. Esta modificação mantém a estrutura do MVC. Todavia, algumas coisas são alteradas, como a ausência da camada controller e o surgimento da camada templates. <br><br/>
-
 Apesar de não haver controller em django, o encargo atribuído por essa camada ainda é existente. O papel dela é repassado para os vários módulos do framework, com principal destaque para View. Essa camada funciona através de funções com parâmetros específicos que recebem requisições e retornam respostas. As chamadas requisições (request) são ações que dizem o que fazer, como por exemplo, _GET, DELETE, POST_. As respostas são encarregadas pelo retorno do estado do sistema ao usuário. <br><br/>
-
 Diferente da View do MVC que tem o encargo da comunicação com o usuário, no caso do MTV essa função fica com a camada dos templates que são os responsáveis por tais interações. Essas podem ser compostas por HTML, CSS, javascript e etc, todas linguagens voltadas a comunicação visual para o usuário. <br><br/>
-
 O workflow desse modelo começa na requisição do usuário junto ao browser e então ao site. Ao realizar essa ação o arquivo de urls vai redirecioná-lo para a view do aplicativo especifico da requisição feita, esta irá então fazer as manipulações necessárias junto a model que então apresenta as templates, possibilitando assim o usuário visualizar e realizar diferentes operações, como desejar.
+
 --------TODO--------- FALAR SOBRE OS APPS
-##Camadas
+###Camadas
 
 * **Model**: A camada Model é a camada que ira ser responsável pela leitura e escrita dos dados, ela contem a nossas classes que irão se relacionar com o banco de dados, como o framework do django utiliza do Mapeamento de Objetos Relacionais (OMR) para o mapeamento dos dados não sera necessário utilizar de comando SQL para se ter a persistência dos dados no banco de dados.
 * **View**: A camada View sera responsável pela implementação das regras de negocio e das regras de apresentação do nosso sistema, nela é onde vamos nos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas e retornando para o usuário uma resposta,como HTMLs,XML,ou erros encontrados.
