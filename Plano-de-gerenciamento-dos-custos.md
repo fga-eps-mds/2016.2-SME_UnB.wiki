@@ -22,6 +22,24 @@ Os fatores ambientais da organização serão utilizados para explicar algumas v
 Para estimar o custo planejado do projeto, foram levantados alguns pontos como custo das horas de trabalho dos alunos da FGA, atuando como desenvolvedores e gerentes do projeto, máquinas adquiridas.
 
 ##2.3 Determinar o orçamento 
+
+Dado o custo estimado do projeto, conseguimos a partir daí definir o orçamento total do projeto. Este será detalhado na planilha a seguir:
+
 ##2.4 Controlar custos
+Afim de nos auxiliar com o plano de custos e com o controle deste custo, iremos utilizar indicadores, que, no final das contas, nos auxiliam em analisar o valor real, planejado e agregado do projeto. Estes indicadores serão detalhados a seguir, de acordo com o estabelecido no PMBoK:
+
+* Valor Planejado - VP
+* Valor Agregado - VA
+* Custo Real - CR
+* Orçamento do Término - ONT
+* Variação de Custos - VC  - Fórmula = VC = VA - CR
+* Variação de Prazos - VPR  - Fórmula = VPR = VA – VP
+* Variação no Término - VNT  - Fórmula = VNT = ONT – ENT
+* Índice de Desempenho de Custos - IDC  - Fórmula = IDC = VA/CR
+* Índice de Desempenho de Prazos - IDP  - Fórmula = IDP= VA/VP
+* Estimativa de Término - ENT  - Fórmula = ENT = ONT / IDC
+* Estimativa pra Terminar - ETP  - Fórmula = EPT = ENT – ETC
+* Índice de Desempenho para Término - IDPT  - Fórmula = DPT = (ONT – VA)/(ONT – CR)
+
 #3. Documentos padronizados dos custos.
 #4. Ferramentas.
