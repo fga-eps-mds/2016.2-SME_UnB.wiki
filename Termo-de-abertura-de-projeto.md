@@ -144,6 +144,6 @@ O Plano de Riscos contempla os riscos do projeto, seus impactos e estratégias p
 * Sistema é desenvolvido em Python.
 * Os dados disponibilizados pela aplicação não serão públicos.
 
-### 10. Premissas
-* 
+### 10. Premissa
+* O prazo para execução do projeto não será alterado.
 ---
