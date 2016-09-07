@@ -42,6 +42,35 @@ Dado o custo estimado do projeto, conseguimos a partir daí definir o orçamento
 | Internet | 1 rede contratada | R$ 104.90/mês | Não aplicável | Valor Total = 104,90 |
 | Servidor Digital Ocean | 1 servidor alugado | R$ 32.60/mês | Não aplicável | Valor Total = 32,60 |
 
+Para fazer a estimatica do RH para a primeira Release, será contabilizadas as horas que se planeja que um time trabalhe durante uma semana. Sendo que a release coném sete semanas:
+
+Custo total release 1 = (Semanas) * (Horas por semana) * (Números de integrantes) * (Preço da hora por integrante)<br>
+Custo total Release 1 = 7 * 10 * 10 * 16,80 = R$ 11.760,00
+
+Dessa maneira, conseguimos obter o custo do projeto dentro de um determinado tempo de projeto. Assim, para a primeira Release, que tem suas datas estabelecidas no cronograma, terá o custo representado na tabela abaixo:
+
+| Total               | R$ 15.067,62             |
+|---------------------|--------------------------|
+| Custo de RH         | R$ 11.760,00             |
+| Computadores        | 2892*10 = R$ 2892,00     |
+| Ambiente de Reunião | 100*(7/4) = R$ 175,00    |
+| Internet            | 104.90*(7/4) =,R$ 183,57 |
+| Servidor            | 32,60*(7/4) = R$ 57,05   |
+
+Dessa maneira, agora será estimado o custo da Release 2, não levando em consideração as máquinas adquiridas da Release 1. Nesta fase, teremos uma semana a menos, assim, o custo de RH será menor:
+
+| Total               | R$ 10.436,25             |
+|---------------------|--------------------------|
+| Custo de RH         |  R$ 10.080,00            |
+| Ambiente de Reunião | 100*(6/4) = R$ 150,00    |
+| Internet            | 104.90*(6/4) =  R$ 157,35|
+| Servidor            | 32,60*(6/4) = R$ 48,90   |
+
+Sendo assim, a estimativa total do projeto segue a seguinte fórmula:<br>
+Custo total projeto = (custo total r1) + (custo total r2)<br>
+Custo total projeto  = X + Y<br>
+
+
 ##2.4 Controlar custos
 Afim de nos auxiliar com o plano de custos e com o controle deste custo, iremos utilizar indicadores, que, no final das contas, nos auxiliam em analisar o valor real, planejado e agregado do projeto. Estes indicadores serão detalhados a seguir, de acordo com o estabelecido no PMBoK:
 
