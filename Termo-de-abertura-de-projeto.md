@@ -11,6 +11,7 @@
 |22/08/2016|0.7|Tópico 9|Luis Henrique|
 |23/08/2016|0.8|Tópico 10, tópico 11, tópico 12|Luis Henrique|
 |23/08/2016|0.9|Adicionando 5W2H.|Laércio Silva|
+|07/09/2016|1.0|Corrigindo tópicos do documento|Luis Henrique|
 ----
 
 ### 1. Introdução e justificativa
@@ -165,12 +166,7 @@ O prazo total do projeto levando em consideração apenas na disciplina, tem o t
 ### 10. Riscos
 O Plano de Riscos contempla os riscos do projeto, seus impactos e estratégias para solve-los. 
 
-### 11. Premissas
-Há premissas em todo projeto, que na falta delas, ocorre um grande risco ao andamento do projeto, desta forma, é necessário garantir que as mesmas não falhem: 
-* O prazo para a entrega do projeto não será alterado.
-* A quantidade de membros da equipe não será alterada.
-
-### 12. Restrições
+### 11. Restrições
 * Sistema é desenvolvido em Python.
 * Os dados disponibilizados pela aplicação não serão públicos.
 
