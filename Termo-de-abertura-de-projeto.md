@@ -146,4 +146,5 @@ O Plano de Riscos contempla os riscos do projeto, seus impactos e estratégias p
 
 ### 10. Premissa
 * O prazo para execução do projeto não será alterado.
+
 ---
