@@ -18,7 +18,7 @@
 O Sistema de Monitoramento Energético - Universidade de Brasília(**SME-UnB**), consiste em uma aplicação web desenvolvida para auxiliar o monitoramento energético de transdutores instalados em quadros da Universidade de Brasília. 
 A ideia do projeto surgiu a partir da necessidade da Universidade de Brasília(**UnB**) de controlar tanto a quantidade de energia que é gasta em suas dependências, quanto pela necessidade de monitorar o estado dos quadros de energia a qualquer momento.
 
-### 2. Objetivos do Projeto
+### 2. Visão Geral do Produto
 É visado que cada campus contido na **UnB** possa ser capaz de utilizar a ferramenta e ter um maior conhecimento de como está o seu consumo energético ao longo do tempo, possibilitando assim, elaborar possíveis estratégias que auxiliem em sua economia.
 
 Para ter uma visão clara foi usado o mapeamento de atividade no modelo 5W2H:
@@ -42,7 +42,9 @@ Para ter uma visão clara foi usado o mapeamento de atividade no modelo 5W2H:
 * Monitoramento temporal de transdutores.
 
 ### 4. Cronograma de marcos
-Esse cronograma mostra as principais datas do projeto.
+O prazo total do projeto levando em consideração apenas na disciplina, tem o total de 76 dias. Onde a primeira release definimos que ela começou no dia 16/07/2016 após determinamos o projeto escolhido e conversarmos com o cliente, onde essa release vai até o dia 25/09/2016 totalizando em 40 dias. E a segunda release começa logo após o encerramento da que se passou, onde se dá início dia 26/09/2016 até o dia 01/12/2016 totalizando em 36 dias.
+
+Abaixo se encontra então cada marco do projeto:
 
 * Marco 1: 16-17/08/2016
   * Definição do tema e primeira reunião com o cliente.
@@ -69,70 +71,48 @@ Sendo que a equipe é composta por 9 integrantes(Equipe),estudantes de engenhari
 Sendo assim se multiplicarmos os 9 integrantes pelo custo de cada integrante, teremos o custo total do projeto, que é de  R$22.980,00. 
 
 ### 6. Equipe
-A equipe é composta por duas sub-equipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders.
+A equipe é composta por duas sub-equipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders. Onde os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(GPP), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento(MDS) que são os desenvolvedores  dos documentos do sistema e do próprio sistema quanto os próprios membros da gerência.
 
 #### 6.1 Membros
 <table class="tg">
   <tr>
     <th class="tg-yw4l">Integrante</th>
-    <th class="tg-yw4l">Disciplina</th>
-    <th class="tg-yw4l">E-mail</th>
-    <th class="tg-yw4l">Github</th>
-    <th class="tg-yw4l">Papel ou papéis</th>
+    <th class="tg-yw4l">Equipe</th>
+    <th class="tg-yw4l">Responsabilidades</th>
   </tr>
   <tr>
     <td class="tg-yw4l">Laércio Silva</td>
     <td class="tg-yw4l" rowspan="5">GPP</td>
-    <td class="tg-yw4l">laerciossjr@gmail.com</td>
-    <td class="tg-yw4l">laercios</td>
-    <td class="tg-yw4l" rowspan="5">Analista de Requisitos, Gerente de Projeto</td>
+    <td class="tg-yw4l" rowspan="5" >Analista de Requisitos, Gerente de Projeto</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Luis Henrique</td>
-    <td class="tg-yw4l">luishng123@gmail.com</td>
-    <td class="tg-yw4l">luishng</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Tiago Assunção</td>
-    <td class="tg-yw4l">thiagoribeironiquel@hotmail.com</td>
-    <td class="tg-yw4l">tiagoassuncao</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Thiago Ramires</td>
-    <td class="tg-yw4l">thiagor.kairala@gmail.com</td>
-    <td class="tg-yw4l">thiagokairala</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Vinicius Bandeira</td>
-    <td class="tg-yw4l">bandeiravinicius0@gmail.com</td>
-    <td class="tg-yw4l">viniciusbandeira</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Caio Gabriel</td>
     <td class="tg-yw4l" rowspan="5">MDS</td>
-    <td class="tg-yw4l">caiohgabriel@gmail.com</td>
-    <td class="tg-yw4l">CaioGabrielAraujo</td>
     <td class="tg-yw4l" rowspan="5">Arquiteto de Software, Analista de Requisitos, Desenvolvedor, Testador</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Fernando Ribeiro</td>
-    <td class="tg-yw4l">fernando@aguilar.net.br</td>
-    <td class="tg-yw4l">fernand0aguilar</td>
   </tr>
   <tr>
     <td class="tg-yw4l">João Gabriel</td>
-    <td class="tg-yw4l">joao.saliba2@gmail.com</td>
-    <td class="tg-yw4l">joaosaliba</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Iago Vasconcelos</td>
-    <td class="tg-yw4l">iagovc_2012@hotmail.com</td>
-    <td class="tg-yw4l">IagoCarvalho</td>
   </tr>
   <tr>
     <td class="tg-yw4l">Ulysses Bernard</td>
-    <td class="tg-yw4l">ulysses3353@gmail.com</td>
-    <td class="tg-yw4l">ulyssesBML</td>
   </tr>
 </table>
 
@@ -157,17 +137,13 @@ A influência de pessoas no desenvolvimento do projeto afeta diretamente e indir
 |Professores|Médio|
 |Comunidade contribuidora|Baixo|
 
-### 8. Gerente do projeto
-Os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(**GPP**), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento(**MDS**) quanto os próprios gestores.
-
-### 9. Prazos
-O prazo total do projeto levando em consideração apenas na disciplina, tem o total de 76 dias. Onde a primeira release definimos que ela começou no dia 16/07/2016 após determinamos o projeto escolhido e conversarmos com o cliente, onde essa release vai até o dia 25/09/2016 totalizando em 40 dias. E a segunda release começa logo após o encerramento da que se passou, onde se dá início dia 26/09/2016 até o dia 01/12/2016 totalizando em 36 dias.
-
-### 10. Riscos
+### 8. Riscos
 O Plano de Riscos contempla os riscos do projeto, seus impactos e estratégias para solve-los. 
 
-### 11. Restrições
+### 9. Restrições
 * Sistema é desenvolvido em Python.
 * Os dados disponibilizados pela aplicação não serão públicos.
 
+### 10. Premissas
+* 
 ---
