@@ -22,14 +22,13 @@ Os fatores ambientais da organização serão utilizados para explicar algumas v
 Para estimar o custo planejado do projeto, foram levantados alguns pontos como custo das horas de trabalho dos alunos da FGA, atuando como desenvolvedores e gerentes do projeto, máquinas adquiridas.
 
 | Recurso 	| Descrição 	| Valor 	| Unidade de medida 	| Referência 	|
-|------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|----------------------	|-------------------	|------------------------------------------------------------------------------------------------------	|
-| Desenvolvedor 	| Integrante da equipe responsável pelo desenvolvimento do software do projeto, todos alocados pela disciplina de Metodologia de Desenvolvimento de Software (MDS) 	| R$12.100,00 	| Ano 	| Relatório de Gestão Acadêmica da UnB 2015 http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf 	|
-| Gerente 	| Integrante da equipe responsável pelo gerenciamento da equipe de desenvolvimento do software do projeto, todos alocados pela disciplina de Gerenciamento de Projeto e Portfólios (GPP) 	| R$12.100,00 	| Ano 	| Relatório de Gestão Acadêmica da UnB 2015 http://www.dpo.unb.br/documentos/Relatorio_Gestao_2015.pdf 	|
+|------------------------	|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|----------------------	|-------------------	|-------------------------------------------------------------------------------------------------------	|
+| Desenvolvedor 	| Integrante da equipe responsável pelo desenvolvimento do software do projeto, todos alocados pela disciplina de Metodologia de Desenvolvimento de Software (MDS) 	| R$12.100,00 	| Ano 	| Relatório de Gestão Acadêmica da UnB 2015 http://www.dpo.unb.br/documentos /Relatorio_Gestao_2015.pdf 	|
+| Gerente 	| Integrante da equipe responsável pelo gerenciamento da equipe de desenvolvimento do software do projeto, todos alocados pela disciplina de Gerenciamento de Projeto e Portfólios (GPP) 	| R$12.100,00 	| Ano 	| Relatório de Gestão Acadêmica da UnB 2015 http://www.dpo.unb.br/documentos/ Relatorio_Gestao_2015.pdf 	|
 | Computadores 	| Máquinas adquiridas para que toda a equipe do projeto 	| 2892,00 	| Unidade 	| Média do preço dos notebooks da equipe 	|
 | Ambiente de Reunião 	| Local alugado para executar as reuniões 	| Verificar 	| Mês 	| Verificar 	|
 | Internet 	| Internet utilizada para o desenvolvimento das atividades - 15 mb 	| R$ 104.90 	| Mês 	| Tabela de preços da NetVirtua 	|
 | Servidor Digital Ocean 	| Servidor utilizado para hospedar o site desenvolvido 	| 10 $ por mês = 32,60 	| Mês 	| Tabela de preços de servidores da Digital Ocean https://www.digitalocean.com/pricing/ 	|
-
 ##2.3 Determinar o orçamento 
 
 Dado o custo estimado do projeto, conseguimos a partir daí definir o orçamento total do projeto. Este será detalhado na planilha a seguir:
