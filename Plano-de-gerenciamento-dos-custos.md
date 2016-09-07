@@ -5,9 +5,9 @@ Para o presente plano será descrito o planejamento de gerenciamento de custos d
 A fim de ter o controle sobre os custos do projeto, iremos utilizar uma sequências de estimativas e compará-las. Primeiramente, iremos definir como os custos serão planejados. Após, na sessão 3, serão definidos os passos para definir os valores: planejados, reais e agregados.
 ##2.1 Planejar o gerenciamento dos custos
 O planejamento de gerenciamento de custos terá como entradas os seguintes artefatos:<br><br>
-* 1. Plano de gerenciamento de projeto<br>
-*2. Termo de abertura do projeto<br>
-*3. Fatores ambientais da organização<br>
+* Plano de gerenciamento de projeto<br>
+* Termo de abertura do projeto<br>
+* Fatores ambientais da organização<br>
 
 O plano de gerenciamento de projetos será utilizado para embasar o momento em que o plano de custos será utilizado, bem como a sua importância dentro do projeto de desenvolvimento.
 Com o termo de abertura do projeto, será possível analisar quais especificações do projeto, quanto à equipe que integrará o grupo de desenvolvimento e de gerenciamento, escopo, prazos estabelecidos para a entrega, custos disponíveis. Todas essas entradas serão úteis para estimarmos os custos planejados.
