@@ -147,4 +147,5 @@ O Plano de Riscos contempla os riscos do projeto, seus impactos e estratégias p
 ### 10. Premissa
 * O prazo para execução do projeto não será alterado.
 * Tornar mais simples o monitoramento do gastos energéticos da Universidade de Brasília.
+
 ---
