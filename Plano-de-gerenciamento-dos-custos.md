@@ -42,4 +42,9 @@ Afim de nos auxiliar com o plano de custos e com o controle deste custo, iremos 
 * Índice de Desempenho para Término - IDPT  - Fórmula = DPT = (ONT – VA)/(ONT – CR)
 
 #3. Documentos padronizados dos custos.
+Planilha de Horas - Utilizado para monitorar o tempo de trabalho gasto pelos integrantes da equipe.
+
 #4. Ferramentas.
+Gantter for Google Drive - Cronograma utilizado para acompanhar e gerenciar as atividades estipuladas
+
+Google Drive - Armazenamento das planilhas do projeto, bem como as estimativas.
