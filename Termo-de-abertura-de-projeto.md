@@ -144,7 +144,7 @@ O Plano de Riscos contempla os riscos do projeto, seus impactos e estratégias p
 * Sistema é desenvolvido em Python.
 * Os dados disponibilizados pela aplicação não serão públicos.
 
-### 10. Premissa
+### 10. Premissas
 * O prazo para execução do projeto não será alterado.
 * Tornar mais simples o monitoramento do gastos energéticos da Universidade de Brasília.
 
