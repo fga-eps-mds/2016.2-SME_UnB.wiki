@@ -13,7 +13,7 @@
 > [~Plano de gerenciamento do escopo](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-do-escopo) <br>
 > [~Plano de gerenciamento do projeto](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-do-projeto) <br>
 > [~Plano de gerenciamento dos riscos](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-dos-riscos) <br>
-> [~Plano de gerenciamento dos recursos humanos](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-dos-recursos-humanos) <br>
+> [Plano de gerenciamento dos recursos humanos](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-dos-recursos-humanos) <br>
 > [Plano de gerenciamento das comunicações](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-das-comunica%C3%A7%C3%B5es) <br>
 > [Plano de gerenciamento dos custos](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-dos-custos) <br>
 > [~Plano de gerenciamento do cronograma](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-do-cronograma) <br>
