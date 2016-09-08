@@ -10,21 +10,21 @@ Para o desenvolvimento do projeto foi preparado uma máquina virtual, utilizando
 
 |Ferramenta/tecnologia|Descrição|Versão|
 |:---------------------------:|-------------|---------|
-|Python|Linguagem de programação utilizada para o desenvolvimento| alskjdf|
-|Django|Framework web para a linguagem python |     |
-|PostgreeSql|Banco de dados relacional open source|    |
-|Git|Ferramenta para o controle de versão do código fonte |   |
-|GitHub|Repositório git para hospedagem do controle de versão, assim como do código|   |
-|Vagrant|Ferramenta de virtualização|      |
-|Chef|Ferramenta para criar _shellscript_ apartir da linguagem ruby|  |
+|Python|Linguagem de programação utilizada para o desenvolvimento|2.7|
+|Django|Framework web para a linguagem python |1.9.8|
+|PostgreeSql|Banco de dados relacional open source|9.6|
+|Git|Ferramenta para o controle de versão do código fonte |2.10.0|
+|GitHub|Repositório git para hospedagem do controle de versão, assim como do código|N/A|
+|Vagrant|Ferramenta de virtualização|1.8.5|
+|Chef|Ferramenta para criar _shellscript_ apartir da linguagem ruby|0.17.17|
 |Bootstrap|Framewor Css para simplificar o desenvolvimento front-end| 3 |
-|Travis CI| Ferramenta de integração contínua |   |
-|Nosetests| Ferramenta para executar testes unitários no sistema|       |
-|Selenium| Ferramenta para criar testes de interface no sistema |    |
-|Nginx | Servidor de aplicações web |    |
+|Travis CI| Ferramenta de integração contínua |N/A|
+|Nosetests| Ferramenta para executar testes unitários no sistema|1.3.7|
+|Selenium| Ferramenta para criar testes de interface no sistema |2.0|
+|Nginx | Servidor de aplicações web |1.10.1|
 |Unicorn | ???? |   |
 |Fabric | ?????? |    |
-| Codeclimate | Ferramenta online para análise de qualidade|     |
+| Codeclimate | Ferramenta online para análise de qualidade|N/A|
 
 ## Repositório
 
