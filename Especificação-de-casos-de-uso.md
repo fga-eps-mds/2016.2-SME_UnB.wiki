@@ -44,7 +44,7 @@ Dados cadastrais referente ao novo usuário devem estar disponíveis no banco de
 ###Descrição: 
 Acesso dos usuários ao ambiente do SME.
 ###Atores:
-Administrador/Fujncionário
+Administrador/Funcionário
 ----------------------------------------
 ##Fluxos:
 ###Principal
@@ -54,9 +54,9 @@ Administrador/Fujncionário
 
 ###Alternativo
 FA1 - No passo 2 do fluxo principal o sistema invalida os dados de acesso inseridos.
-      1. O usuário deixou um campo de dados em branco.
-      2. O usuário não possui cadastro.
-      3. O usuário preencheu um campo com dados inválidos.
+1. O usuário deixou um campo de dados em branco.
+2. O usuário não possui cadastro.
+3. O usuário preencheu um campo com dados inválidos.
 
 ##Regras de negócio: 
 -
