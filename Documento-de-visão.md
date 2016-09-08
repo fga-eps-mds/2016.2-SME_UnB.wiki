@@ -129,14 +129,14 @@ O sistema deverá:
 
 ###7.3 Requisitos Não Funcionais
 O sistema deverá:
-1. Funcionar como aplicação web.
-2. Estar online 24/7.
-3. Possuir uma segurança interna para proteção da informação.
-4. Manter os dados cadastrais de usuarios armazenados.
-5. Manter os dados dos sensores armazenados.
-6. As requisições e respostas de páginas sem busca de dados devem ocorrer em menos de 3 segundos
-7. Requisições em páginas com busca de dados no banco devem ocorrer em tempo menor que 5 segundos.
-8. O sistema deve possuir uma interface amigavel, com suas funcionalidades bem estruturadas, e bem localizadas. Possibilitando uma navegação clara aos usuários não técnicos que a utilizarão.
+
+* Funcionar como aplicação web, rodando em todos os sistemas operacionais que disponham de algum destes navegadores (Google Chrome, Mozilla Firefox).
+* Estar online 24/7.
+* Possuir uma segurança interna para proteção da informação.
+* Manter a integridade dos dados armazenados. Sejam estes cadastrais, ou os dados obtidos pelas análises.
+* As requisições e respostas de páginas sem busca de dados devem ocorrer em tempo menor que 3 segundos.
+* Requisições em páginas com busca de dados no banco devem ocorrer em tempo menor que 5 segundos.
+* O sistema deve possuir uma interface amigável para com o usuário, com suas funcionalidades bem estruturadas, e bem localizadas. Possibilitando uma navegação clara aos usuários não técnicos que a utilizarão.
 
 
 
