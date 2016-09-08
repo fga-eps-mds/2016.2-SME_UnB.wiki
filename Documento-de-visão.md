@@ -15,7 +15,7 @@
 | 0.2           | 19/08/2016 | Evolução: Introdução, necessidades, Visão geral | fernando Aguilar |
 | 0.3           | 23/08/2016 | Evolução: estrutura geral e correções | Caio Gabriel, Fernando Aguilar, Iago Carvalho, Ulysses Lara |
 | 0.4           | 27/08/2016 | Evolução: Sentença de posição do produto| Joao Gabriel |
-
+|0.5            | 07/09/2016 | Evolução: Requisitos funcionais e não funcionais, Correções ortográficas e gramaticais | Fernando Aguilar
 ----------------------------------------
 
 ----------------------------------------
@@ -115,11 +115,28 @@ As funcionalidades que não devem ser priorizadas são:
 -Sistema de alarme
 
 
+##7 Requisitos e Restições
 
+###7.1 Restrições do sistema
+Visto que todo o sistema e suas documentações estão em portugês, e como planejado, atenderá somente a um grupo fechado de pessoas da Universidade de Brasília, existe uma dificuldade de comunicação com usuários e/ou desenvolvedores não falantes do idioma local.
 
+###7.2 Requisitos Funcionais
+O sistema deverá:
+* Realizar e validar de acordo com as regras de negócio, o cadastro de novos usuários.
+* Cadastrar novos dispositivos (Transdutores), assim como gerenciá-los.
+* Gerar relatórios referente aos dados obtidos,  assim como visualizá-los e simular faturas de acordo com o desejo do usuário. Todos dentro de parâmetros definidos posteriormente no sistema.
+* Permitir o login dos usuários no sistema, utilizando como parâmetro o e-mail e a senha.
 
+###7.3 Requisitos Não Funcionais
+O sistema deverá:
 
-
+* Funcionar como aplicação web, rodando em todos os sistemas operacionais que disponham de algum destes navegadores (Google Chrome, Mozilla Firefox).
+* Estar online 24/7.
+* Possuir uma segurança interna para proteção da informação.
+* Manter a integridade dos dados armazenados. Sejam estes cadastrais, ou os dados obtidos pelas análises.
+* As requisições e respostas de páginas sem busca de dados devem ocorrer em tempo menor que 3 segundos.
+* Requisições em páginas com busca de dados no banco devem ocorrer em tempo menor que 5 segundos.
+* O sistema deve possuir uma interface amigável para com o usuário, com suas funcionalidades bem estruturadas, e bem localizadas. Possibilitando uma navegação clara aos usuários não técnicos que a utilizarão.
 
 
 

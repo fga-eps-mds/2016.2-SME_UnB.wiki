@@ -1,1 +1,7 @@
-#Plano de gerenciamento do escopo
+#### Histórico de Revisões
+
+|Data|Versão|Descrição|Autor|
+|----|------|---------|-------|
+---
+
+# Plano de gerenciamento do escopo

@@ -10,7 +10,8 @@
 |0.2  | 02/09/2016        |Realizações de caso de uso    | João Gabriel   |
 |0.3       |  02/09/2016       | Desenvolvimento Visão da Implementação (Visão Geral, Camadas)   | Ulysses Lara |
 |0.4           | 03/09/2016    | Implementação na wiki, correções | Iago Carvalho |
-|0.5           | 04/09/2016    | Estrutura, Evolução (Visao de implementação, introdução), correções gramaticais| Ferbabdi Aguilar|  
+|0.5           | 04/09/2016    | Estrutura, Evolução (Visao de implementação, introdução), correções gramaticais| Fernando Aguilar|
+|0.6            | 07/09/2016  | Evolução: Visão de implementação, visão de casos de uso. | Fernando Aguilar|
 ----------------------------------------
 
 ----------------------------------------
@@ -71,12 +72,18 @@ A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibi
 ----------------------------------------
 #4. Visão da Implementação  
 
-A arquitetura _model templates view_ (MTV) como discutido anteriormente, é uma variação do modelo _model view controller_ (MVC). Essa mudança ocorre pois no framework django algumas lógicas que ficariam na controller estão localizadas na model. Explicando de forma não tão detalhada, a _view_ no django se assemelha ao que conhecemos pela _controller_ do MVC, enquanto os _templates_ do django é algo proximo da _view_ no MVC. Esta modificação mantém a estrutura do MVC. Todavia, algumas coisas são alteradas, como a ausência da camada controller e o surgimento da camada templates. <br><br/>
-Apesar de não haver controller em django, o encargo atribuído por essa camada ainda é existente. O papel dela é repassado para os vários módulos do framework, com principal destaque para View. Essa camada funciona através de funções com parâmetros específicos que recebem requisições e retornam respostas. As chamadas requisições (request) são ações que dizem o que fazer, como por exemplo, _GET, DELETE, POST_. As respostas são encarregadas pelo retorno do estado do sistema ao usuário. <br><br/>
+A arquitetura _model templates view_ (MTV) como discutido anteriormente, é uma variação do modelo _model view controller_ (MVC). Essa mudança ocorre pois no framework Django algumas lógicas que ficariam na controller estão localizadas na model. Explicando de forma não tão detalhada, a _view_ no Django se assemelha ao que conhecemos pela _controller_ do MVC, enquanto os _templates_ do Django é algo proximo da _view_ no MVC. Esta modificação mantém a estrutura do MVC. Todavia, algumas coisas são alteradas, como a ausência da camada controller e o surgimento da camada templates. <br><br/>
+Apesar de não haver controller em Django, o encargo atribuído por essa camada ainda é existente. O papel dela é repassado para os vários módulos do framework, com principal destaque para View. Essa camada funciona através de funções com parâmetros específicos que recebem requisições e retornam respostas. As chamadas requisições (request) são ações que dizem o que fazer, como por exemplo, _GET, DELETE, POST_. As respostas são encarregadas pelo retorno do estado do sistema ao usuário, podendo esta ser um warning ou mesmo uma outra página da aplicação. <br><br/>
 Diferente da View do MVC que tem o encargo da comunicação com o usuário, no caso do MTV essa função fica com a camada dos templates que são os responsáveis por tais interações. Essas podem ser compostas por HTML, CSS, javascript e etc, todas linguagens voltadas a comunicação visual para o usuário. <br><br/>
 O workflow desse modelo começa na requisição do usuário junto ao browser e então ao site. Ao realizar essa ação o arquivo de urls vai redirecioná-lo para a view do aplicativo especifico da requisição feita, esta irá então fazer as manipulações necessárias junto a model que então apresenta as templates, possibilitando assim o usuário visualizar e realizar diferentes operações, como desejar.
 
---------TODO--------- FALAR SOBRE OS APPS
+É importante ressaltar e explicar a existência dos _Django Applications_. Uma das principais características do framework, que garante o reaproveitamento dos componentes e a flexibilidade de código. Segundo a documentação do django, 
+> "Um App é uma aplicação web que faz alguma coisa - Ex., um weblog ou um simples formulário."
+
+Esta definição abrange toda a flexibilidade do conceito, mas na prática dificulta bastante o seu entendimento, pois os apps não são exatamente aplicações web, e sim funcionalidades web. É possível sim fazer todo um projeto utilizando apenas um app, porém esta é uma prática bastante incorreta. Vale ressaltar também o fato que é importante que o app seja bastante específico em sua responsabilidade. Isto viabiliza o reaproveitamento e simplifica a manutenção do código. 
+
+Uma boa composição dos apps garante em certo nível, a qualidade do projeto. Permitindo uma melhor organização dos componentes implementados, assim como um baixo nível de acoplamento, facilitando a sustentabilidade do sistema.
+<br></br>
 ###Camadas
 
 * **Model**: A camada Model é a camada que ira ser responsável pela leitura e escrita dos dados, ela contem a nossas classes que irão se relacionar com o banco de dados, como o framework do django utiliza do Mapeamento de Objetos Relacionais (OMR) para o mapeamento dos dados não sera necessário utilizar de comando SQL para se ter a persistência dos dados no banco de dados.
@@ -85,7 +92,7 @@ O workflow desse modelo começa na requisição do usuário junto ao browser e e
 
 ----------------------------------------
 #5. Visão de casos de uso <br><br/>
-Add imagem após correção <br><br/>
+![Diagrama de Casos de Uso](http://i.imgur.com/tTCOtgB.jpg)
 
 ---------------------------------------
 

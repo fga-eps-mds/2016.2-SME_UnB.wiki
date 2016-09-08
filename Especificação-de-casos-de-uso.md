@@ -1,6 +1,6 @@
 ***
 # Especificação de casos de uso
-##EUC 01 - Cadastrar Usuário
+#EUC 01 - Cadastrar Usuário
 ***
 ##Descrição: 
 Cadastro de um novo usuário para utilização do sistema. Funcionalidades liberadas e tipo de usuário cadastrado não são definidas nesta especificação de caso de uso.
@@ -15,13 +15,15 @@ Administrador
 2. O sistema valida os dados inseridos. [FA1] [RN02]
 3. O sistema salva os dados.
 4. O usuário poderá ver o próprio perfil.
-5. O caso de uso se encerra <br><br/>
+5. O caso de uso se encerra 
+
 ###Alternativo
-FA1 - No passo 2 do fluxo principal, o sistema invalida um dos dados inseridos no formulário.
-1. O sistema exibe mensagem de erro para o  administrador
-2. Administrador corrige os dados.
-3. O administrador reenvia os dados.
-4. Retorna  para 2 do fluxo principal.
+
+1. FA1 - No passo 2 do fluxo principal, o sistema invalida um dos dados inseridos no formulário.
+2. O sistema exibe mensagem de erro para o  administrador
+3. Administrador corrige os dados.
+4. O administrador reenvia os dados.
+5. Retorna  para 2 do fluxo principal.
 
 ---
 
@@ -33,6 +35,52 @@ Dados cadastrais referente ao novo usuário devem estar disponíveis no banco de
 
 ---
 ##Regras de negócio
-RN01: O campo de texto para a entrada do nome, assim como o campo do e-mail não podem estar em branco.
-RN02: O campo de texto para senha deve ser maior que 6 caracteres e menor que 15 caracteres. Podendo estes variar entre os caracteres contidos na tabela ASC2.
-***
+* RN01: O campo de texto para a entrada do nome, assim como o campo do e-mail não podem estar em branco.
+* RN02: O campo de texto para senha deve ser maior que 6 caracteres e menor que 15 caracteres. Podendo estes variar entre os caracteres contidos na tabela ASC2.
+
+----------------------------------------
+
+#EUC 02 - Efetuar login
+
+
+----------------------------------------
+
+#EUC 03 - Gerenciar permissões de acesso
+----------------------------------------
+###Descrição: 
+O administrador do sistema irá gerenciar, validando ou impedindo as ações que um usuário pode executar no ambiente online SME e definir os tipos de dados que poderão ser visualizados pelo mesmo.
+###Atores:
+Administrador
+
+------------------------------------------
+##Fluxos:
+###Principal
+1. O administrador visualiza uma lista de usuários cadastrados.[FA1]
+2. O administrador seleciona um usuário cadastrado.
+3. O sistema mostra os dados do usuário pesquisado.
+4. O administrador faz uma alteração no nível de permissão de um usuário [FA2]
+
+###Alternativo
+
+* FA1 - No  passo 1 do fluxo principal o sistema não possui nenhum usuário cadastrado
+* FA2- No passo 4 do fluxo principal os dados do usuário não possuem os requisitos necessários para ganhar um nível de permissão
+
+##Regras de negócio: 
+-
+
+##Precondições:
+
+O sistema possuir usuários cadastrados
+
+##Pós-condições:
+
+Usuário ganha ou perde permissões para acessar novos tipos de dados no sistema 
+
+------------------------------------
+
+#EUC 04 - Gerar relatórios
+
+------------------------------------
+
+
+
