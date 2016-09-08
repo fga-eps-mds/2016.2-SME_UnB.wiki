@@ -3,10 +3,9 @@
 ### GPP
 ##Artefatos gerenciais
 > [Termo de abertura de projeto](https://github.com/fga-gpp-mds/2016.2-Time07/wiki/Termo-de-abertura-de-projeto) <br>
-> [~Estrutura analítica do projeto](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Estrutura-anal%C3%ADtica-do-projeto) <br>
 > [Cronograma](https://www.smartapp.com/gantterforgoogledrive/index.html?fileID=0B79cPPemOTaTMkxuS2NiUnRjOVE#) <br>
 > [~Reuniões](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Reuni%C3%B5es) <br>
-> [EAP](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/imgs/eap.png) <br>
+> [Estrutura analítica do projeto - EAP](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/imgs/eap.png) <br>
 
 ---
 ## Planos do projeto
