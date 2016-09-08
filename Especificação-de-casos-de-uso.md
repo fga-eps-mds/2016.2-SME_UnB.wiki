@@ -41,9 +41,36 @@ Dados cadastrais referente ao novo usuário devem estar disponíveis no banco de
 ----------------------------------------
 
 #EUC 02 - Efetuar login
-
-
+###Descrição: 
+Acesso dos usuários ao ambiente do SME.
+###Atores:
+Administrador/Fujncionário
 ----------------------------------------
+##Fluxos:
+###Principal
+1. O usuário insere o email de acesso.
+2. O usuário insere a senha de acesso.
+3. O sistema valida se os dados informados estao cadastrado[FA01].
+
+###Alternativo
+FA1 - No passo 2 do fluxo principal o sistema invalida os dados de acesso inseridos.
+      1. O usuário deixou um campo de dados em branco.
+      2. O usuário não possui cadastro.
+      3. O usuário preencheu um campo com dados inválidos.
+
+##Regras de negócio: 
+-
+
+##Precondições:
+Um cadastro prévio realizado por outro administrador
+
+##Pós-condições:
+Login efetuado com sucesso e acesso a dashboard
+O usuário ganha permissões do sistema
+
+
+
+------------------------------------------
 
 #EUC 03 - Gerenciar permissões de acesso
 ----------------------------------------
