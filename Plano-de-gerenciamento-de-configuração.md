@@ -28,10 +28,11 @@ Para o desenvolvimento do projeto foi preparado uma máquina virtual, utilizando
 
 ## Repositório
 
-O projeto faz parte de um projeto _open source_ que se encontra no endereço [](https://gitlab.com/brenddongontijo/SME-UnB/) como _upstream_, e o código desenvolvido durante o projeto estará disponível em [](https://github.com/fga-gpp-mds/2016.2-SME_UnB).
+O projeto faz parte de um projeto _open source_ que se encontra no endereço  https://gitlab.com/brenddongontijo/SME-UnB/ como _upstream_, e o código desenvolvido durante o projeto estará disponível em https://github.com/fga-gpp-mds/2016.2-SME_UnB.
 
 ## Estrutura do repositório
- AQUI ENTRA A IMAGEM DO REPO
+
+![](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/imgs/estrutura_repositorio.png)
 
 A branch master_upstream é a branch master do repositório oficial, seguida pela master, a qual é a última versão estável do código, em seguida vem a dev, na qual estão todas as funcionalidades em homologação, e finalmente cada uma das branchs de features, as quais derivam da branch dev.
 
