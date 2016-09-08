@@ -45,18 +45,19 @@ Dados cadastrais referente ao novo usuário devem estar disponíveis no banco de
 Acesso dos usuários ao ambiente do SME.
 ###Atores:
 Administrador/Funcionário
+
 ----------------------------------------
 ##Fluxos:
 ###Principal
 1. O usuário insere o email de acesso.
 2. O usuário insere a senha de acesso.
-3. O sistema valida se os dados informados estao cadastrado[FA01].
+3. O sistema valida se os dados informados estao cadastrado[FA1].
 
 ###Alternativo
-FA1 - No passo 2 do fluxo principal o sistema invalida os dados de acesso inseridos.
-1. O usuário deixou um campo de dados em branco.
-2. O usuário não possui cadastro.
-3. O usuário preencheu um campo com dados inválidos.
+FA1. No passo 2 do fluxo principal o sistema invalida os dados de acesso inseridos.
+* 1. O usuário deixou um campo de dados em branco.
+* 2. O usuário não possui cadastro.
+* 3. O usuário preencheu um campo com dados inválidos.
 
 ##Regras de negócio: 
 -
