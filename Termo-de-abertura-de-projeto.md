@@ -33,6 +33,7 @@ Para ter uma visão clara foi usado o mapeamento de atividade no modelo 5W2H:
 ### 3. Escopo(e não escopo) do projeto
 **É escopo do projeto:**
 * Login.
+* Cadastro de usuários
 * Geração de relatórios.
 * Gráficos de consumo, demanda e afins.
 
