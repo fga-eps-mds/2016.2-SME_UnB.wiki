@@ -15,7 +15,7 @@
 | 0.2           | 19/08/2016 | Evolução: Introdução, necessidades, Visão geral | fernando Aguilar |
 | 0.3           | 23/08/2016 | Evolução: estrutura geral e correções | Caio Gabriel, Fernando Aguilar, Iago Carvalho, Ulysses Lara |
 | 0.4           | 27/08/2016 | Evolução: Sentença de posição do produto| Joao Gabriel |
-
+|0.5            | 07/09/2016 | Evolução: Requisitos funcionais e não funcionais, Correções ortográficas e gramaticais | Fernando Aguilar
 ----------------------------------------
 
 ----------------------------------------
