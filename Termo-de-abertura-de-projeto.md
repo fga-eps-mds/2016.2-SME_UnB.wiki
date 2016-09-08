@@ -68,8 +68,8 @@ O projeto ocorrerá em um período de 15 semanas durante um semestre com data fi
 
 Deste modo cada aluno irá custar R$2.520 ao projeto, visto que R$2.520,00 é o resultado da multiplicação de 150 (horas) e de R$16,80 (reais/hora).
 
-Sendo que a equipe é composta por 9 integrantes(Equipe),estudantes de engenharia de software.
-Sendo assim se multiplicarmos os 9 integrantes pelo custo de cada integrante, teremos o custo total do projeto, que é de  R$22.980,00. 
+Sendo que a equipe é composta por 10 integrantes(Equipe),estudantes de engenharia de software.
+Sendo assim se multiplicarmos os 10 integrantes pelo custo de cada integrante, teremos o custo total do projeto, que é de  R$25.500,00. 
 
 ### 6. Equipe
 A equipe é composta por duas sub-equipes que realizam disciplinas diferentes, onde uma está realizando Gestão de Portfólio e Projeto de Software(GPP) e a outra Métodos de Desenvolvimento de Software(MDS) e stakeholders. Onde os gerentes do projetos são os integrantes do curso que estão realizando a disciplina de Gestão de Portfólio e Projeto de Software(GPP), desta forma, esses integrantes possuem autoridade e devem garantir que seus planejamentos sejam seguidos, além de desenvolverem e controlar a equipe por completo, tanto os membros da equipe de desenvolvimento(MDS) que são os desenvolvedores  dos documentos do sistema e do próprio sistema quanto os próprios membros da gerência.
