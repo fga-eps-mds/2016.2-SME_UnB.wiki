@@ -81,6 +81,7 @@ O workflow desse modelo começa na requisição do usuário junto ao browser e e
 > "Um App é uma aplicação web que faz alguma coisa - Ex., um weblog ou um simples formulário."
 
 Esta definição abrange toda a flexibilidade do conceito, mas na prática dificulta bastante o seu entendimento, pois os apps não são exatamente aplicações web, e sim funcionalidades web. É possível sim fazer todo um projeto utilizando apenas um app, porém esta é uma prática bastante incorreta. Vale ressaltar também o fato que é importante que o app seja bastante específico em sua responsabilidade. Isto viabiliza o reaproveitamento e simplifica a manutenção do código. 
+
 Uma boa composição dos apps garante em certo nível, a qualidade do projeto. Permitindo uma melhor organização dos componentes implementados, assim como um baixo nível de acoplamento, facilitando a sustentabilidade do sistema.
 <br></br>
 ###Camadas
