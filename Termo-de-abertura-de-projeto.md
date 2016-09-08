@@ -139,7 +139,7 @@ A influência de pessoas no desenvolvimento do projeto afeta diretamente e indir
 |Comunidade contribuidora|Baixo|
 
 ### 8. Riscos
-O [Plano de gerenciamento dos riscos](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Plano-de-gerenciamento-dos-riscos) contempla os riscos do projeto, seus impactos e estratégias para solve-los. 
+O [plano de gerenciamento dos riscos](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Plano-de-gerenciamento-dos-riscos) contempla os riscos do projeto, seus impactos e estratégias para resolvê-los. 
 
 ### 9. Restrições
 * Sistema é desenvolvido em Python.
