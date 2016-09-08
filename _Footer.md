@@ -1,1 +1,1 @@
-![UnB footer](http://fga.unb.br:8080/marcus.chaffim/imagens/unb-extenso.jpg)
+![UnB footer](http://fga.unb.br:8080/marcus.chaffim/imagens/unb-fga-extenso.jpg)
