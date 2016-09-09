@@ -24,7 +24,7 @@ As organizações entendem a identificação dos possíveis riscos e como resolv
 
 # Identificação dos Riscos
 
-    A identificação dos riscos é um procedimento realizado para cada projeto, pois cada projeto tem um contexto com características e riscos próprios. Sendo que esse procedimento é refeito constantemente durante o projeto, visto que o contexto muda ao longo do tempo e novos riscos surgem ao logo do projeto. Sendo o principal benefício desse processo é a documentação dos riscos conhecidos e a capacidade de antecipar eventos. (PMBOK,2013)
+A identificação dos riscos é um procedimento realizado para cada projeto, pois cada projeto tem um contexto com características e riscos próprios. Sendo que esse procedimento é refeito constantemente durante o projeto, visto que o contexto muda ao longo do tempo e novos riscos surgem ao logo do projeto. Sendo o principal benefício desse processo é a documentação dos riscos conhecidos e a capacidade de antecipar eventos. (PMBOK,2013)
 
 ## Categoria de riscos
 
