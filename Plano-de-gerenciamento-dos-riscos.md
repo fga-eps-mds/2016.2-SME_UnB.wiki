@@ -71,6 +71,7 @@ Foi atribuído as seguintes porcentagens para cada nível de probabilidade de um
 Foi atribuído os seguintes aspectos para cada nível de impacto caso um risco aconteça:
 
 |Impacto|Descrição|Peso|
+|-------|------------------------------------------------|----|
 |Muito Baixo|Irá gerar incomodo aos integrantes.|1|
 |Baixo|Irá impactar pouco no projeto.|2|
 |Médio|Irá prejudicar o projeto de maneira média.|3|
@@ -80,6 +81,7 @@ Foi atribuído os seguintes aspectos para cada nível de impacto caso um risco a
 ## Matriz de probabilidade e impacto
 
 |I*P|1|2|3|4|5|
+|---|-|-|-|-|-|
 |1|1|2|3|4|5|
 |2|2|4|6|8|10|
 |3|3|6|9|12|15|
