@@ -21,9 +21,9 @@ Para o desenvolvimento do projeto foi preparado uma máquina virtual, utilizando
 |Travis CI| Ferramenta de integração contínua |N/A|
 |Nosetests| Ferramenta para executar testes unitários no sistema|1.3.7|
 |Selenium| Ferramenta para criar testes de interface no sistema |2.0|
-|Nginx | Servidor de aplicações web |1.10.1|
-|Unicorn | ???? |   |
-|Fabric | ?????? |    |
+|Nginx | Sevidor HTTP trabalhando como front end de proxy reversa |1.10.1|
+|Unicorn | Servidor de páginas HTTP | 5.0.1  |
+|Fabric | Aplicação de deploy automático  |  2.1.0  |
 | Codeclimate | Ferramenta online para análise de qualidade|N/A|
 
 ## Repositório
