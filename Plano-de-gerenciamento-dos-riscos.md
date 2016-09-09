@@ -5,7 +5,9 @@
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-------|
 |27/08/2016|0.1|Criação do documento de risco|Laércio Silva|
-|07/09/2016|0.2|Correção documento|Laércio Silva|
+|02/09/2016|0.2|Características do risco e detalhamento|Laércio Silva|
+|06/09/2016|0.3|Finalização da tabela de riscos|Laércio Silva|
+|07/09/2016|0.4|Correção documento|Laércio Silva|
 ______________________
 
 # Objetivo
@@ -29,6 +31,8 @@ A identificação dos riscos é um procedimento realizado para cada projeto, poi
 ## Categoria de riscos
 
 Para realizar a categorização dos riscos foi utilizada a Estrutura Analítica de Riscos (EAR), desta maneira, conseguimos ter uma visão de todas as categorias de riscos vistas até o momento.
+
+![EAR](https://lh4.googleusercontent.com/W3jcO6yqSgUtiIg0H8fQ4PO9is4UScIojnMHFF_QhizozLGshPrD-Co7PtBV7rOU0AORbT0N5YyV--4=w1366-h659)
 
 ## Detalhamento de categorias do risco
 Nessa seção trataremos do detalhamento de cada categoria de risco.
