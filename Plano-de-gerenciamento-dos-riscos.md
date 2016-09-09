@@ -96,6 +96,7 @@ Legenda: I - Impacto, P - Probabilidade
 Foi realizado um brainstorm com a equipe de gestores para a definição dos riscos do projeto, bem como seus impactos.
 
 |Categoria|Risco|Efeito|Probabilidade|Impacto|Ação|Estratégia|
+|-----------|-----------------|------------|---------|-----------------|---------|
 |Técnico|A maioria dos integrantes não tem conhecimentos em python.|Desenvolvimento lento e não produtivo, com baixa qualidade.|Média|Alto|Estudos, tutoriais e aula feitas para e equipe para diminuição desse risco.|Mitigar|
 |Técnico|Dificuldades na integração dos módulos já desenvolvidos.|O sistema não funcionará corretamente e não estará de acordo com as expectativas do cliente.|Média|Alto|Comunicação contínua com os clientes do projeto.|Mitigar|
 |Técnico|Falta de internet na hora da reunião e no desenvolvimento dentro da universidade.|Paralisação total ou parcial das atividades desenvolvidas no projeto.|Muito Alta|Médio|Prevenção fazendo o download de tudo que for usar em casa antes de ir trabalhar.|Prevenir e Mitigar|
