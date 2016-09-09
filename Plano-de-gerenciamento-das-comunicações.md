@@ -7,33 +7,31 @@
 |17/08/2016|0.1|Criação do documento de comunicação |Thiago Kairala|
 |21/08/2016|0.2|Correção do documento para incluir a frequência das reuniões e das comunicações|Thiago Kairala|
 |22/08/2016|1.0|Inclusão de embasamento teórico com o PMBOK|Thiago Kairala|
+|09/09/2016|1.1|Revisão e correção de erros|Laércio Silva|
 ______________________
 
 # Objetivo
 
-  O plano de comunicação tem como principal objetivo elencar e categorizar todos os meios de comunicação autorizados para serem utilizados durante um projeto, visando garantir uma comunicação eficaz e segura durante o projeto.
+  O plano de comunicação tem como principal objetivo elencar e categorizar todos os meios de comunicação melhor escolhidos para serem utilizados durante um projeto, visando garantir uma comunicação eficaz e segura durante o projeto.
 
 # Introdução
 
   Segundo o PMBOK o sucesso do gerenciamento de projeto é extremamente dependente de uma comunicação eficaz, podendo esta ser presencial ou online.
 
-  O mal gerenciamento da comunicação em um projeto pode causar uma série de problemas, pr exemplo:
+  O mau gerenciamento da comunicação em um projeto pode causar uma série de problemas, por exemplo:
 
-* A má interepretações de mensagens;
-
-  Este erro pode acarretar e uma ação indesejada que pode vir a gastar recursos financeiros e humanos desnecessariamente.
+* Mensagens mal interpretadas;
+  Este erro pode acarretar em uma ação não desejada que pode vir a despender recursos financeiros e humanos desnecessariamente.
 
 * A entrega de mensagem a um público errado;
-
   Este erro pode ser o motivo de vazamento acidental de informações classificadas, o que pode vir a causar multas e até mesmo quebras de contrato.
-
 * Atraso na entrega de mensagens.
-
   Este erro pode causar ações retardadas, o que poderia aumentar o tamanho de prejuízos causados por ações executadas fora da hora.
+
 
 # Análise dos requisitos de comunicação
 
-A análise dos requisitos de comunicação tem como objetico categorizar quais informações devem ser compartilhadas com cada parte interessada.
+A análise dos requisitos de comunicação tem como objetivo categorizar quais informações devem ser compartilhadas com cada parte interessada.
 
 
 |Informações|Partes interessadas|
@@ -51,7 +49,7 @@ A análise dos requisitos de comunicação tem como objetico categorizar quais i
 |Slack|Média|Comunicação interativa|Troca de mensagens para comunicação rápida entre grupos ou membros específicos|
 |Google drive|Baixa|Comunicação passiva|Troca de documentos antes de estarem prontos, para serem entregues|
 |Hangout|Alta|Comunicação interativa|Reuniões online para troca de informações ou instruções|
-|Telefonia|Extremamente alta|Comunicação interativa|Troca de instruções de alta urgência ou imacto|
+|Telefonia|Extremamente alta|Comunicação interativa|Troca de instruções de alta urgência ou impacto|
 |Reuniões presenciais|Média|Comunicação interativa|Apresentação de resultados, planejamento de novas tarefas, e apresentação de novas instruções|
 
 
@@ -63,7 +61,7 @@ A análise dos requisitos de comunicação tem como objetico categorizar quais i
 |:---:|:---------------------:|:---------------:|
 |General|Todos os membros do time|Ser passado informações gerais de organização e comunicados que devem ser realizadas pelos integrantes do grupo|
 |Conhecimento|Todos os membros do time|Ser passado informações sobre cursos, links para tutoriais e pedaços de código de exemplo|
-|Gpp|Membros da equipe de gestão|Este canal foi desenvolvido para os membros da equipe de gestão se comunicar sobre estratégias, planejamento de atividades, e discuções sobre problemas que merecem atenção|
+|Gpp|Membros da equipe de gestão|Este canal foi desenvolvido para os membros da equipe de gestão se comunicar sobre estratégias, planejamento de atividades, e discurções sobre problemas que merecem atenção|
 |Mds|Membros da equipe de desenvolvimento|Este canal foi criado para que os membros da equipe pudessem se organizar entre si para realizar as tarefas distribuidas pela equipe de gestão, assim como realizar tarefas em equipe|
 |Chats privados|Integrante que enviou assim como o que foi direcionado|Estes canais são para conversas privadas entre os membros da equipe, para passar qualquer informação relativa ao projeto como um todo.|
 
