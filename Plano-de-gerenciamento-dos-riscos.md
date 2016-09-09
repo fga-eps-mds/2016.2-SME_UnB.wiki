@@ -35,28 +35,28 @@ Nessa seção trataremos do detalhamento de cada categoria de risco.
 
 ### Riscos Técnicos
 
-*Domínio Tecnológico: relacionados a tecnologia usada para a realização do projeto.
-*Integrações / Interfaces: contempla integração de partes do sistema já desenvolvido ou uso de interfaces, *dispositivos nos quais terão interação com o sistema.
-*Infraestrutura: riscos relacionados a infraestrutura técnica do projeto como internet e energia elétrica.
+* Domínio Tecnológico: relacionados a tecnologia usada para a realização do projeto.
+* Integrações / Interfaces: contempla integração de partes do sistema já desenvolvido ou uso de interfaces, dispositivos nos quais terão interação com o sistema.
+* Infraestrutura: riscos relacionados a infraestrutura técnica do projeto como internet e energia elétrica.
 
 ### Riscos de Qualidade de Software
-*Confiabilidade: abrange os dados disponibilizados pelo sistema, cálculos e unidades de medida.
-*Usabilidade: considera os aspectos da interface final com o usuário, considerando facilidade de uso.
-*Manutenibilidade: contempla riscos relacionados a facilidade de manutenção do software.
+* Confiabilidade: abrange os dados disponibilizados pelo sistema, cálculos e unidades de medida.
+* Usabilidade: considera os aspectos da interface final com o usuário, considerando facilidade de uso.
+* Manutenibilidade: contempla riscos relacionados a facilidade de manutenção do software.
 
 ### Riscos Organizacionais
-*Estrutura: refere-se ao local de desenvolvimento das atividades do projeto.
+* Estrutura: refere-se ao local de desenvolvimento das atividades do projeto.
 
 ### Risco Externo
-*Política: abrange aspectos políticos da Universidade de Brasília, visto que é um órgão público. 
+* Política: abrange aspectos políticos da Universidade de Brasília, visto que é um órgão público. 
 
 #Riscos de Gerenciamento do Projeto
-*Mudança de escopo: contempla riscos relacionados a erros na abstração do desenvolvimento do software.
-*Prazo inadequado: riscos relacionados ao tempo, bem como erros de planejamento do tempo.
-*Estouro de custo: custos acima do previsto ou muito abaixo do estimado.
-*Inadequação dos RH: recursos humanos incapacitados de realizar tarefas específicas ou a perda de recursos humanos.
-*Comunicação inadequada: riscos que abrangem aspectos de comunicação.
-*Partes Interessadas: desinteresse das partes interessadas bem como o desentendimento entre elas.
+* Mudança de escopo: contempla riscos relacionados a erros na abstração do desenvolvimento do software.
+* Prazo inadequado: riscos relacionados ao tempo, bem como erros de planejamento do tempo.
+* Estouro de custo: custos acima do previsto ou muito abaixo do estimado.
+* Inadequação dos RH: recursos humanos incapacitados de realizar tarefas específicas ou a perda de recursos humanos.
+* Comunicação inadequada: riscos que abrangem aspectos de comunicação.
+* Partes Interessadas: desinteresse das partes interessadas bem como o desentendimento entre elas.
 
 ## Detalhamento das porcentagens e impactos dos riscos
 Foi atribuído as seguintes porcentagens para cada nível de probabilidade de um risco acontecer:
