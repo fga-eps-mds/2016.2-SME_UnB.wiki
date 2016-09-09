@@ -81,15 +81,21 @@ Foi atribuído os seguintes aspectos para cada nível de impacto caso um risco a
 
 ## Matriz de probabilidade e impacto
 
-|I*P|1 |2 |3 |4 |5 |
+|I*P|1P |2P |3P |4P |5P |
 |---|--|--|--|--|--|
-|1  |1 |2 |3 |4 |5 |
-|2  |2 |4 |6 |8 |10| 
-|3  |3 |6 |9 |12|15|
-|4  |4 |8 |12|16|20| 
-|5  |5 |10|15|20|25|
+|1I |1 |2 |3 |4 |5 |
+|2I |2 |4 |6 |8 |10| 
+|3I |3 |6 |9 |12|15|
+|4I |4 |8 |12|16|20| 
+|5I |5 |10|15|20|25|
 
 Legenda: I - Impacto, P - Probabilidade
+
+| I*P | 1 | 2 | 3 | 4 |
+|-----|---|---|---|---|
+| 1   |   |   |   |   |
+| 2   |   |   |   |   |
+| 3   |   |   |   |   |
 
 |I*P|Estratégia|
 |---|----------|
