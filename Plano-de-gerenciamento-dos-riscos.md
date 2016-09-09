@@ -88,6 +88,7 @@ Foi atribuído os seguintes aspectos para cada nível de impacto caso um risco a
 |3 |3 |6 |9 |12|15|
 |4 |4 |8 |12|16|20|
 |5 |5 |10|15|20|25|
+
 Legenda: I - Impacto, P - Probabilidade
 
 |I*P|Estratégia|
