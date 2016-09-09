@@ -88,14 +88,8 @@ Foi atribuído os seguintes aspectos para cada nível de impacto caso um risco a
 | 3 | 3 | 6 | 9 | 12 | 15 |
 | 4 | 4 | 8 | 12 | 16 | 20 | 
 | 5 | 5 | 10 | 15 | 20 | 25 |
-
 Legenda: I - Impacto, P - Probabilidade
 
-| I*P | 1 | 2 | 3 | 4 |
-|-----|---|---|---|---|
-| 1   |   |   |   |   |
-| 2   |   |   |   |   |
-| 3   |   |   |   |   |
 
 |I*P|Estratégia|
 |---|----------|
@@ -115,8 +109,7 @@ Foi realizado um brainstorm com a equipe de gestores para a definição dos risc
 |Qualidade de Software|Falta de facilidade na interface com usuário final.|Usuário final com dificuldades de utilizar o software.|Alta|Médio|Melhorar a interface sempre que for identificado um meio de melhora-la|Mitigar|
 |Qualidade de Software|Demora para o processamento dos dados e geração dos relatórios.|Usuário espera impacientemente os resultados.|Alto|Médio|Análise de qualidade do software, sempre testando o tempo das requisições procurando sempre melhorá-las.|Mitigação|
 |Qualidade de Software|Codificação que não seguiu a folha de estilo.|Manutenção dificultosa, não será manutenível.|Média|Média|Refatoração sempre que o código não seguir a folha de estilo|Mitigar|
-|Organizacionais|Perda do local onde desenvolvemos o projeto|Desenvolvedores podem ficar sem a reunião semanal.|Média
-|Muito Alta|Procurar outro local, sempre tendo um plano B para casos de emergências.|Prevenir e mitigar|
+|Organizacionais|Perda do local onde desenvolvemos o projeto|Desenvolvedores podem ficar sem a reunião semanal.|Média|Muito Alta|Procurar outro local, sempre tendo um plano B para casos de emergências.|Prevenir e mitigar|
 |Exterior|A Universidade de Brasília entrar em greve.|Disciplinas não serão mais lecionadas em consequência o projeto irá perder o ritimo.|Baixa|Muito Alta|Motivar a equipe a recuperar o ritmo.|Mitigar|
 |Gerenciamento do Projeto|Ocorrer um erro no entendimento do problema a ser solucionado.|O produto não será o que o cliente deseja.|Alta|Muito Alta|Comunicação contínua com o cliente|Prevenir e mitigar|
 |Gerenciamento do Projeto|Se o cliente determinar um escopo maior do que podemos desenvolver podemos estourar o prazo.|O produto não será entregue no tempo planejado.|Médio|Alta|Negociação e comunicação contínuas com o cliente.|Mitigar|
