@@ -62,6 +62,7 @@ Nessa seção trataremos do detalhamento de cada categoria de risco.
 Foi atribuído as seguintes porcentagens para cada nível de probabilidade de um risco acontecer:
 
 |Probabilidade|Porcentagem|Peso|
+|-------------|-----------|----|
 |Muito Baixo|0% - 5%|1|
 |Baixo|6% - 10%|2|
 |Médio|11% - 20%|3|
@@ -90,6 +91,7 @@ Foi atribuído os seguintes aspectos para cada nível de impacto caso um risco a
 Legenda: I - Impacto, P - Probabilidade
 
 |I*P|Estratégia|
+|---|----------|
 |1-8|Aceitação|
 |9-16|Mitigação|
 |17-25|Prevenção e mitigação|
