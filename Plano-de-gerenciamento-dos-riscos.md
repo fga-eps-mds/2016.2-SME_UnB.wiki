@@ -8,6 +8,7 @@
 |02/09/2016|0.2|Características do risco e detalhamento|Laércio Silva|
 |06/09/2016|0.3|Finalização da tabela de riscos|Laércio Silva|
 |07/09/2016|0.4|Correção documento|Laércio Silva|
+|09/09/2016|0.5|Complemento da introdução e identificação| Laércio Silva|
 ______________________
 
 # Objetivo
@@ -18,15 +19,12 @@ Este documento tem como objetivo pressupor condições que dispõem de algum ris
 # Introdução
 
 O que é um risco?
-    Risco é a probabilidade de alguma ameça ou acontecimento eventual ocorrer, sendo que esse acontecimento pode refletir positivamente ou negativamente no projeto.
-É essencial em um projeto realizar a identificação dos possíveis riscos e como resolvê-los, visto que imprevistos acontecem mas pode existir um plano de como serão resolvidos. O risco é uma variável que deve ser levada em consideração, pois reflete diretamente aos custos do projeto. Projetos nos quais não levam em conta os riscos, podem acabar tendo um custo estimado mais baixo do que o real e podem não entregar o projeto no prazo correto. 
+    Risco é a probabilidade de alguma ameaça ou acontecimento eventual ocorrer, sendo que esse acontecimento pode refletir positivamente ou negativamente no projeto nos aspectos de custo, qualidade e cronograma.
+As organizações entendem a identificação dos possíveis riscos e como resolvê-los, sob aspectos de incerteza no projeto visto que imprevistos acontecem mas pode existir um plano de como serão resolvidos. O risco é uma variável que deve ser levada em consideração, pois reflete diretamente aos custos e tempo do projeto. (PMBOK,2013)
 
 # Identificação dos Riscos
 
-A identificação dos riscos é um procedimento realizado para cada projeto, pois cada projeto tem um contexto que é relacionando diretamente aos riscos. Sendo que esse procedimento é refeito constantemente durante o projeto, visto que o contexto muda ao longo do tempo e novos riscos surgem ao logo do projeto.
-
-
-
+    A identificação dos riscos é um procedimento realizado para cada projeto, pois cada projeto tem um contexto com características e riscos próprios. Sendo que esse procedimento é refeito constantemente durante o projeto, visto que o contexto muda ao longo do tempo e novos riscos surgem ao logo do projeto. Sendo o principal benefício desse processo é a documentação dos riscos conhecidos e a capacidade de antecipar eventos. (PMBOK,2013)
 
 ## Categoria de riscos
 
