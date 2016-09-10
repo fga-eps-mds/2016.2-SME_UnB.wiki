@@ -87,11 +87,12 @@ Administrador
 2. O administrador seleciona um usuário cadastrado.
 3. O sistema mostra os dados do usuário pesquisado.
 4. O administrador faz uma alteração no nível de permissão de um usuário [FA2]
+5. O caso de uso se encerra. 
 
 ###Alternativo
 
-* FA1 - No  passo 1 do fluxo principal o sistema não possui nenhum usuário cadastrado
-* FA2- No passo 4 do fluxo principal os dados do usuário não possuem os requisitos necessários para ganhar um nível de permissão
+* FA1 - O sistema apresenta uma mensagem dizendo que não possui usuários cadastrados e o caso de uso se encerra.
+* FA2 - No passo 4 do fluxo principal o sistema apresenta uma mensagem dizendo que os dados do usuário não possuem os requisitos necessários para ganhar um nível de permissão e volta para o caso de uso 3 do fluxo principal.
 
 ##Regras de negócio: 
 -
