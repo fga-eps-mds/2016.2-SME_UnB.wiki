@@ -12,7 +12,7 @@
 
   Métricas de software podem ser adquiridas estaticamente ou dinamicamente, e significam diversas coisas diferentes. Para o controle de qualidade do software desenvolvido neste projeto, utilizaremos as ferramentas disponibilizadas pelo _code climate_ para analisar as seguintes métricas:
 
-  * pep8 - estilo de código em python???????
+  * pep8 - Quebras no padrão de código
   * Radon - complexidade ciclomática;
   * Duplication - Duplicação de código;
   * SCSS Lint - estilo de folha de estilo;
