@@ -37,3 +37,9 @@
 #### Análise das métricas
 
 As métricas serão colidas toda vez que uma funcionalidade for requisitar o _merge_ com a _branch master_, garantindo assim, que nenhum código com qualidade inferior as especificações colocadas a cima possa ser colocado em produção.
+
+#### Métricas no _codeclimate_
+
+Para encontrar as métricas no dashboard do _codeclimate_ é necessário acessar o site https://codeclimate.com/github/fga-gpp-mds/2016.2-SME_UnB e acessar o botão de engrenagem, o qual levará para a parte das builds, onde serão encontrados todas as builds.
+
+Entrando na build selecionada, o _codeclimate_ irá mostrar os erros no código e o por que esses pedaços de código são considerados problemáticos.
