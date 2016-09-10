@@ -120,11 +120,11 @@ A equipe é composta por duas sub-equipes que realizam disciplinas diferentes, o
 #### 6.2 Descrição dos pápeis
 |Papel|Responsabilidade|
 |----|------|
-|Analista de Requisitos|Manter, elicitar e controlar os requisitos do projeto.|
-|Arquiteto de Software|Desenvolver a arquitetura do sistema, seguindo os padrões para melhor desenvolvimento e manutenção.|
-|Desenvolvedor|Desenvolver os casos de uso seguindo os padrões estabelecidos de arquitetura e técnicos.|
-|Gerente de Projeto|Controlar, planejar e monitorar o andamento do projeto, levando em consideração o risco e custo.|
-|Testador|Desenvolver e manter testes para o sistema, seguindo especificações estabelecidas.|
+|Analista de Requisitos|Elicitar, controlar e manter os requisitos.|
+|Arquiteto de Software|Desenvolver a arquitetura do projeto, seguindo os melhores padrões para o desenvolvimento e manutenção do projeto.|
+|Desenvolvedor|Desenvolver os casos de uso definidos, acompanhando os padrões definidos.|
+|Gerente de Projeto|Planejar, controlar e monitorar o projeto, em questões de risco e custo.|
+|Testador|Desenvolver e manter testes para o sistema.|
 
 ### 7. Influência dos stakeholders
 A influência de pessoas no desenvolvimento do projeto afeta diretamente e indiretamente nos resultados, as pessoas envolvidas possuem diferentes formas de se envolver no projeto, porém, mesmo assim, elas devem ser levadas em consideração.
