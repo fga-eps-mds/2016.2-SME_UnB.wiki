@@ -120,12 +120,12 @@ Sendo possível ao(s) administrador(es) definir(em) quais funcionários terão a
 #7. Visão Lógica 
 O SME utiliza a base de arquitetura MTV e design responsivo, em que o site se adapta ao browser do usuário, ou seja, os funcionários e o administrador podem acessar os dados a partir do navegador. Esses dois usuários ao entrarem em contato com a aplicação, automaticamente entrarão em contato com a view, no qual contem uma requisição, executando todas as ações logicas.
 
+##Visão geral <br><br/>
+![Visao geral](http://i.imgur.com/2BpEXvU.jpg)
+
 ---------------------------------------
 ---------------------------------------
 
-
-----------------------------------------
-----------------------------------------
 #9. Visão de dados
 
 ---------------------------------------
