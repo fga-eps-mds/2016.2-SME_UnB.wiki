@@ -26,7 +26,7 @@ Para estimar o custo planejado do projeto, foram levantados alguns pontos como c
 | Desenvolvedor 	| Integrante da equipe responsável pelo desenvolvimento do software do projeto, todos alocados pela disciplina de Metodologia de Desenvolvimento de Software (MDS) 	| R$12.100,00 	| Ano 	| Relatório de Gestão Acadêmica da UnB 2015 http://www.dpo.unb.br/documentos /Relatorio_Gestao_2015.pdf 	|
 | Gerente 	| Integrante da equipe responsável pelo gerenciamento da equipe de desenvolvimento do software do projeto, todos alocados pela disciplina de Gerenciamento de Projeto e Portfólios (GPP) 	| R$12.100,00 	| Ano 	| Relatório de Gestão Acadêmica da UnB 2015 http://www.dpo.unb.br/documentos/ Relatorio_Gestao_2015.pdf 	|
 | Computadores 	| Máquinas adquiridas para que toda a equipe do projeto 	| 2892,00 	| Unidade 	| Média do preço dos notebooks da equipe 	|
-| Ambiente de Reunião 	| Local alugado para executar as reuniões 	| Verificar 	| Mês 	| Verificar 	|
+| Ambiente de Reunião 	| Local alugado para executar as reuniões 	| R$ 550,00	| Mês 	| Aluguel da casa de um morador do gama componente do time |
 | Internet 	| Internet utilizada para o desenvolvimento das atividades - 15 mb 	| R$ 104.90 	| Mês 	| Tabela de preços da NetVirtua 	|
 | Servidor Digital Ocean 	| Servidor utilizado para hospedar o site desenvolvido 	| 10 $ por mês = 32,60 	| Mês 	| Tabela de preços de servidores da Digital Ocean https://www.digitalocean.com/pricing/ 	|
 ##2.3 Determinar o orçamento 
@@ -94,4 +94,8 @@ Planilha de Horas - Utilizado para monitorar o tempo de trabalho gasto pelos int
 Gantter for Google Drive - Cronograma utilizado para acompanhar e gerenciar as atividades estipuladas
 
 Google Drive - Armazenamento das planilhas do projeto, bem como as estimativas.
+
+***
+###### Cálculo de RH
+Considerando que o curso de Engenharia de Software, no qual os alunos das disciplinas estão matriculados, exige 240 créditos para um aluno se formar em 5 anos(10 semestres) e que cada crédito corresponde à 15 horas/aula. Sendo assim o custo de formar um aluno na UnB é de 5 vezes o custo anual(R$12.100,00),ou seja, R$60.500,00.Diante disso, é possível concluir que se multiplicarmos 240(créditos) por 15(horas/aula) obtemos o valor total de horas para se formar um aluno da UnB, sendo esse valor total de 3.600 horas. Se dividirmos o custo total de formação(R$60.500,00) pelo total de horas(3.600) teremos o custo da hora de um aluno da UnB, sendo esse valor R$16,80 (reais/hora).O projeto ocorrerá em um período de 15 semanas durante um semestre com data final a apresentação da 2 Release, projeto que no qual cada estudante irá dedicar 10 horas por semana a disciplina, ou seja, haverá um esforço de 150 horas para a disciplina durante o semestre.Deste modo cada aluno irá custar R$2.520 ao projeto, visto que R$2.520,00 é o resultado da multiplicação de 150 (horas) e de R$16,80 (reais/hora).
 
