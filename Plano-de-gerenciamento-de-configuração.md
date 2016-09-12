@@ -39,3 +39,16 @@ A branch master_upstream é a branch master do repositório oficial, seguida pel
 ### Responsabilidades
 
 A equipe de gestão é responsável pela revisão de código, e implementação de algumas funcionalidades, enquanto a equipe de desenvolvimento é responsável pelo desenvolvimento e submissão de _pull requests_.
+
+## Chef
+
+Como citado por [Tiago Assunção](https://github.com/TiagoAssuncao) no [Plano de Gerenciamento de Configuração - WikiLegis](https://github.com/fga-gpp-mds/2016.2-WikiLegis/wiki/Plano-de-Gerenciamento-de-Configuração), a ferramenta utilizada para automatizar ambientes de desenvolvimento. Esta é implementada em [Ruby](https://www.ruby-lang.org/pt/), permitindo a execução de lógicas de programação no momento de configurar o ambiente, possibilitando a manipulação de arquivos, variáveis, pacotes, políticas de permissões, entre outros pontos. O [site oficial](https://www.chef.io/chef/)  apresenta mais informações sobre a mesma. 
+
+Iremos aplicar funcionalidades simples, que executam a instalação na própria máquina do usuário.
+
+### Instalação do Ambiente (Chef)
+Para a configuração do ambiente de desenvolvimento, foi utiliza a tecnologia [Chef](#22-chef). Toda a receita foi desenvolvida em um [repositório](https://gitlab.com/brenddongontijo/SME-UnB/wikis/instalation-guide) aberto. Todo o processo foi dividido em três passos: 
+
+1. Atualização e padronização do sistema
+2. Instalação do ferramental
+3. Configuração do ferramental
