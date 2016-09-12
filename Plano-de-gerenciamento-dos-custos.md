@@ -1,8 +1,8 @@
 # 1. Objetivo do plano de Gerenciamento de custo
-Para o presente plano será descrito o planejamento de gerenciamento de custos do projeto SME-UnB. Este apresentará os custos do projeto, bem como gastos de recurso humano, equipamentos necessários, locação de estabelecimento, dentre outros. 
+Para o presente plano será descrito o planejamento de gerenciamento de custos do projeto SME-UnB. Este apresentará os custos do projeto, bem como gastos de recursos humanos, equipamentos necessários, locação de estabelecimento, dentre outros. 
 
 #2. Método de gerenciamento dos custos.
-A fim de ter o controle sobre os custos do projeto, iremos utilizar uma sequências de estimativas e compará-las. 
+A fim de ter o controle sobre os custos do projeto, iremos utilizar uma sequência de estimativas e compará-las. 
 
 Primeiramente, iremos definir como os custos serão planejados. Após, na sessão 3, serão definidos os passos para definir os valores: planejados, reais e agregados.
 ##2.1 Planejar o gerenciamento dos custos
@@ -42,7 +42,7 @@ Dado o custo estimado do projeto, conseguimos a partir daí definir o orçamento
 | Internet | 1 rede contratada | R$ 104.90/mês | Não aplicável | Valor Total = 104,90 |
 | Servidor Digital Ocean | 1 servidor alugado | R$ 32.60/mês | Não aplicável | Valor Total = 32,60 |
 
-Para fazer a estimatica do RH para a primeira Release, será contabilizadas as horas que se planeja que um time trabalhe durante uma semana. Sendo que a release coném sete semanas:
+Para fazer a estimativa do RH para a primeira Release, serão contabilizadas as horas que se planeja que um time trabalhe durante uma semana. Sendo que a release contém sete semanas:
 
 Custo total release 1 = (Semanas) * (Horas por semana) * (Números de integrantes) * (Preço da hora por integrante)<br>
 Custo total Release 1 = 7 * 10 * 10 * 16,80 = R$ 11.760,00
