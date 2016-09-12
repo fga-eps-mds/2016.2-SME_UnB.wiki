@@ -62,7 +62,7 @@ O sistema será desenvolvido com base no modelo de arquitetura conhecido como MT
 * Controller: É a conexão entre as camadas de Model e View. É utilizada como comunicação entre essas duas camadas de forma a mostrar os dados contidos na camada Model para o usuário na camada View, por exemplo.
 
 ### Metas e Restrições da Arquitetura 
-A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibilidade em elaborar estratégias que auxiliem a definir a estrutura necessária para o desenvolvimento do SME, assim como as restrições e limitações que decorrem no desenvolvimento do software.
+A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibilidade em elaborar estratégias que auxiliem a definir a estrutura necessária para o desenvolvimento do SME-UnB, assim como as restrições e limitações que decorrem no desenvolvimento do software.
 
 * Utilização do Python 2.7
 * Utilização do Framework Django 1.10.8
@@ -99,9 +99,9 @@ Uma boa composição dos apps garante em certo nível, a qualidade do projeto. P
 ---------------------------------------
 #6. Realizações de Casos de Uso
 ##Receber alertas
-Esta é a funcionalidade que possibilita ao administrador do sistema possa receber alertas a respeito dos quadros de energia, tais como  queda do quadro de energia ou picos de energia. 
+Esta é a funcionalidade que possibilita ao administrador do sistema possa receber alertas a respeito dos quadros de energia. 
 ##Cadastrar novos dispositivos
-Assim como nome diz é possível adicionar, editar e excluir os dispositivos, que estarão a mercer da natureza podem apresentar defeitos e ou quebrar, precisando assim remove-los do sistema e acionar um novo.
+Por meio desta funcionalidade é possível adicionar, editar e excluir os dispositivos, que estarão a mercer da natureza podem apresentar defeitos e ou quebrar, precisando assim removê-los do sistema e acionar um novo.
 ##Cadastrar Usuários
 Com esta funcionalidade é possível ao administrador cadastrar novos usuário sendo eles outros administradores ou funcionários.
 ##Gerenciar funcionalidade dos usuários
