@@ -38,7 +38,7 @@ Dado o custo estimado do projeto, conseguimos a partir daí definir o orçamento
 | Equipe de Desenvolvedores | 5 Desenvolvedores | R$16,80 (reais/hora) | Pode ser visto na sessão [Cálculo de RH](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Plano-de-gerenciamento-dos-custos#c%C3%A1lculo-de-rh) | Valor Total = 5(integrantes) * 16,80(custo/hora) = R$ 84,00/hora |
 | Equipe de Gerentes | 5 Gerentes | R$16,80 (reais/hora) | || | Valor Total = 5(integrantes) * 16,80(custo/hora) = R$ 84,00/hora |
 | Computadores | 10 Máquinas estimadas | R$ 2892/unidade | (Quantidade de usuários) * (Preço médio da máquina) | Valor Total = 2892 * 10 = x |
-| Ambiente de Reunião | 1 sala alocada | R$ 400/mês | (Preço do aluguel * quantidade de semanas no mês) | Valor Total = 100 * 4 = 400,00 |
+| Ambiente de Reunião | 1 sala alocada | R$ 400/mês | (Preço do aluguel * quantidade de semanas no mês) | Valor Total = 400 * 4 = 1600,00 |
 | Internet | 1 rede contratada | R$ 104.90/mês | Não aplicável | Valor Total = 104,90 |
 | Servidor Digital Ocean | 1 servidor alugado | R$ 32.60/mês | Não aplicável | Valor Total = 32,60 |
 
@@ -49,20 +49,20 @@ Custo total Release 1 = 7 * 10 * 10 * 16,80 = R$ 11.760,00
 
 Dessa maneira, conseguimos obter o custo do projeto dentro de um determinado tempo de projeto. Assim, para a primeira Release, que tem suas datas estabelecidas no cronograma, terá o custo representado na tabela abaixo:
 
-| Total               | R$ 15.067,62             |
+| Total               | R$ 15.592,62             |
 |---------------------|--------------------------|
 | Custo de RH         | R$ 11.760,00             |
 | Computadores        | 2892*10 = R$ 2892,00     |
-| Ambiente de Reunião | 100*(7/4) = R$ 175,00    |
+| Ambiente de Reunião | 400*(7/4) = R$ 700,00    |
 | Internet            | 104.90*(7/4) =,R$ 183,57 |
 | Servidor            | 32,60*(7/4) = R$ 57,05   |
 
 Dessa maneira, agora será estimado o custo da Release 2, não levando em consideração as máquinas adquiridas da Release 1. Nesta fase, teremos uma semana a menos, assim, o custo de RH será menor:
 
-| Total               | R$ 10.436,25             |
+| Total               | R$ 10.886,25             |
 |---------------------|--------------------------|
 | Custo de RH         |  R$ 10.080,00            |
-| Ambiente de Reunião | 100*(6/4) = R$ 150,00    |
+| Ambiente de Reunião | 400*(6/4) = R$ 600,00    |
 | Internet            | 104.90*(6/4) =  R$ 157,35|
 | Servidor            | 32,60*(6/4) = R$ 48,90   |
 
