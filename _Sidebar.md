@@ -4,7 +4,7 @@
 ##Artefatos gerenciais
 > [Termo de abertura de projeto](https://github.com/fga-gpp-mds/2016.2-Time07/wiki/Termo-de-abertura-de-projeto) <br>
 > [Cronogramas](https://github.com/fga-gpp-mds/2016.2-Time07/wiki/Cronogramas) <br>
-> [~Reuniões](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Reuni%C3%ÂB5es) <br>
+> [Reuniões do projeto](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Reuni%C3%B5es-do-projeto) <br>
 > [EAP](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/imgs/eap.png) <br>
 
 ---
