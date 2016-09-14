@@ -2,7 +2,7 @@
 
 ###1. Identificação da Reunião
 
-**Data:** 13/08/2016
+**Data:** 17/08/2016
 
 **Hora de Início:** 12:00 hrs
 
