@@ -43,3 +43,9 @@
  * Repositório (código): GitHub
  * Repositório (documentos): Google Drive e Wiki (GitHub)
  * Comunicação não presencial: facebook, email, skype, whatsapp
+
+#4. Próximas atividades
+* Alinhar a equipe com o foco do projeto
+* Decidir as proposta de tema
+* Aprendizado de git
+* Definição das atividades da proxima semana enquanto o projeto não foi definido (Atividades de estudo, preenchimento dos quadros de disponibilidade e conhecimento) 
