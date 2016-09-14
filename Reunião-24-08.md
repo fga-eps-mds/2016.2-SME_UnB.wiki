@@ -9,8 +9,8 @@
 **Hora de Término:** 14:41 hrs
 
 **Pauta:**
-Funcionalidades do projeto.
-Reunião presencial com o cliente.
+* Funcionalidades do projeto.
+* Reunião presencial com o cliente.
 
 ###2. Participantes
 |Nome|Disciplina|
