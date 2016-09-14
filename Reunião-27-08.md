@@ -29,6 +29,6 @@
 * Foi mostrado aos integrantes como se fazer e para que server o documento de visão.
 * Integrantes de GPP dividiram tarefas, para planos, EAP e cronograma.
 
-#4. Próximas atividades
+###4. Próximas atividades
 Reunião do dia 31/08 para:
 * Validação do documento de visão.
