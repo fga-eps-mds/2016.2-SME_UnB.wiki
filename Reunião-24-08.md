@@ -35,7 +35,7 @@ parâmetros), sendo que não será possível enviar mais de um alerta no interva
 de 15 minutos.
   * Sistema de funcionalidades
 
-#4. Próximas atividades
+###4. Próximas atividades
 Reunião do dia 27/08 para:
 * Treinamento de Django e estipular o prazo do documento de visão.
 
