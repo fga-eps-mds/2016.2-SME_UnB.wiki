@@ -32,7 +32,7 @@
 
 * Definido as primeiras atividades aos integrantes de MDS e GPP.
 
-#4. Próximas atividades
+###4. Próximas atividades
 Reunião do dia 24/08 para:
 * Reunião presencial com o cliente.
 
