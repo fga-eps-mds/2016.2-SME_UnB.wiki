@@ -30,7 +30,7 @@
 * Foi pedido que os integrantes de MDS, fizessem o diagrama e a especificação de caso de uso até a reunião do dia 10/09.
 * Os integrantes de GPP refinaram os planos de gerenciamento já realizados, organizaram a Wiki do Github e como seriam divididos os outros planos de gerenciamento restantes e responsáveis.
 
-#4. Próximas atividades
+###4. Próximas atividades
 Reunião do dia 08/09 para:
 * Validação do diagrama de caso de uso e algumas especificações.
 * Documento de arquitetura.
