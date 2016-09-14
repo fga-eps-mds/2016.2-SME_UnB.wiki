@@ -28,6 +28,6 @@
 * Ocorreu uma breve discussão de como estava o documento de visão e se era possível sua entrega no sábado (03/09).
 * Foi visto que havia um novo integrante na equipe que sabia bem Django e foi decidido que era necessário um novo treinamento de Django um pouco mais avançado.
 
-#4. Próximas atividades
+###4. Próximas atividades
 Reunião do dia 03/09 para:
 * 2º Treinamento de Django e finalização da iteração.
