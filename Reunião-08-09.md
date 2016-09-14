@@ -31,7 +31,7 @@
 * Foi pedido para os integrantes de MDS começarem a fazer o documento de arquitetura.
 * Foi verificado os planos que não haviam totalmente terminados pelos membros de GPP e então divididos.
 
-#4. Próximas atividades
+###4. Próximas atividades
 Reunião do dia 10/09 para:
 * Validação da especificação de casos de uso.
 * Revisão dos planos de gerenciamento.
