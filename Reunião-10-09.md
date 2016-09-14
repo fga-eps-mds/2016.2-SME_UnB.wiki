@@ -30,7 +30,7 @@
 * Foi validado entre os integrantes de GPP os documentos gerados por MDS (Visao e arquitetura).
 * Foi necessário o grupo de rever o cronograma.
 
-#4. Próximas atividades
+###4. Próximas atividades
 Reunião do dia 15/09 para:
 * Ponto de controle entre os integrantes.
 
