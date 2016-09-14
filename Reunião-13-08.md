@@ -37,7 +37,7 @@
 
 * Foi passado um treinamento de Git para os integrantes de MDS
 
-#4. Próximas atividades
+###4. Próximas atividades
 Reunião do dia 17/08 para:
 * Apresentar a proposta de tema definido.
 * Definição das atividades da equipe desta e próxima semana .
