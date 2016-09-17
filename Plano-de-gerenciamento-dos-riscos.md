@@ -101,6 +101,7 @@ Legenda: I - Impacto, P - Probabilidade
 
 ## Registro dos riscos
 Foi realizado um brainstorm com a equipe de gestores para a definição dos riscos do projeto, bem como seus impactos.
+
 | Categoria | Risco | Efeito | Probabilidade | Impacto | Ação | Estratégia | Responsável |
 |-----------|-------|--------|---------------|---------|------|------------|-------------|
 | Técnico | A maioria dos integrantes não tem conhecimentos em python. | Desenvolvimento lento e não produtivo, com baixa qualidade. | Média | Alto | Mitigar | Estudos, tutoriais e aula feitas para e equipe para diminuição desse risco. | Tiago Assunção |
