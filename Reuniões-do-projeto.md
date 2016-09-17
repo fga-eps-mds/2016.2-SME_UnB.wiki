@@ -8,3 +8,5 @@
 * [Reunião 03-09](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Reuni%C3%A3o-03-09)
 * [Reunião 08-09](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Reuni%C3%A3o-08-09)
 * [Reunião 10-09](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Reuni%C3%A3o-10-09)
+* [Reunião 15-09](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Reuni%C3%A3o-15-09)
+* [Reunião 17-09](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Reuni%C3%A3o-17-09)
