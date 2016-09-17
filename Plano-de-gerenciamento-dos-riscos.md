@@ -120,3 +120,7 @@ Foi realizado um brainstorm com a equipe de gestores para a definição dos risc
 | Gerenciamento do Projeto | Se ocorrer o desentendimento ou o descompromisso com o projeto ou a equipe. | As tarefas poderão se acumular gerando um desconforto para o restante da equipe. | Médio | Alta |  Mitigar | Identificação tentativa de recompromisso e conciliação. | Laércio |
 | Gerenciamento do Projeto | Se ocorrer falta de repasse de informações. | Poderá ocorrer replicação de trabalho e esforço desnecessário. | Médio | Alto | Mitigar | Identificação e conversa para tentar resolver. | Vinicius |
 | Gerenciamento do Projeto | Desanimo ou depressão das partes interessadas no projeto. | Perda de produtividade, produção de artefatos de baixa qualidade. | Médio | Muito Alto | Mitigar e prevenir | Identificação e conversa para tentar resolver. Reuniões descontraídas para não desanimar a equipe. | Laércio |
+
+## Controle dos riscos
+O processo de controle e monitoramento dos riscos serão feitos nas reuniões semanais e serão registrados apenas quando tiverem ações relativas prevenção, mitigação do risco, identificação, aumento de chance do risco, bem como a  transcrição dos riscos que realmente ocorrem e o que foi feito para minimizar ou neutralizar o seu impacto na equipe. Os registros de controle estão presentes no documento de Registro de ocorrência dos riscos.
+
