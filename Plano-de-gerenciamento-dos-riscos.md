@@ -30,7 +30,7 @@ A identificação dos riscos é um procedimento realizado para cada projeto, poi
 
 Para realizar a categorização dos riscos foi utilizada a Estrutura Analítica de Riscos (EAR), desta maneira, conseguimos ter uma visão de todas as categorias de riscos vistas até o momento.
 
-![EAR](https://lh4.googleusercontent.com/W3jcO6yqSgUtiIg0H8fQ4PO9is4UScIojnMHFF_QhizozLGshPrD-Co7PtBV7rOU0AORbT0N5YyV--4=w1366-h659)
+[![EAR](https://s22.postimg.org/8hsckkrrl/SME_Un_B.png)](https://postimg.org/image/yq3h9ybv1/)
 
 ## Detalhamento de categorias do risco
 Nessa seção trataremos do detalhamento de cada categoria de risco.
