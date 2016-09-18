@@ -1,9 +1,9 @@
 ***
 # Especificação de casos de uso
-#EUC 01 - Cadastrar Usuário
+#EUC 01 - Manter Usuário
 ***
 ##Descrição: 
-Cadastro de um novo usuário para utilização do sistema. Funcionalidades liberadas e tipo de usuário cadastrado não são definidas nesta especificação de caso de uso.
+Este caso de uso tem como objetivo que um administrador cadastre, edite ou exclua um usuário.
 ###Atores:
 Administrador
 
@@ -11,32 +11,76 @@ Administrador
 
 ##Fluxos:
 ###Principal
-1. O administrador insere dados no campo do formulário. [RN 01]
-2. O sistema valida os dados inseridos. [FA1] [RN02]
-3. O sistema salva os dados.
-4. O usuário poderá ver o próprio perfil.
-5. O caso de uso se encerra 
+1. O ator seleciona a opção de cadastrar um usuário.[FA01] [FA02]
+2. A aplicação mostra o formulário de cadastro para o administrador.
+3. O ator preenche os campos de cadastro.[RN01]
+4. O ator seleciona a opção de criar usuário.[FA03] [FE01]
+5. O ator é redirecionado para a página do seu perfil.
+6. O caso de uso é encerrado.
 
 ###Alternativo
 
-1. FA1 - No passo 2 do fluxo principal, o sistema invalida um dos dados inseridos no formulário.
-2. O sistema exibe mensagem de erro para o  administrador
-3. Administrador corrige os dados.
-4. O administrador reenvia os dados.
-5. Retorna  para 2 do fluxo principal.
+FA01 - No passo 1 do fluxo principal o administrador seleciona a opção de editar um usuário.
+
+1. O ator seleciona a opção de editar usuário.[FA03]
+2. A aplicação mostra uma lista de usuários editáveis.
+3. O ator seleciona o usuário que deseja editar. 
+4. O ator edita as informações.
+5. O ator seleciona o botão de confirmação de edição. [FE02]
+6. A aplicação salva as alterações de edição.
+7. O sistema mostra uma mensagem de confirmação de edição.
+8. O caso de uso se encerra.    
+
+FA02 - No passo 1 do fluxo principal o ator seleciona a opção de excluir usuário.
+
+1. O ator seleciona a opção excluir usuário.[FA03]
+2. A aplicação mostra uma lista de usuários editáveis.
+3. O ator seleciona o usuário.
+4. O ator seleciona a opção excluir.
+5. O caso de uso se encerra.
+
+FA03 - Nesse passo o usuário pode cancelar o processo.
+    
+1. O ator não deseja realizar a ação e selecionou cancelar.
+2. O sistema retorna para o perfil do ator.
+3. O caso de uso se encerra..
 
 ---
+###Exceção
 
+FE01 - O ator insere algum dado inválido no cadastro.
+
+1. O ator seleciona cadastrar.
+2. O sistema notifica o campo que está inválido``
+3. O ator corrige o(s) dado(s) inválido(s).
+4. O sistema retorna para o passo 4 do fluxo principal.
+
+FE02 - Ator erra algum dado na edição do usuário.
+    
+1. O ator seleciona editar usuário.
+2. O sistema notifica o campo que está inválido.
+3. O ator corrige o(s) dado(s) inválido(s).
+4. Retorna para o passo 5 do FA01.
+
+---
 ###Precondições:
 Existir um administrador no sistema.
+Administrador estar logado no sistema.
 ###Pós-condições:
-Novo funcionário/administrador cadastrado, podendo este ser funcionário ou administrador.
-Dados cadastrais referente ao novo usuário devem estar disponíveis no banco de dados.
+Novo funcionário/administrador cadastrado, editado ou excluído. 
 
 ---
 ##Regras de negócio
-* RN01: O campo de texto para a entrada do nome, assim como o campo do e-mail não podem estar em branco.
-* RN02: O campo de texto para senha deve ser maior que 6 caracteres e menor que 15 caracteres. Podendo estes variar entre os caracteres contidos na tabela ASC2.
+* RN01: Validação dos campos.
+
+| CAMPO           | FORMATO     | OBRIGATORIEDADE |
+|-----------------|:-----------:|----------------:|
+| nome            | -           | sim             |
+| sobrenome       | -           | sim             |
+| email           | -           | sim             |
+| senha           | -           | sim             |
+| tipo de usuário | radiobutton | sim             |
+| permissões      | checkbox    | sim             |
 
 ----------------------------------------
 
