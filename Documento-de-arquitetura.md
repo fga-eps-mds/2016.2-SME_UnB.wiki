@@ -147,6 +147,9 @@ O SME utiliza a base de arquitetura MTV e design responsivo, em que o site se ad
 ---------------------------------------
 ---------------------------------------
 
-#9. Visão de dados
+#8. Visão de dados
+###Diagrama de Classes
+![Visao de classes](http://i.imgur.com/4GGKmbz.png)
 
+---------------------------------------
 ---------------------------------------
