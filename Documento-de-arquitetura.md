@@ -93,7 +93,7 @@ Uma boa composição dos apps garante em certo nível, a qualidade do projeto. P
 
 ----------------------------------------
 #5. Visão de casos de uso <br><br/>
-![Diagrama de Casos de Uso](http://i.imgur.com/tTCOtgB.jpg)
+![Diagrama de Casos de Uso](http://i.imgur.com/G8obs8P.png)
 
 ---------------------------------------
 
@@ -142,7 +142,7 @@ Sendo possível ao(s) administrador(es) definir(em) quais funcionários terão a
 O SME utiliza a base de arquitetura MTV e design responsivo, em que o site se adapta ao browser do usuário, ou seja, os funcionários e o administrador podem acessar os dados a partir do navegador. Esses dois usuários ao entrarem em contato com a aplicação, automaticamente entrarão em contato com a view, no qual contem uma requisição, executando todas as ações logicas.
 
 ##Visão geral <br><br/>
-![Visao geral](http://i.imgur.com/G8obs8P.png)
+![Visao geral](http://i.imgur.com/91eM8U7.jpg)
 
 ---------------------------------------
 ---------------------------------------
