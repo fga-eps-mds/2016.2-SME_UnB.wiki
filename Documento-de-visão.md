@@ -101,8 +101,8 @@ O software proposto inicialmente, tem como funcionalidade principal servir como 
 ###6.3 Suposições e dependências
 O sistema depende de conexão com servidores e sensores que medem os valores do quadro de energia.  Qualquer avaria nessas dependências podem acarretar em um mal funcionamento do programa. Caso os sensores forem de alguma forma danificados, pode ocorrer a armazenagem indevida de dados o que possibilita gerar relatórios e gráficos inválidos. Prováveis erros nos servidores podem ocorrer, tais como sobrecarga ou perca de conexão. Neste caso, o sistema ficará temporariamente fora do ar.  
 
-###6.4 Estimativa do Custo Inicial
-*[Plano de Gerenciamento de Custos] (https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Plano-de-gerenciamento-dos-custos)
+###6.4 Estimativa dos Custos
+> [Plano de Gerenciamento de Custos] (https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Plano-de-gerenciamento-dos-custos)
 
 ###6.5 Precedência e Prioridade
 Devem ser priorizadas no projeto as funcionalidades de: 
