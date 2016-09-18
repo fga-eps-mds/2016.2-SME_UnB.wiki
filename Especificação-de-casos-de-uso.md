@@ -1,7 +1,8 @@
 ***
 # Especificação de casos de uso
+-----------------------------------
 #EUC 01 - Manter Usuário
-***
+-----------------------------------
 ##Descrição: 
 Este caso de uso tem como objetivo que um administrador cadastre, edite ou exclua um usuário.
 ###Atores:
@@ -154,6 +155,44 @@ Usuário ganha ou perde permissões para acessar novos tipos de dados no sistema
 #EUC 04 - Gerar relatórios
 
 ------------------------------------
+###Descrição: 
+Gerar relatórios de dados sobre o consumo de energia em pdf a respeito de voltagem, corrente  e diversos tipos de potência.
+###Atores:
+Administrador, funcionário.
+
+-----------------------------------
+##Fluxos:
+###Principal
+1. O administrador/funcionário faz requisição de relatório.[RN01]
+2. O sistema busca no banco de dados. [FA1]
+3. O sistema procura os dados e envia uma amostra gráfica para o usuário.
+4. Ponto de inclusão do Caso de uso retorna os resultados.
+5. Quem solicitou verá os relatórios.
+6. Quem solicitou pode gerar o documento em pdf.
+7. O caso de uso se encerra.
+
+
+###Alternativo
+* FA1 - No passo 2 do fluxo principal, o acesso aos dados podem falhar devido a um problema no banco (quebra de dados).
+
+1. O sistema envia uma mensagem de erro para o Administrador do sistema, que por vez pode tentar corrigir o erro, ou então buscar o técnico do Banco
+2. Usuário reenviar o pedido de geração de relatório.
+3. Retorna do ponto 2 do fluxo principal.
+
+##Regras de negócio: 
+* RN01:
+Requisição não pode ser nula.
+
+##Precondições:
+
+- Um administrador/funcionário estar logado no sistema.
+- Se funcionário, possuir permissão de acesso aos dados solicitados.
+
+##Pós-condições:
+O documento é gerado.
+
+--------------------------------
+
 
 
 
