@@ -13,6 +13,7 @@
 |0.5           | 04/09/2016    | Estrutura, Evolução (Visao de implementação, introdução), correções gramaticais| Fernando Aguilar|
 |0.6            | 07/09/2016  | Evolução: Visão de implementação, visão de casos de uso. | Fernando Aguilar|
 |0.7            | 13/09/2016  | Evolução: Realização de casos de uso                    | Fernando Aguilar|
+|0.8           | 18/09/2016   | Evolução: Diagrama de casos de uso, Diagrama de classes e Atualização das realizações de casos de Uso. | Fernando Aguilar |
 ----------------------------------------
 
 ----------------------------------------
@@ -99,42 +100,51 @@ Uma boa composição dos apps garante em certo nível, a qualidade do projeto. P
 
 ---------------------------------------
 #6. Realizações de Casos de Uso
-###Receber alertas
-Esta é a funcionalidade que possibilita o administrador do sistema receber alertas a respeito do funcionamento dos quadros de energia.
-###Cadastrar novos dispositivos
-Assim como nome diz, esta funcionalidade permite que o usuário cadastre novos dispositivos no sistema. Dispositivos estes que farão a coleta dos dados a serem trabalhados pelo sistema.
-###Editar dispositivos
-Funcionalidade que permite ao usuário alterar dados relacionados ao cadastro dos dispositivos. Caso ocorra uma atualização ou algo do gênero.
+###6.1 Enviar Alertas
+É definido pelo sistema do transdutor, a função de enviar ao usuário do sistema alguns alertas a respeito do funcionamento deste.
 
-###Excluir dispositivos
+###6.2 Receber alertas
+Esta é a funcionalidade que possibilita o administrador do sistema receber alertas a respeito do funcionamento dos quadros de energia.
+
+###6.3 Manter Dispositivos
+A funcionalidade manter dispositivos se refere à capacidade de gerenciar e supervisionar os dispositivos chamados Transdutores.
+####Este caso de uso pode ser divido em 4 funcionalidades que serão descritas a seguir:
+#####6.3.1 Cadastrar novos dispositivos.
+Assim como nome diz, esta funcionalidade permite que o usuário cadastre novos dispositivos no sistema. Dispositivos estes que farão a coleta dos dados a serem trabalhados pelo sistema.
+#####6.3.2 Editar dispositivos.
+Funcionalidade que permite ao usuário alterar dados relacionados ao cadastro dos dispositivos. Caso ocorra uma atualização ou algo do gênero.
+#####6.3.3 Excluir dispositivos.
 Garante a capacidade de excluir dispositivos do sistema, conforme necessário.
-###Visualizar Dispositivos
+#####6.3.4 Visualizar Dispositivos.
 Permite que o usuário visualize todos os dados referentes aos dispositivos cadastrados previamente.
-###Cadastrar Usuários
-Com esta funcionalidade, o administrador está apto a cadastrar novos usuário sendo eles outros administradores ou funcionários padrão com suas respectivas permissões de acesso.
-###Gerenciar permissões de acesso.
+
+###6.4 Manter Usuários.
+A funcionalidade Manter usuários refere-se à capacidade de gerenciar os registros de usuários do sistema. 
+####Esta pode ser dividida em 4 funcionalidades relacionadas, descritas a seguir:
+#####6.4.1 Cadastrar Usuários.
+Com esta funcionalidade, o administrador e somente este, está apto a cadastrar novos usuário sendo eles outros administradores ou funcionários padrão com suas respectivas permissões de acesso.
+aplicação.
+#####6.4.2 Visualizar usuários.
+Permite que o administrador (ou usuário com a respectiva permissão), visualize todos os usuários cadastrados no sistema.
+#####6.4.3 Excluir Usuários.
+Garante ao administrador (ou usuário com a respectiva permissão), a capacidade de excluir usuários do sistema, como desejar.
+#####6.4.4 Editar Cadastros.
+Garante ao administrador (ou usuário com a respectiva permissão), a capacidade de editar os dados cadastrais de usuários, como por exemplo nome, email, etc. Cada usuário poderá acessar a sua respectiva página para poder editá-la, porém somente os descritos anteriormente poderão alterar dados dos diversos usuários existentes.
+
+###6.5 Gerenciar permissões de acesso.
 Cabe ao administrador que está realizando o cadastro de um novo usuário, a função de definir as permissões de acesso do cadastrado ao sistema. Permitindo um controle sobre as funcionalidades da aplicação.
 
-###Visualizar usuários
-Permite que o administrador do sistema visualize todos os usuários cadastrados no sistema.
-
-###Excluir Usuários
-Garante ao administrador a capacidade de excluir usuários do sistema, como desejar.
-
-###Editar Cadastros
-Garante ao administrador, a capacidade de editar os dados cadastrais de usuários, como por exemplo nome, email, etc. Cada usuário poderá acessar a sua respectiva página para poder editá-la, porém somente o administrador poderá editar os diversos usuários existentes.
-###Gerar Relatórios
-Esta função está associada ao(s) administrador(es) que podem visualizar relatórios referentes a cada dispositivo ou por localização, é possível também que o funcionário tenha acesso a esta função desde que o administrador tenha permitido.
-###Simular fatura
-Cada dispositivo estará ligado a um quadro de energia, com isso é possível obter dados referentes ao consumo de cada quadro e assim prever uma possível fatura. O administrador também poderá permitir que funcionários tenham acesso a está funcionalidade.
-###Visualizar Dados
-Com esta funcionalidade é possível ver dados referentes a cada dispositivo ou por região. Ver dados como gasto em determinado mês ou se houve e quantas quedas do quadro de energia. A função está relacionada ao administrador que pode permitir acesso dos funcionários.
-###Visualizar Status do Dispositivo
-Sendo possível ao(s) administrador(es) definir(em) quais funcionários terão acesso a esta função. Ela mostra status do dispositivos que estão ativos ou inoperantes, facilitando assim a manutenção dos que tiverem defeitos.
-###Fazer Login
+###6.6 Efetuar Login.
 Funcionalidade geral do sistema que permite que os usuarios entrem no mesmo. Em outras palavras, permite que o sistema verifique quem está o uilizando, fazendo as respectvias validações, garantindo também as respectivas permissões de acesso e user roles.    
-###Visualizar Status do Dispositivo
-Sendo possível ao(s) administrador(es) definir(em) quais funcionários terão acesso a esta função. Ela mostra status do dispositivos que estão ativos ou inoperantes, facilitando assim a manutenção dos que tiverem defeitos.
+
+###6.7 Simular fatura.
+Cada dispositivo estará ligado a um quadro de energia, com isso é possível obter dados referentes ao consumo de cada quadro e assim prever uma possível fatura. O administrador também poderá permitir que funcionários tenham acesso a está funcionalidade.
+
+###6.8 Visualizar Dados.
+Com esta funcionalidade é possível ver dados referentes a cada dispositivo ou por região. Ver dados como gasto em determinado mês ou se houve e quantas quedas do quadro de energia. A função está relacionada ao administrador que pode permitir acesso dos funcionários.
+
+###6.9 Gerar Relatórios.
+Esta função está associada ao(s) administrador(es) que podem visualizar relatórios referentes a cada dispositivo ou por localização, é possível também que o funcionário tenha acesso a esta função desde que o administrador tenha permitido.
 
 ---------------------------------------
 ---------------------------------------
