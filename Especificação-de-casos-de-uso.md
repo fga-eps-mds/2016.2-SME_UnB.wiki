@@ -75,10 +75,10 @@ Novo funcionário/administrador cadastrado, editado ou excluído.
 
 | CAMPO           | FORMATO     | OBRIGATORIEDADE |
 |-----------------|:-----------:|----------------:|
-| nome            | -           | sim             |
-| sobrenome       | -           | sim             |
-| email           | -           | sim             |
-| senha           | -           | sim             |
+| nome            | string      | sim             |
+| sobrenome       | string      | sim             |
+| email           | string      | sim             |
+| senha           | string      | sim             |
 | tipo de usuário | radiobutton | sim             |
 | permissões      | checkbox    | sim             |
 
