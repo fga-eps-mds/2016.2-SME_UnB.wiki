@@ -1,5 +1,6 @@
 ### SME-UnB
-#####Visão do Negócio
+
+###Visão do Negócio
 -----------------------------------------
 
 #SME-SISTEMA DE MONITORAMENTO DE ENERGIA
@@ -12,10 +13,11 @@
 | ------------- | ------------- | ---------- | ------- |
 | 0.0           | 18/08/2016 | Data inicial e estrutura do template | Iago Carvalho |
 | 0.1           | 19/08/2016 | Desenvolvimento: Posicionamento e descrições dos envolvidos e usuários  | Caio Gabriel, joão Gabriel |
-| 0.2           | 19/08/2016 | Evolução: Introdução, necessidades, Visão geral | fernando Aguilar |
+| 0.2           | 19/08/2016 | Evolução: Introdução, necessidades, Visão geral | Fernando Aguilar |
 | 0.3           | 23/08/2016 | Evolução: estrutura geral e correções | Caio Gabriel, Fernando Aguilar, Iago Carvalho, Ulysses Lara |
 | 0.4           | 27/08/2016 | Evolução: Sentença de posição do produto| Joao Gabriel |
 |0.5            | 07/09/2016 | Evolução: Requisitos funcionais e não funcionais, Correções ortográficas e gramaticais | Fernando Aguilar
+|0.6 | 18/09/2016| Correções: Plano de custos, e versão satisfatória | Fernando Aguilar
 ----------------------------------------
 
 ----------------------------------------
