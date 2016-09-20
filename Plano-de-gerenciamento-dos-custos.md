@@ -121,7 +121,7 @@ Considerando que o curso de Engenharia de Software, no qual os alunos das discip
 
   Esta diferença nos valores do executado e agregado, apresenta um pequeno erro de planejamento, onde a equipe foi subestimada conseguindo entregar mais do que gastou.
 
-![Custo release 2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-SME_UnB/imgs/grafico_release_2.png)
+![Custo release 2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-SME_UnB/imgs/granfico_release_2.png)
 
 ### Release 3
 
