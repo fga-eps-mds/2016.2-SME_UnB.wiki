@@ -19,7 +19,8 @@
 > [Plano de gerenciamento do cronograma](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-do-cronograma) <br>
 > [Plano de gerenciamento de configuração](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-de-configura%C3%A7%C3%A3o) <br>
 > [Plano de gerenciamento de aquisições](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Plano-de-gerenciamento-de-aquisi%C3%A7%C3%B5es) <br>
-> [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Plano-de-gerenciamento-de-qualidade)
+> [Plano de gerenciamento de qualidade](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Plano-de-gerenciamento-de-qualidade) <br>
+> [Plano de gerenciamento de requisitos](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Plano-de-gerenciamento-de-requisitos) <br>
 
 ---
 ### MDS
