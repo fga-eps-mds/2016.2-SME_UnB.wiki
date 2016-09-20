@@ -1,6 +1,6 @@
 
 -----------------------------------
-#UC 01 - Manter Usuário
+#UC01 - Manter Usuário
 -----------------------------------
 ##Descrição: 
 Este caso de uso tem como objetivo que um administrador cadastre, edite ou exclua um usuário.
@@ -84,7 +84,7 @@ Novo funcionário/administrador cadastrado, editado ou excluído.
 
 ----------------------------------------
 
-#UC 02 - Efetuar login
+#UC02 - Efetuar login
 ###Descrição: 
 Acesso dos usuários ao ambiente do SME.
 ###Atores:
@@ -117,7 +117,7 @@ O usuário ganha permissões do sistema
 
 ------------------------------------------
 
-#UC 03 - Gerenciar permissões de acesso
+#UC03 - Gerenciar permissões de acesso
 ----------------------------------------
 ###Descrição: 
 O administrador do sistema irá gerenciar, validando ou impedindo as ações que um usuário pode executar no ambiente online SME e definir os tipos de dados que poderão ser visualizados pelo mesmo.
@@ -151,7 +151,7 @@ Usuário ganha ou perde permissões para acessar novos tipos de dados no sistema
 
 ------------------------------------
 
-#UC 04 - Gerar relatórios
+#UC04 - Gerar relatórios
 
 ------------------------------------
 ###Descrição: 
