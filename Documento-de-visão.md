@@ -14,6 +14,7 @@
 |0.5            | 07/09/2016 | Evolução: Requisitos funcionais e não funcionais, Correções ortográficas e gramaticais | Fernando Aguilar |
 |0.6 | 18/09/2016 | Correções: Plano de custos, e versão satisfatória | Fernando Aguilar |
 |0.7 | 20/09/2016 | Evolução: Adição da nomenclatura dos requisitos | Vinicius Bandeira |
+|0.8 | 20/09/2016 | Correção: Melhorando a descrição dos requisitos funcionais | Vinicius Bandeira |
 ----------------------------------------
 
 ----------------------------------------
@@ -113,17 +114,17 @@ As funcionalidades que não devem ser priorizadas são:
 -Sistema de alarme
 
 
-##7 Requisitos e Restições
+##7 Requisitos e Restrições
 
 ###7.1 Restrições do sistema
-Visto que todo o sistema e suas documentações estão em portugês, e como planejado, atenderá somente a um grupo fechado de pessoas da Universidade de Brasília, existe uma dificuldade de comunicação com usuários e/ou desenvolvedores não falantes do idioma local.
+Visto que todo o sistema e suas documentações estão em português, e como planejado, atenderá somente a um grupo fechado de pessoas da Universidade de Brasília, existe uma dificuldade de comunicação com usuários e/ou desenvolvedores não falantes do idioma local.
 
 ###7.2 Requisitos Funcionais
 O sistema deverá:
-* **RF01** - Realizar e validar de acordo com as regras de negócio, o cadastro de novos usuários.
-* **RF02** - Cadastrar novos dispositivos (Transdutores), assim como gerenciá-los.
-* **RF03** - Gerar relatórios referente aos dados obtidos,  assim como visualizá-los e simular faturas de acordo com o desejo do usuário. Todos dentro de parâmetros definidos posteriormente no sistema.
-* **RF04** - Permitir o login dos usuários no sistema, utilizando como parâmetro o e-mail e a senha.
+* **RF01** - Gerenciar usuários e suas permissões de acesso.
+* **RF02** - Gerenciar dispositivos (Transdutores).
+* **RF03** - Gerar relatórios e simular faturas.
+* **RF04** - Permitir o login dos usuários no sistema.
 
 ###7.3 Requisitos Não Funcionais
 O sistema deverá:
