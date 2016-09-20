@@ -52,7 +52,7 @@ Dessa maneira, conseguimos obter o custo do projeto dentro de um determinado tem
 | Total               | R$ 15.592,62             |
 |---------------------|--------------------------|
 | Custo de RH         | R$ 11.760,00             |
-| Computadores        | 2892*10 = R$ 2892,00     |
+| Computadores        | 2892*10 = R$ 28920,00     |
 | Ambiente de Reunião | 400*(7/4) = R$ 700,00    |
 | Internet            | 104.90*(7/4) =,R$ 183,57 |
 | Servidor            | 32,60*(7/4) = R$ 57,05   |
