@@ -11,8 +11,9 @@
 | 0.2           | 19/08/2016 | Evolução: Introdução, necessidades, Visão geral | Fernando Aguilar |
 | 0.3           | 23/08/2016 | Evolução: estrutura geral e correções | Caio Gabriel, Fernando Aguilar, Iago Carvalho, Ulysses Lara |
 | 0.4           | 27/08/2016 | Evolução: Sentença de posição do produto| Joao Gabriel |
-|0.5            | 07/09/2016 | Evolução: Requisitos funcionais e não funcionais, Correções ortográficas e gramaticais | Fernando Aguilar
-|0.6 | 18/09/2016| Correções: Plano de custos, e versão satisfatória | Fernando Aguilar
+|0.5            | 07/09/2016 | Evolução: Requisitos funcionais e não funcionais, Correções ortográficas e gramaticais | Fernando Aguilar |
+|0.6 | 18/09/2016 | Correções: Plano de custos, e versão satisfatória | Fernando Aguilar |
+|0.7 | 20/09/2016 | Evolução: Adição da nomenclatura dos requisitos | Vinicius Bandeira |
 ----------------------------------------
 
 ----------------------------------------
@@ -82,9 +83,9 @@ Os envolvidos do projeto em questão, são primeiramente Professor e Aluno da UN
 
 || Necessidades    | Preocupações  | 
 |-------------| ------------- | ------------- |
-|NEC-01| Controle do funcionamento dos transdutores  | Rápida Manutenção dos quadros de energia. | 
-|NEC-02| Controle dos dados monitorados  | Caso exista alguma anormalidade nos padrões. | 
-|NEC-03| Controle de custos e gastos  | Gastos excedentes.|
+|**NEC01**| Controle do funcionamento dos transdutores  | Rápida Manutenção dos quadros de energia. | 
+|**NEC02**| Controle dos dados monitorados  | Caso exista alguma anormalidade nos padrões. | 
+|**NEC03**| Controle de custos e gastos  | Gastos excedentes.|
 
 ##6. Visão Geral do Produto 
 Esta seção oferece uma visão de nível superior dos recursos do produto.
@@ -119,10 +120,10 @@ Visto que todo o sistema e suas documentações estão em portugês, e como plan
 
 ###7.2 Requisitos Funcionais
 O sistema deverá:
-* Realizar e validar de acordo com as regras de negócio, o cadastro de novos usuários.
-* Cadastrar novos dispositivos (Transdutores), assim como gerenciá-los.
-* Gerar relatórios referente aos dados obtidos,  assim como visualizá-los e simular faturas de acordo com o desejo do usuário. Todos dentro de parâmetros definidos posteriormente no sistema.
-* Permitir o login dos usuários no sistema, utilizando como parâmetro o e-mail e a senha.
+* **RF01** - Realizar e validar de acordo com as regras de negócio, o cadastro de novos usuários.
+* **RF02** - Cadastrar novos dispositivos (Transdutores), assim como gerenciá-los.
+* **RF03** - Gerar relatórios referente aos dados obtidos,  assim como visualizá-los e simular faturas de acordo com o desejo do usuário. Todos dentro de parâmetros definidos posteriormente no sistema.
+* **RF04** - Permitir o login dos usuários no sistema, utilizando como parâmetro o e-mail e a senha.
 
 ###7.3 Requisitos Não Funcionais
 O sistema deverá:
