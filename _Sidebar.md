@@ -27,7 +27,7 @@
 > [Documento de arquitetura](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Documento-de-arquitetura) <br>
 > [Especificação de casos de uso](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Especifica%C3%A7%C3%A3o-de-casos-de-uso) <br>
 > [Especificação de casos de teste](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Especifica%C3%A7%C3%A3o-de-casos-de-teste) <br>
-> [~Relatório de teste](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Relat%C3%B3rio-de-teste) <br>
+> [Relatório de teste](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Relat%C3%B3rio-de-teste) <br>
 > [Protótipo de Alta Fidelidade](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Prot%C3%B3tipo-de-Alta-Fidelidade) <br>
 
 
