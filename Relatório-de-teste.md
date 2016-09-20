@@ -45,7 +45,7 @@
 | ------------- | ------------- | ---------- | ------- | ------- |
 |   TC08.1    |  Acessar a página de transdutores sem fazer Login   | Usuário não possui Permissão  | Usuário Não possui Permissão e é redirecionado a pagina de login.  |  OK  |
 | TC08.2 | Fazer Login, email: login@teste.com senha:“teste123456”. Clicar em “Sign In” Acessar a página transdutores   | Acesso normal à página transdutores  | Acesso normal à página transdutores |  OK  |
-| TC08.2 | Fazer Login, email: login@teste.com senha:“teste123456”. Clicar em “Sign In” Acessar a página relatórios  | Acesso normal à página relatórios | Acesso normal à página relatórios |  OK  |
+| TC08.3 | Fazer Login, email: login@teste.com senha:“teste123456”. Clicar em “Sign In” Acessar a página relatórios  | Acesso normal à página relatórios | Acesso normal à página relatórios |  OK  |
 
 
 <br><br/>
