@@ -6,6 +6,7 @@
 > [Cronogramas](https://github.com/fga-gpp-mds/2016.2-Time07/wiki/Cronogramas) <br>
 > [Reuniões do projeto](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Reuni%C3%B5es-do-projeto) <br>
 > [EAP](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/imgs/eap.png) <br>
+> [Rastreabilidade Horizontal](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Rastreabilidade-Horizontal)
 
 ---
 ## Planos do projeto
