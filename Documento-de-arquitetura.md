@@ -102,7 +102,7 @@ Uma boa composição dos apps garante em certo nível, a qualidade do projeto. P
 ---------------------------------------
 #6. Realizações de Casos de Uso
 
-###6.1 **UC01** - Manter Usuários.
+###6.1 UC01 - Manter Usuários.
 A funcionalidade Manter usuários refere-se à capacidade de gerenciar os registros de usuários do sistema. 
 ####Esta pode ser dividida em 4 funcionalidades relacionadas, descritas a seguir:
 #####6.1.1 Cadastrar Usuários.
@@ -115,22 +115,22 @@ Garante ao administrador (ou usuário com a respectiva permissão), a capacidade
 #####6.1.4 Editar Cadastros.
 Garante ao administrador (ou usuário com a respectiva permissão), a capacidade de editar os dados cadastrais de usuários, como por exemplo nome, email, etc. Cada usuário poderá acessar a sua respectiva página para poder editá-la, porém somente os descritos anteriormente poderão alterar dados dos diversos usuários existentes.
 
-###6.2 **UC02** - Efetuar Login.
+###6.2 UC02 - Efetuar Login.
 Funcionalidade geral do sistema que permite que os usuarios entrem no mesmo. Em outras palavras, permite que o sistema verifique quem está o uilizando, fazendo as respectvias validações, garantindo também as respectivas permissões de acesso e user roles. 
 
-###6.3 **UC03** - Gerenciar permissões de acesso.
+###6.3 UC03 - Gerenciar permissões de acesso.
 Cabe ao administrador que está realizando o cadastro de um novo usuário, a função de definir as permissões de acesso do cadastrado ao sistema. Permitindo um controle sobre as funcionalidades da aplicação.
 
-###6.4 **UC04** - Gerar Relatórios.
+###6.4 UC04 - Gerar Relatórios.
 Esta função está associada ao(s) administrador(es) que podem visualizar relatórios referentes a cada dispositivo ou por localização, é possível também que o funcionário tenha acesso a esta função desde que o administrador tenha permitido.
 
-###6.5 Enviar Alertas
+###6.5 UC05 - Enviar Alertas
 É definido pelo sistema do transdutor, a função de enviar ao usuário do sistema alguns alertas a respeito do funcionamento deste.
 
-###6.6 Receber alertas
+###6.6 UC06 - Receber alertas
 Esta é a funcionalidade que possibilita o administrador do sistema receber alertas a respeito do funcionamento dos quadros de energia.
 
-###6.7 Manter Dispositivos
+###6.7 UC07 - Manter Dispositivos
 A funcionalidade manter dispositivos se refere à capacidade de gerenciar e supervisionar os dispositivos chamados Transdutores.
 ####Este caso de uso pode ser divido em 4 funcionalidades que serão descritas a seguir:
 #####6.7.1 Cadastrar novos dispositivos.
@@ -142,10 +142,10 @@ Garante a capacidade de excluir dispositivos do sistema, conforme necessário.
 #####6.7.4 Visualizar Dispositivos.
 Permite que o usuário visualize todos os dados referentes aos dispositivos cadastrados previamente.
 
-###6.8 Simular fatura.
+###6.8 UC08 - Simular fatura.
 Cada dispositivo estará ligado a um quadro de energia, com isso é possível obter dados referentes ao consumo de cada quadro e assim prever uma possível fatura. O administrador também poderá permitir que funcionários tenham acesso a está funcionalidade.
 
-###6.9 Visualizar Dados.
+###6.9 UC09 - Visualizar Dados.
 Com esta funcionalidade é possível ver dados referentes a cada dispositivo ou por região. Ver dados como gasto em determinado mês ou se houve e quantas quedas do quadro de energia. A função está relacionada ao administrador que pode permitir acesso dos funcionários.
 
 
