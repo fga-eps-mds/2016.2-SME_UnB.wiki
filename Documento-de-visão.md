@@ -80,11 +80,11 @@ Os envolvidos do projeto em questão, são primeiramente Professor e Aluno da UN
 
 ###5.3 Principais Necessidades dos Usuários ou dos Envolvidos
 
-| Necessidades    | Preocupações  | 
-| ------------- | ------------- |
-| Controle do funcionamento dos transdutores  | Rápida Manutenção dos quadros de energia. | 
-| Controle dos dados monitorados  | Caso exista alguma anormalidade nos padrões. | 
-| Controle de custos e gastos  | Gastos excedentes.|
+|| Necessidades    | Preocupações  | 
+|-------------| ------------- | ------------- |
+|NEC-01| Controle do funcionamento dos transdutores  | Rápida Manutenção dos quadros de energia. | 
+|NEC-02| Controle dos dados monitorados  | Caso exista alguma anormalidade nos padrões. | 
+|NEC-03| Controle de custos e gastos  | Gastos excedentes.|
 
 ##6. Visão Geral do Produto 
 Esta seção oferece uma visão de nível superior dos recursos do produto.
