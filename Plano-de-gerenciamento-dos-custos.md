@@ -113,7 +113,7 @@ Considerando que o curso de Engenharia de Software, no qual os alunos das discip
 
   Durante a release 1 foram executadas 2 semanas de trabalho, onde já se conseguiu um gráfico de custo esperado, e ao final da mesma, o custo total esperado era de R$ 31.209,90, o total executado foi de R$ 30.680,98 e o valor agregado estava na casa de R$ 30.113,79.
 
-  IMG GRAFICO 1
+![Custo release 1](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-SME_UnB/imgs/grafico_release_1.png)
 
 ### Release 2
 
@@ -121,10 +121,10 @@ Considerando que o curso de Engenharia de Software, no qual os alunos das discip
 
   Esta diferença nos valores do executado e agregado, apresenta um pequeno erro de planejamento, onde a equipe foi subestimada conseguindo entregar mais do que gastou.
 
-  IMG GRAFICO 2
+![Custo release 2](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-SME_UnB/imgs/grafico_release_2.png)
 
 ### Release 3
 
   A release 3 também de 2 semanas finalizou com um custo esperado de R$ 39.769,80, total executado de R$ 37.508,84 e agregado de R$ 39.771,07 o que mostra um agravamento no problema previamente descrito, e que deve ser preocupante a ponto de ser refeito o planejamento, pois a equipe está ganhando para não trabalhar.
 
-  IMG GRAFICO 3.
+![Custo release 3](https://raw.githubusercontent.com/wiki/fga-gpp-mds/2016.2-SME_UnB/imgs/grafico_release_3.png)
