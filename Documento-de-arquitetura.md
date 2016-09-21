@@ -108,7 +108,7 @@ Uma boa composição dos apps garante em certo nível, a qualidade do projeto. P
 ####Diagrama de Casos de uso
 ![Diagrama de Casos de Uso](http://i.imgur.com/G8obs8P.png)
 
-###Usuários:
+###Descrição dos usuários:
 * **Sistema**: Usuário definido como servidor, ou aplicação. Responsável por rodar o sistema na web
 * **Administrador**: Usuário com todas as permissões de acesso do sistema.
 * **Funcionario**: Usuário com algumas permissões de acesso.
