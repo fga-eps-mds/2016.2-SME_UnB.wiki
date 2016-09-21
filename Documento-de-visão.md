@@ -127,17 +127,21 @@ O sistema deverá:
 * **RF04** - Permitir o login dos usuários no sistema.
 
 ###7.3 Requisitos Não Funcionais
-O sistema deverá:
+##### Quanto à usabilidade:
+* O sistema deve possuir uma interface amigável para com o usuário, com suas funcionalidades bem estruturadas, e bem localizadas. Possibilitando uma navegação clara aos perfis não técnicos que a utilizarão.
 
-* Funcionar como aplicação web, rodando em todos os sistemas operacionais que disponham de algum destes navegadores (Google Chrome, Mozilla Firefox).
+##### Quanto à Confiabilidade: 
+* Realizar tratamento de exceções em caso de erros, garantindo a persistencia do sistema;
 * Estar online 24/7.
-* Possuir uma segurança interna para proteção da informação.
 * Manter a integridade dos dados armazenados. Sejam estes cadastrais, ou os dados obtidos pelas análises.
+* Possuir uma segurança interna para proteção da informação.
+
+##### Quanto ao Desempenho:
 * As requisições e respostas de páginas sem busca de dados devem ocorrer em tempo menor que 3 segundos.
 * Requisições em páginas com busca de dados no banco devem ocorrer em tempo menor que 5 segundos.
-* O sistema deve possuir uma interface amigável para com o usuário, com suas funcionalidades bem estruturadas, e bem localizadas. Possibilitando uma navegação clara aos usuários não técnicos que a utilizarão.
 
-
+##### Quanto à Suportabilidade:
+* Funcionar como aplicação web, rodando em todos os sistemas operacionais que disponham de algum destes navegadores (Google Chrome, Mozilla Firefox).
 
 
 
