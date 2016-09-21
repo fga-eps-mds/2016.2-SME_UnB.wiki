@@ -72,9 +72,9 @@ O sistema será desenvolvido com base no modelo de arquitetura conhecido como MT
 
 ###Camadas MVT
 
-* **Model**: A camada Model é a camada que ira ser responsável pela leitura e escrita dos dados, ela contem a nossas classes que irão se relacionar com o banco de dados, como o framework do django utiliza do Mapeamento de Objetos Relacionais (OMR) para o mapeamento dos dados não sera necessário utilizar de comando SQL para se ter a persistência dos dados no banco de dados.
-* **View**: A camada View sera responsável pela implementação das regras de negocio e das regras de apresentação do nosso sistema, nela é onde vamos nos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas e retornando para o usuário uma resposta,como HTMLs,XML,ou erros encontrados.
-* **Templates**: Os templates são a camada que retorna a visão para o usuário do programa essa camada é composta por, HTML,CSS, javascript e etc,  geralmente linguagens focadas na visualização do site para o usuário. 
+* **Model**: A camada Model é a camada que será responsável pela leitura e escrita dos dados, nela contém nossas classes que  conversarão com o banco de dados. Como o framework Django utiliza do recurso de  Mapeamento objeto-relacional (OMR), as tabelas do banco são representadas através de classes. Onde o registro destas tabelas formam as instancias destas respectivas classes. Para o mapeamento dos dados, não será necessário utilizar códigos em SQL para garantir a persistência dos dados no banco. 
+* **View**: A camada View será responsável pela implementação das regras de negocio e das regras de apresentação do nosso sistema. É nela onde iremos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas. Retornando para o usuário uma resposta, como HTMLs, XML, ou erros encontrados.
+* **Templates**: Os templates são a camada que retorna a visão para o usuário do programa. Essa camada é composta por, HTML,CSS, javascript e etc. Geralmente linguagens focadas na apresentação do site para o usuário.
 
 ### Metas e Restrições da Arquitetura 
 A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibilidade em elaborar estratégias que auxiliem a definir a estrutura necessária para o desenvolvimento do SME-UnB, assim como as restrições e limitações que decorrem no desenvolvimento do software.
@@ -96,9 +96,9 @@ O workflow desse modelo começa na requisição do usuário junto ao browser e e
 É importante ressaltar e explicar a existência dos _Django Applications_. Uma das principais características do framework, que garante o reaproveitamento dos componentes e a flexibilidade de código. Segundo a documentação do django, 
 > "Um App é uma aplicação web que faz alguma coisa - Ex., um weblog ou um simples formulário."
 
-Esta definição abrange toda a flexibilidade do conceito, mas na prática dificulta bastante o seu entendimento, pois os apps não são exatamente aplicações web, e sim funcionalidades web. É possível sim fazer todo um projeto utilizando apenas um app, porém esta é uma prática bastante incorreta. Vale ressaltar também o fato que é importante que o app seja bastante específico em sua responsabilidade. Isto viabiliza o reaproveitamento e simplifica a manutenção do código. 
+Esta definição abrange toda a flexibilidade do conceito, mas na prática dificulta bastante o seu entendimento, pois os apps não são exatamente aplicações web, e sim funcionalidades web. É possível  fazer todo um projeto utilizando apenas um app, porém esta é uma abordagem muito incorreta. Vale ressaltar também o fato que é importante que o app seja bastante específico em sua responsabilidade. Isto viabiliza o reaproveitamento e simplifica a manutenção do código. 
 
-Uma boa composição dos apps garante em certo nível, a qualidade do projeto. Permitindo uma melhor organização dos componentes implementados, assim como um baixo nível de acoplamento, facilitando a sustentabilidade do sistema.
+Uma boa composição dos apps garante em certo nível, a qualidade do projeto. Permitindo uma melhor organização dos componentes implementados, assim como um baixo nível de acoplamento, contribuindo para a sustentabilidade do sistema.
 <br></br>
 
 
