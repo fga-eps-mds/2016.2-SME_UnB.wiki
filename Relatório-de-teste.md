@@ -1,9 +1,13 @@
 
+* Interpretação do Status:
+  * OK: resultados obtidos foram equivalentes aos resultados esperados.
+  * NÃO OK: resultados obtidos foram diferentes dos resultados esperados.
+
 ##UC01 Manter usuário
 
 | Relatório      | Entrada          | Resultados esperados  | Resultados obtidos  | Status |
 | ------------- | ------------- | ---------- | ------- | ------- |
-|   TC01     |  Clicar em “Cadastrar” e preencher os campos com : Nome: nometeste, Sobrenome: sobrenometeste, Email: registro@gmail.com, Senha:  cadastro123 e marcar a permissao como: Usuário Comum.       | O sistema valida os dados, redireciona para a página do perfil e informa a mensagem “cadastro foi realizado com sucesso”.       | O sistema cadastra com êxito, redireciona para página de cadastro e informa a mensagem “cadastro foi realizado com sucesso”. | ----- |
+|   TC01     |  Clicar em “Cadastrar” e preencher os campos com : Nome: nometeste, Sobrenome: sobrenometeste, Email: registro@gmail.com, Senha:  cadastro123 e marcar a permissao como: Usuário Comum.       | O sistema valida os dados, redireciona para a página do perfil e informa a mensagem “cadastro foi realizado com sucesso”.       | O sistema cadastra com êxito, redireciona para página de cadastro e informa a mensagem “cadastro foi realizado com sucesso”. | NÃO OK |
 
 
 | Relatório      | Entrada          | Resultados esperados  | Resultados obtidos  | Status |
@@ -22,8 +26,8 @@
 
 
 | Relatório      | Entrada          | Resultados esperados  | Resultados obtidos  | Status |
-| ------------- | ------------- | ---------- | ------- | ------- |
-|   TC05     | Clicar em “Deletar Usuário”  e selecionar na lista o usuário que será editado.        | O sistema atualiza a página de listagem e informa com uma mensagem “usuário foi excluído com sucesso”.| O sistema exclui com êxito, atualiza a página, informa a mensagem “usuário foi excluído com sucesso”   | OK  |
+| -------------- | ---------------- | --------------------- | ------------------- | ------ |
+|   TC05     | Clicar em “Deletar Usuário”  e selecionar na lista o usuário que será editado. | O sistema atualiza a página de listagem e informa com uma mensagem “usuário foi excluído com sucesso”. | O sistema exclui com êxito, atualiza a página, informa a mensagem “usuário foi excluído com sucesso”. | OK  |
 
 <br><br/>
 ##UC02 Login
