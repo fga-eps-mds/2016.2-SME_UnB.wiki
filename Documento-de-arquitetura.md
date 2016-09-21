@@ -15,6 +15,8 @@
 |0.7            | 13/09/2016  | Evolução: Realização de casos de uso                    | Fernando Aguilar|
 |0.8           | 18/09/2016   | Evolução: Diagrama de casos de uso, Diagrama de classes e Atualização das realizações de casos de Uso. | Fernando Aguilar |
 |0.9           | 20/09/2016   | Evolução: Adição da nomenclatura de rastreabilidade | Vinicius Bandeira |
+|1.0           | 21/09/2016   | Evolução: Alterações para a primeira release, Diagramas e UC| Fernando Aguilar |
+
 ----------------------------------------
 
 ----------------------------------------
@@ -171,7 +173,7 @@ O SME utiliza a base de arquitetura MTV e design responsivo, em que o site se ad
 
 #8. Visão de dados
 ###Diagrama de Classes
-![Visao de classes](http://i.imgur.com/zbozN72.png)
+![Visao de classes](http://i.imgur.com/vHXodYD.png)
 
 ---------------------------------------
 ---------------------------------------
