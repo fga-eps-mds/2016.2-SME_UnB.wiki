@@ -9,6 +9,10 @@
 * [Registro de ocorrência de riscos](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Registros-de-ocorr%C3%AAncias-dos-riscos)<br>
 * [Rastreabilidade Horizontal](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Rastreabilidade-Horizontal)
 
+##Artefato técnico
+
+* [Teste Automatizado com Selenium IDE](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Teste-Automatizado-com-Selenium-IDE)
+
 ---
 ## Planos do projeto
 * [Plano de gerenciamento do escopo](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Plano-de-gerenciamento-do-escopo) <br>
