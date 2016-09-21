@@ -95,12 +95,20 @@ Uma boa composição dos apps garante em certo nível, a qualidade do projeto. P
 
 ----------------------------------------
 #5. Visão de casos de uso <br><br/>
+####Diagrama de pacotes
+![Diagrama de Pacotes](http://i.imgur.com/1rFUzRu.png)
+
+####Diagrama de Casos de uso
 ![Diagrama de Casos de Uso](http://i.imgur.com/G8obs8P.png)
 
 ---------------------------------------
 
 ---------------------------------------
 #6. Realizações de Casos de Uso
+###Usuários:
+* Sistema: Usuário definido como servidor, ou aplicação. Responsável por rodar o sistema na web
+* Administrador: Usuário com todas as permissões de acesso do sistema.
+* Funcionario: Usuário com algumas permissões de acesso.
 
 ###6.1 UC01 - Manter Usuários.
 A funcionalidade Manter usuários refere-se à capacidade de gerenciar os registros de usuários do sistema. 
@@ -163,7 +171,7 @@ O SME utiliza a base de arquitetura MTV e design responsivo, em que o site se ad
 
 #8. Visão de dados
 ###Diagrama de Classes
-![Visao de classes](http://i.imgur.com/4GGKmbz.png)
+![Visao de classes](http://i.imgur.com/zbozN72.png)
 
 ---------------------------------------
 ---------------------------------------
