@@ -72,9 +72,9 @@ O sistema será desenvolvido com base no modelo de arquitetura conhecido como MT
 
 ###Camadas MVT
 
-* **Model**: A camada Model é a camada que será responsável pela leitura e escrita dos dados. Nela contém as classes que conversarão com o banco de dados. Como o framework Django utiliza do recurso de  Mapeamento objeto-relacional (OMR), as tabelas do banco são representadas através de classes. Onde o registro destas tabelas formam as instancias destas respectivas classes. Para o mapeamento dos dados, não será necessário utilizar códigos em SQL para garantir a persistência dos dados no banco. 
-* **View**: A camada View será responsável pela implementação das regras de negocio e das regras de apresentação do nosso sistema. É nela onde iremos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas. Retornando para o usuário uma resposta, como HTMLs, XML, ou erros encontrados.
-* **Templates**: Os templates são a camada que retorna a visão para o usuário do programa. Essa camada é composta por, HTML,CSS, javascript e etc. Geralmente linguagens focadas na apresentação do site para o usuário.
+* **Model**: A camada Model é a camada que será responsável pela leitura e escrita dos dados. Nela está contido as classes que conversarão com o banco de dados. Como o framework Django utiliza do recurso de  Mapeamento objeto-relacional (OMR), as tabelas do banco são representadas através de classes, onde o registro destas tabelas formam as instancias destas respectivas classes. Para o mapeamento dos dados, não será necessário utilizar códigos em SQL para garantir a persistência dos dados no banco. 
+* **View**: A camada View será responsável pela implementação das regras de apresentação e negócio do nosso sistema. É nela onde iremos nos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas. Retornando para o usuário uma resposta, como HTMLs, XML, ou erros encontrados.
+* **Templates**: Templates é a camada que retorna a visão para o usuário do programa. Essa camada é composta por, HTML,CSS, javascript e etc. Geralmente linguagens focadas na apresentação do site para o usuário.
 
 ### Metas e Restrições da Arquitetura 
 A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibilidade em elaborar estratégias que auxiliem a definir a estrutura necessária para o desenvolvimento do SME-UnB, assim como as restrições e limitações que decorrem no desenvolvimento do software.
