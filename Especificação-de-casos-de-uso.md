@@ -8,6 +8,9 @@ Este caso de uso tem como objetivo que um administrador cadastre, edite ou exclu
 Administrador
 
 * * *
+###Precondições:
+Existir um administrador no sistema.
+Administrador estar logado no sistema.
 
 ##Fluxos:
 ###Principal
@@ -63,9 +66,6 @@ FE02 - Ator erra algum dado na edição do usuário.
 4. Retorna para o passo 5 do FA01.
 
 ---
-###Precondições:
-Existir um administrador no sistema.
-Administrador estar logado no sistema.
 ###Pós-condições:
 Novo funcionário/administrador cadastrado, editado ou excluído. 
 
@@ -91,6 +91,9 @@ Acesso dos usuários ao ambiente do SME.
 Administrador/Funcionário
 
 ----------------------------------------
+##Precondições:
+Um cadastro prévio realizado por outro administrador
+
 ##Fluxos:
 ###Principal
 1. O usuário insere o email de acesso.
@@ -106,8 +109,6 @@ FA1. No passo 2 do fluxo principal o sistema invalida os dados de acesso inserid
 ##Regras de negócio: 
 -
 
-##Precondições:
-Um cadastro prévio realizado por outro administrador
 
 ##Pós-condições:
 Login efetuado com sucesso e acesso a dashboard
@@ -125,6 +126,9 @@ O administrador do sistema irá gerenciar, validando ou impedindo as ações que
 Administrador
 
 ------------------------------------------
+##Precondições:
+O sistema possuir usuários cadastrados
+
 ##Fluxos:
 ###Principal
 1. O administrador visualiza uma lista de usuários cadastrados.[FA1]
@@ -141,9 +145,6 @@ Administrador
 ##Regras de negócio: 
 -
 
-##Precondições:
-
-O sistema possuir usuários cadastrados
 
 ##Pós-condições:
 
@@ -160,6 +161,10 @@ Gerar relatórios de dados sobre o consumo de energia em pdf a respeito de volta
 Administrador, funcionário.
 
 -----------------------------------
+##Precondições:
+- Um administrador/funcionário estar logado no sistema.
+- Se funcionário, possuir permissão de acesso aos dados solicitados.
+
 ##Fluxos:
 ###Principal
 1. O administrador/funcionário faz requisição de relatório.[RN01]
@@ -182,10 +187,6 @@ Administrador, funcionário.
 * RN01:
 Requisição não pode ser nula.
 
-##Precondições:
-
-- Um administrador/funcionário estar logado no sistema.
-- Se funcionário, possuir permissão de acesso aos dados solicitados.
 
 ##Pós-condições:
 O documento é gerado.
