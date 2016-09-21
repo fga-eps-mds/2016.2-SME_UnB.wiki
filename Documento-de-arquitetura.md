@@ -16,6 +16,7 @@
 |0.8           | 18/09/2016   | Evolução: Diagrama de casos de uso, Diagrama de classes e Atualização das realizações de casos de Uso. | Fernando Aguilar |
 |0.9           | 20/09/2016   | Evolução: Adição da nomenclatura de rastreabilidade | Vinicius Bandeira |
 |1.0           | 21/09/2016   | Evolução: Alterações para a primeira release, Diagramas e UC| Fernando Aguilar |
+|1.1           | 21/09/2016   | Evolução: Alterações para a primeira release, Diagramas de pacote| Caio Gabriel |
 
 ----------------------------------------
 
@@ -62,9 +63,18 @@ Este documento foi estruturado da seguinte forma:
 ----------------------------------------
 #3. Representação Arquitetural
 O sistema será desenvolvido com base no modelo de arquitetura conhecido como MTV(Model-Template-View), que pode ser considerado como uma variação do modelo MVC (Model, View, Controller).
-* Model: Gerencia diretamente os dados, a lógica da aplicação assim como as regras dela.
-* View: Representa a parte vista pelo usuário, contém todos os elementos da interface como por exemplo botões, caixas de texto, etc.
-* Controller: É a conexão entre as camadas de Model e View. É utilizada como comunicação entre essas duas camadas de forma a mostrar os dados contidos na camada Model para o usuário na camada View, por exemplo.
+
+###Camadas MVC
+
+* **Model**: Gerencia diretamente os dados, a lógica da aplicação assim como as regras dela.
+* **View**: Representa a parte vista pelo usuário, contém todos os elementos da interface como por exemplo botões, caixas de texto, etc.
+* **Controller**: É a conexão entre as camadas de Model e View. É utilizada como comunicação entre essas duas camadas de forma a mostrar os dados contidos na camada Model para o usuário na camada View, por exemplo.
+
+###Camadas MVT
+
+* **Model**: A camada Model é a camada que ira ser responsável pela leitura e escrita dos dados, ela contem a nossas classes que irão se relacionar com o banco de dados, como o framework do django utiliza do Mapeamento de Objetos Relacionais (OMR) para o mapeamento dos dados não sera necessário utilizar de comando SQL para se ter a persistência dos dados no banco de dados.
+* **View**: A camada View sera responsável pela implementação das regras de negocio e das regras de apresentação do nosso sistema, nela é onde vamos nos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas e retornando para o usuário uma resposta,como HTMLs,XML,ou erros encontrados.
+* **Templates**: Os templates são a camada que retorna a visão para o usuário do programa essa camada é composta por, HTML,CSS, javascript e etc,  geralmente linguagens focadas na visualização do site para o usuário. 
 
 ### Metas e Restrições da Arquitetura 
 A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibilidade em elaborar estratégias que auxiliem a definir a estrutura necessária para o desenvolvimento do SME-UnB, assim como as restrições e limitações que decorrem no desenvolvimento do software.
@@ -73,6 +83,7 @@ A arquitetura proposta tem como objetivo promover uma certa facilidade e flexibi
 * Utilização do Framework Django 1.10.8
 * Utilização do Banco de dados PostgreSQL
 * Utilização do modelo MTV 
+* Conexão com a internet.
 
 ----------------------------------------
 #4. Visão da Implementação  
@@ -89,16 +100,10 @@ Esta definição abrange toda a flexibilidade do conceito, mas na prática dific
 
 Uma boa composição dos apps garante em certo nível, a qualidade do projeto. Permitindo uma melhor organização dos componentes implementados, assim como um baixo nível de acoplamento, facilitando a sustentabilidade do sistema.
 <br></br>
-###Camadas
 
-* **Model**: A camada Model é a camada que ira ser responsável pela leitura e escrita dos dados, ela contem a nossas classes que irão se relacionar com o banco de dados, como o framework do django utiliza do Mapeamento de Objetos Relacionais (OMR) para o mapeamento dos dados não sera necessário utilizar de comando SQL para se ter a persistência dos dados no banco de dados.
-* **View**: A camada View sera responsável pela implementação das regras de negocio e das regras de apresentação do nosso sistema, nela é onde vamos nos comunicar com a Model e a Template, cadastrando e tratando as informações recebidas e retornando para o usuário uma resposta,como HTMLs,XML,ou erros encontrados.
-* **Templates**: Os templates são a camada que retorna a visão para o usuário do programa essa camada é composta por, HTML,CSS, javascript e etc,  geralmente linguagens focadas na visualização do site para o usuário. 
 
 ----------------------------------------
 #5. Visão de casos de uso <br><br/>
-####Diagrama de pacotes
-![Diagrama de Pacotes](http://i.imgur.com/1rFUzRu.png)
 
 ####Diagrama de Casos de uso
 ![Diagrama de Casos de Uso](http://i.imgur.com/G8obs8P.png)
@@ -168,12 +173,17 @@ O SME utiliza a base de arquitetura MTV e design responsivo, em que o site se ad
 ##Visão geral <br><br/>
 ![Visao geral](http://i.imgur.com/91eM8U7.jpg)
 
+
 ---------------------------------------
 ---------------------------------------
 
 #8. Visão de dados
 ###Diagrama de Classes
 ![Visao de classes](http://i.imgur.com/vHXodYD.png)
+
+####Diagrama de pacotes
+![Diagrama de Pacotes](http://i.imgur.com/1rFUzRu.png)
+
 
 ---------------------------------------
 ---------------------------------------
