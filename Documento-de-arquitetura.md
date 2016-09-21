@@ -109,12 +109,13 @@ Uma boa composição dos apps garante em certo nível, a qualidade do projeto. P
 ![Diagrama de Casos de Uso](http://i.imgur.com/G8obs8P.png)
 
 ###Descrição dos usuários:
-* **Sistema**: Usuário definido como servidor, ou aplicação. Responsável por rodar o sistema na web
+* **Sistema**: Usuário definido como servidor, ou aplicação. Responsável por rodar o sistema na web e retornar informações para o usuário.
 * **Administrador**: Usuário com todas as permissões de acesso do sistema.
-* **Funcionario**: Usuário com algumas permissões de acesso.
----------------------------------------
+* **Funcionário**: Usuário com algumas permissões de acesso definidas pelo administrador.
+
 
 ---------------------------------------
+
 #6. Realizações de Casos de Uso
 ###6.1 UC01 - Manter Usuários.
 A funcionalidade Manter usuários refere-se à capacidade de gerenciar os registros de usuários do sistema. 
