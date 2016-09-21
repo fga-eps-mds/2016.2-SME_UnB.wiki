@@ -15,6 +15,7 @@
 |0.6 | 18/09/2016 | Correções: Plano de custos, e versão satisfatória | Fernando Aguilar |
 |0.7 | 20/09/2016 | Evolução: Adição da nomenclatura dos requisitos | Vinicius Bandeira |
 |0.8 | 20/09/2016 | Correção: Melhorando a descrição dos requisitos funcionais | Vinicius Bandeira |
+|0.9 | 21/09/2016 | Evolução: Melhorando os requisitos não funcionais e descrevendo beneficios ao cliente | Fernando Aguilar |
 ----------------------------------------
 
 ----------------------------------------
