@@ -108,15 +108,14 @@ Uma boa composição dos apps garante em certo nível, a qualidade do projeto. P
 ####Diagrama de Casos de uso
 ![Diagrama de Casos de Uso](http://i.imgur.com/G8obs8P.png)
 
+###Usuários:
+* **Sistema**: Usuário definido como servidor, ou aplicação. Responsável por rodar o sistema na web
+* **Administrador**: Usuário com todas as permissões de acesso do sistema.
+* **Funcionario**: Usuário com algumas permissões de acesso.
 ---------------------------------------
 
 ---------------------------------------
 #6. Realizações de Casos de Uso
-###Usuários:
-* Sistema: Usuário definido como servidor, ou aplicação. Responsável por rodar o sistema na web
-* Administrador: Usuário com todas as permissões de acesso do sistema.
-* Funcionario: Usuário com algumas permissões de acesso.
-
 ###6.1 UC01 - Manter Usuários.
 A funcionalidade Manter usuários refere-se à capacidade de gerenciar os registros de usuários do sistema. 
 ####Esta pode ser dividida em 4 funcionalidades relacionadas, descritas a seguir:
@@ -162,7 +161,6 @@ Cada dispositivo estará ligado a um quadro de energia, com isso é possível ob
 
 ###6.9 UC09 - Visualizar Dados.
 Com esta funcionalidade é possível ver dados referentes a cada dispositivo ou por região. Ver dados como gasto em determinado mês ou se houve e quantas quedas do quadro de energia. A função está relacionada ao administrador que pode permitir acesso dos funcionários.
-
 
 
 ---------------------------------------
