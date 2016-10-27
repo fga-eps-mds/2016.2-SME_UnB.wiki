@@ -14,4 +14,4 @@ Sprint 2
 ####Velocity: 22
 
 ## Métricas
-[[imgs/metricas_sprint_2]]
+[[imgs/metricas_sprint_2.png]]
