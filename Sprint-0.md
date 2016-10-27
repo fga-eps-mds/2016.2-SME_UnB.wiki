@@ -5,6 +5,7 @@
 ## Papéis
 
 ## Retrospectiva
+[[imgs/retrospectiva_sprint_0]]
 
 ## Burndown
 [[imgs/burndown_sprint_0]]
