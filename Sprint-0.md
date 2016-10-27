@@ -3,6 +3,7 @@
 ## BackLog da Sprint
 
 ## Papéis
+[[imgs/papeis_sprint_0.png]]
 
 ## Retrospectiva
 [[imgs/retrospectiva_sprint_0.png]]
