@@ -14,4 +14,4 @@
 ####Velocity: 28 
 
 ## Métricas
-[[imgs/metricas_sprint_0.png]]
+[[imgs/metrica_sprint_0.png]]
