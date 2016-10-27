@@ -5,7 +5,10 @@
 ## Papéis
 
 ## Retrospectiva
+[[imgs/retrospectiva_sprint_1]]
 
 ## Burndown
+[[imgs/burndown_sprint_1]]
+####Velocity: 20,5
 
 ## Métricas
