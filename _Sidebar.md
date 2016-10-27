@@ -44,9 +44,9 @@
 [~Planejamento da Release](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Planejamento-da-Release) <br>
 
 **Sprints:**
-* [~Sprint 0](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-0) <br>
-* [~Sprint 1](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-1) <br>
-* [~Sprint 2](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-2) <br>
+* [Sprint 0](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-0) <br>
+* [Sprint 1](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-1) <br>
+* [Sprint 2](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-2) <br>
 
 [Quadro de conhecimento](https://docs.google.com/spreadsheets/d/1Fv7ydOpYUW-fBHE8AdDq1k6r9G37W2oIHThLiM-RhZ8/edit?usp=sharing) <br>
 
