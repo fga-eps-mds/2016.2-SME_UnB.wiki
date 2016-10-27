@@ -1,6 +1,7 @@
 # Sprint 0
 
 ## BackLog da Sprint
+[Sprint 0](https://github.com/fga-gpp-mds/2016.2-SME_UnB/milestone/1?closed=1)
 
 ## Papéis
 [[imgs/papeis_sprint_0.png]]
@@ -13,3 +14,4 @@
 ####Velocity: 28 
 
 ## Métricas
+[[imgs/metricas_sprint_0]]
