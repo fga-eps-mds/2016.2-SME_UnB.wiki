@@ -5,7 +5,7 @@ Sprint 2
 ## Papéis
 
 ## Retrospectiva
-[[imgs/retrospectiva_sprint_2]]
+[[imgs/retrospectiva_sprint_2.png]]
 
 ## Burndown
 [[imgs/burndown_sprint_2]]
