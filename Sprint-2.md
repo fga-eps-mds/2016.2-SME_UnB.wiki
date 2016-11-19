@@ -13,5 +13,7 @@ Sprint 2
 [[imgs/burndown_sprint_2.png]]
 ####Velocity: 22
 
+As histórias não finalizadas na sprint 1, estavam a ponto de serem finalizadas, por isso o decaimento tão rápido.
+
 ## Métricas
 [[imgs/metrica_sprint_2.png]]
