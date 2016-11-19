@@ -11,7 +11,7 @@ Sprint 4
 
 ## Burndown
 [[imgs/burndown_sprint_4.png]]
-####Velocity: 22
+####Velocity: 21,2
 
 Houve uma recuperação dos pontos, garantindo que o projeto continue andando como o planejado.
 
