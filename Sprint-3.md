@@ -11,7 +11,7 @@ Sprint 3
 
 ## Burndown
 [[imgs/burndown_sprint_3.png]]
-####Velocity: 13
+####Velocity: 19.75
 
 Houveram problemas pessoais dentro da equipe que impossibilitaram a finalização da mesma.
 
