@@ -13,5 +13,7 @@ Sprint 6
 [[imgs/burndown_sprint_6.png]]
 ####Velocity: 21
 
+Finalização do projeto com sucesso, todos os pontos propostos foram entregues, mantendo o velocity esperado.
+
 ## Métricas
 [[imgs/metrica_sprint_6.png]]
