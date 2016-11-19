@@ -13,5 +13,9 @@
 [[imgs/burndown_sprint_1.png]]
 ####Velocity: 20,5
 
+O burndown não mostra completamente o andamento, as histórias apenas não passarram nos testes do PO por falta do mínimo de cobertura de código.
+
 ## Métricas
 [[imgs/metrica_sprint_1.png]]
+
+Não houve merge, por isso as métricas ficaram as mesmas
