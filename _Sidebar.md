@@ -46,7 +46,7 @@
 **Sprints:**
 * [Sprint 0](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-0) <br>
 * [Sprint 1](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-1) <br>
-* [Sprint 2](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-2) <br> 
+* [Sprint 2](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-2) <br>
 * [Sprint 3](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-3) <br>
 * [Sprint 4](https://github.com/fga-gpp/mds/2016.2-SME_UnB/wiki/Sprint-4) <br>
 * [Spring 5](https://github.com/fga-gpp/mds/2016.2-SME_UnB/wiki/Sprint-5) <br>
