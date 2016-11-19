@@ -31,7 +31,7 @@
 ---
 ### MDS
 ## Artefatos do desenvolvimento
-* [Documento de visão](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Documento-de-vis%C3%A3o) 
+* [Documento de visão](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Documento-de-vis%C3%A3o)
 * [Documento de arquitetura](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Documento-de-arquitetura) <br>
 * [Especificação de casos de uso](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Especifica%C3%A7%C3%A3o-de-casos-de-uso) <br>
 * [Especificação de casos de teste](https://github.com/fga-gpp-mds/2016.2-Time07-SME_UnB/wiki/Especifica%C3%A7%C3%A3o-de-casos-de-teste) <br>
@@ -47,10 +47,10 @@
 * [Sprint 0](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-0) <br>
 * [Sprint 1](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-1) <br>
 * [Sprint 2](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-2) <br> 
-* [Sprint 3](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/sprint-3) <br>
-* [Sprint 4](https://github.com/fga-gpp/mds/2016.2-SME_UnB/wiki/sprint-4) <br>
-* [Spring 5](https://github.com/fga-gpp/mds/2016.2-SME_UnB/wiki/sprint-5) <br>
-* [Sprint 6](https://github.com/fga-gpp/mds/2016.2-SME_UnB/wiki/sprint-6) <br>
+* [Sprint 3](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Sprint-3) <br>
+* [Sprint 4](https://github.com/fga-gpp/mds/2016.2-SME_UnB/wiki/Sprint-4) <br>
+* [Spring 5](https://github.com/fga-gpp/mds/2016.2-SME_UnB/wiki/Sprint-5) <br>
+* [Sprint 6](https://github.com/fga-gpp/mds/2016.2-SME_UnB/wiki/Sprint-6) <br>
 
 [Quadro de conhecimento](https://docs.google.com/spreadsheets/d/1Fv7ydOpYUW-fBHE8AdDq1k6r9G37W2oIHThLiM-RhZ8/edit?usp=sharing) <br>
 
