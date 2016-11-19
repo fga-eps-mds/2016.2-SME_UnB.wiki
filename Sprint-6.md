@@ -11,7 +11,7 @@ Sprint 6
 
 ## Burndown
 [[imgs/burndown_sprint_6.png]]
-####Velocity: ??????
+####Velocity: 21
 
 ## Métricas
 [[imgs/metrica_sprint_6.png]]
