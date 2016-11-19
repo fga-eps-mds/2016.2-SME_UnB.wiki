@@ -16,4 +16,4 @@ Sprint 4
 Houve uma recuperação dos pontos, garantindo que o projeto continue andando como o planejado.
 
 ## Métricas
-[[imgs/metrica_sprint_2.png]]
+[[imgs/metrica_sprint_4.png]]
