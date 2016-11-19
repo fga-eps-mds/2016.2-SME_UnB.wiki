@@ -10,7 +10,7 @@
 [[imgs/retrospectiva_sprint_1.png]]
 
 ## Burndown
-[[imgs/burndown_sprint_1]]
+[[imgs/burndown_sprint_1.png]]
 ####Velocity: 20,5
 
 ## Métricas

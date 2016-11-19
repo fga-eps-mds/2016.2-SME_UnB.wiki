@@ -4,13 +4,13 @@ Sprint 3
 [Sprint 3](https://github.com/fga-gpp-mds/2016.2-SME_UnB/milestone/4?closed=1)
 
 ## Papéis
-[[imgs/papeis_sprint_2.png]]
+[[imgs/papeis_sprint_3.png]]
 
 ## Retrospectiva
-[[imgs/retrospectiva_sprint_2.png]]
+[[imgs/retrospectiva_sprint_3.png]]
 
 ## Burndown
-[[imgs/burndown_sprint_2]]
+[[imgs/burndown_sprint_3.png]]
 ####Velocity: 22
 
 ## Métricas

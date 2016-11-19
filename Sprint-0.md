@@ -10,8 +10,8 @@
 [[imgs/retrospectiva_sprint_0.png]]
 
 ## Burndown
-[[imgs/burndown_sprint_0]]
-####Velocity: 28 
+[[imgs/burndown_sprint_0.png]]
+####Velocity: 28
 
 ## Métricas
 [[imgs/metrica_sprint_0.png]]

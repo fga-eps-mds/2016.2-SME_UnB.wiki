@@ -10,7 +10,7 @@ Sprint 2
 [[imgs/retrospectiva_sprint_2.png]]
 
 ## Burndown
-[[imgs/burndown_sprint_2]]
+[[imgs/burndown_sprint_2.png]]
 ####Velocity: 22
 
 ## Métricas
