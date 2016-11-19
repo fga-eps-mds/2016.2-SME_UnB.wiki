@@ -13,5 +13,9 @@
 [[imgs/burndown_sprint_0.png]]
 ####Velocity: 28
 
+Houve excesso de trabalho, reduzir o número de pontos.
+
 ## Métricas
 [[imgs/metrica_sprint_0.png]]
+
+Melhorar métricas, aplicando boas práticas
