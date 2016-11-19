@@ -11,7 +11,7 @@ Sprint 3
 
 ## Burndown
 [[imgs/burndown_sprint_3.png]]
-####Velocity: 22
+####Velocity: 13
 
 ## Métricas
 [[imgs/metrica_sprint_2.png]]
