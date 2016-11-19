@@ -17,3 +17,5 @@ As histórias não finalizadas na sprint 1, estavam a ponto de serem finalizadas
 
 ## Métricas
 [[imgs/metrica_sprint_2.png]]
+
+Como não houve merge, as métricas se mantiveram.
