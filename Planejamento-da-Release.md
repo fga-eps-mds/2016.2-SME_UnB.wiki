@@ -23,4 +23,20 @@ O backlog da release foi dividido em dois escopos diferentes: histórias de usu�
 | Eu como usuário desejo que a página de gráficos esteja de acordo com os padrões do sistema para que não aparente que eu esteja saindo do sistema | 2 |
 | Eu como usuário desejo ser capaz de alterar meus dados sem ter que alterar a senha para que não tenha que ficar alterando a senha a cada atualização | 2 |
 ### Histórias técnicas
-
+| Histórias |  Pontuação |
+|-------------------------------------------------------------------------------------------------------------------------------------------|:----------:|
+| Eu como desenvolvedor, desejo que a complexidade ciclomatica esteja em níveis razoáveis, para que o sistema seja fácil de manter 2 pontos | 2 |
+| Eu como desenvolvedor, desejo terminar os testes funcionais das funcionalidades da release 1 para garantir um software de qualidade | 3 |
+| Eu como desenvolvedor, desejo refatorar o layout de todo site para melhorar a usabilidade do sistema | 5 |
+| Eu como desenvolvedor desejo que a duplicação de código esteja mínima, para garantir melhor manutenção | 5 |
+| Eu como desenvolvedor, desejo terminar os testes unitários das funcionalidades da release 1 para garantir um software de qualidade | 8 |
+| Eu como funcionário, desejo trocar o idioma do software, para que o sistema possa ser utilizado em qualquer lugar do mundo | 5 |
+| Eu, como funcionário, desejo simular a fatura para poder verificar o valor | 3 |
+| Eu, como desenvolvedor, desejo criar um sistema de log para aplicação | 5 |
+| Eu como desenvolvedor desejo criar o modulo de envio de email | 5 |
+| Eu como desenvolvedor desejo remover os bugs pertinentes nas funcionalidades de cadastrar, editar e gerar relatório. | 5 |
+| Ao registrar usuário, mesmo selecionando que ele é admin, o usuário não recebe a FLAG de SuperAdmin | 1 |
+| Eu como desenvolvedor, desejo que seja feito o refatoramento do código para melhorar a manutenção. | 5 |
+| Eu como desenvolvedor desejo resolver os bugs de exibição do gráfico na produção sejam resolvidos para que seja possível analisá-los. | 3 |
+| Eu como desenvolvedor desejo ter código atualizado com o do cliente. | 8 |
+| Eu como desenvolvedor desejo normalizar o código de acordo com pep8. | 5 |
