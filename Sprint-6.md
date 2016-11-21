@@ -17,3 +17,5 @@ Finalização do projeto com sucesso, todos os pontos propostos foram entregues,
 
 ## Métricas
 [[imgs/metrica_sprint_6.png]]
+
+Houve uma redução significativa na qualidade do código, que deve ser analizada e melhorada.

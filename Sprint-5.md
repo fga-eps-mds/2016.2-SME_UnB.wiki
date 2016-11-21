@@ -15,3 +15,5 @@ Sprint 5
 
 ## Métricas
 [[imgs/metrica_sprint_5.png]]
+
+As métricas estão como deveriam, não sendo necessária nenhuma ação.

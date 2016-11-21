@@ -17,3 +17,5 @@ Houve uma recuperação dos pontos, garantindo que o projeto continue andando co
 
 ## Métricas
 [[imgs/metrica_sprint_4.png]]
+
+As métricas se encontram do jeito que deveriam, não sendo necessária nenhuma ação.
