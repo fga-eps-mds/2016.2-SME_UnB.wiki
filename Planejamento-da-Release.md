@@ -1,8 +1,6 @@
-# Planejamento da Release
-
 O backlog da release foi dividido em dois escopos diferentes: histórias de usuário e histórias técnicas. Ambas serão listadas abaixo com as suas respectivas pontuações.
 
-### Histórias de Usuário
+# Histórias de Usuário
 | Histórias |  Pontuação |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:----------:|
 | Eu, como funcionário, gostaria de filtrar os dados dos transdutores para pegar dados especificos | 5 |
@@ -22,7 +20,8 @@ O backlog da release foi dividido em dois escopos diferentes: histórias de usu�
 | Eu como usuário desejo escolher quais dados, gráficos e intervalos serão gerados no relatório em uma interface. | 21 |
 | Eu como usuário desejo que a página de gráficos esteja de acordo com os padrões do sistema para que não aparente que eu esteja saindo do sistema | 2 |
 | Eu como usuário desejo ser capaz de alterar meus dados sem ter que alterar a senha para que não tenha que ficar alterando a senha a cada atualização | 2 |
-### Histórias técnicas
+
+# Histórias técnicas
 | Histórias |  Pontuação |
 |-------------------------------------------------------------------------------------------------------------------------------------------|:----------:|
 | Eu como desenvolvedor, desejo que a complexidade ciclomatica esteja em níveis razoáveis, para que o sistema seja fácil de manter 2 pontos | 2 |
