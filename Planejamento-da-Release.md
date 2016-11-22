@@ -39,3 +39,14 @@ O backlog da release foi dividido em dois escopos diferentes: histórias de usu�
 | Eu como desenvolvedor desejo resolver os bugs de exibição do gráfico na produção sejam resolvidos para que seja possível analisá-los. | 3 |
 | Eu como desenvolvedor desejo ter código atualizado com o do cliente. | 8 |
 | Eu como desenvolvedor desejo normalizar o código de acordo com pep8. | 5 |
+
+# Papeis da Equipe
+
+| Papel                   | Integrantes                                                                                                      | Responsabilidade                                                                                                                     |
+|-------------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
+| MDS                     | Alunos da matéria de Métodos de Desenvolvimento de Software                                                      | Desenvolver os integráveis de software do projeto                                                                                    |
+| GPP                     | Alunos da matéria de Gestão de Portfólios e Projetos                                                             | Gerenciamento do time de desenvolvimento(MDS).                                                                                       |
+| Time de Desenvolvimento | Alunos da matéria de Gestão de Portfólios e Projetos & Métodos de Desenvolvimento de Software                    | Desenvolver os integráveis de software do projeto, bem como executar seu próprio planejamento dos requisitos que serão desenvolvidos |
+| Dono do Produto         | Aluno selecionado da matéria de Gestão de Portfólios e Projetos & Métodos de Desenvolvimento de Software         | Prover os requisitos do software                                                                                                     |
+| Equipe do Projeto       | Alunos da matéria de Gestão de Portfólios e Projetos, Métodos de Desenvolvimento de Software e o Dono do Produto | Desenvolver e detalhar os requisitos                                                                                                 |
+| Scrum Master            | Aluno selecionado da matéria de Gestão de Portfólios e Projetos & Métodos de Desenvolvimento de Software         | Certificar que os eventos Scrum estão acontecendo de acordo com o esperado                                                           |
