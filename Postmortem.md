@@ -14,4 +14,6 @@ Este documento mostra pontos positivos e negativos realizadas entre a equipe e o
 ##3. Pontos Negativos
 **Horários entre os membros:** Sabemos que cada pessoa possui seu horário e suas disciplinas, houve uma grande dificuldade entre os integrantes da equipe de conseguirem manter os horários iguais para realizar o trabalho que tinha que ser realizado.
 
-**Projeto de TCC:** O nosso projeto partiu de um TCC que está sendo realizado junto ao decorrer do semestre, devido a isso, houve grande problemas com a compatibilidade e o que era para ser feito ou não no projeto, isso acabou gerando alguns problemas entre a equipe.  
+**Projeto de TCC:** O nosso projeto partiu de um TCC que está sendo realizado junto ao decorrer do semestre, devido a isso, houve grande mutabilidade dos requisitos do projeto bem como a parte da aplicação responsável por armazenar os dados que vinham dos medidores de energia se encontrou em mudança durante o desenvolvimento desse projeto, isto gerou retrabalho.
+
+**Escopo Reduzido** Como o projeto escolhido para a matéria de GPP/MDS vinha baseado em um TCC de uma aluno os requisitos levantados junto com o cliente foram insuficientes para suprir toda segunda release sendo necessário a adição de algumas funcionalidades  
