@@ -21,4 +21,4 @@ Houve uma recuperação dos pontos, garantindo que o projeto continue andando co
 [[imgs/s4.jpg]]
 
 
-As métricas se encontram do jeito que deveriam, não sendo necessária nenhuma ação. Redução drástica nos testes unitários, necessário testar melhor funcionalidades novas.
+As métricas se encontram do com uma pontuação acima do definido como aceitável, não sendo necessária nenhuma ação. Redução drástica nos testes unitários, necessário testar melhor funcionalidades novas.
