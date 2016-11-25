@@ -18,4 +18,4 @@ Sprint 5
 
 [[imgs/s5.jpg]]
 
-As métricas estão como deveriam, não sendo necessária nenhuma ação. Houveram testes das funcionalidades novas, porém as funcionalidades da última sprint ainda não alcançaram cobertura necessária.
+As métricas se encontram acima dos definido como aceitável, não sendo necessária nenhuma ação. Houveram testes das funcionalidades novas, porém as funcionalidades da última sprint ainda não alcançaram cobertura necessária.
