@@ -17,3 +17,8 @@ Houveram problemas pessoais dentro da equipe que impossibilitaram a finalizaçã
 
 ## Métricas
 [[imgs/metrica_sprint_2.png]]
+
+[[imgs/s3.jpg]]
+
+
+Métricas estão estáveis, porém necessário melhorar código antigo, os testes unitários ainda não estão suficientes, necessário testar funcionalidades antigas.

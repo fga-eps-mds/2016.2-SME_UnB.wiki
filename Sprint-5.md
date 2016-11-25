@@ -16,4 +16,6 @@ Sprint 5
 ## Métricas
 [[imgs/metrica_sprint_5.png]]
 
-As métricas estão como deveriam, não sendo necessária nenhuma ação.
+[[imgs/s5.jpg]]
+
+As métricas estão como deveriam, não sendo necessária nenhuma ação. Houveram testes das funcionalidades novas, porém as funcionalidades da última sprint ainda não alcançaram cobertura necessária.

@@ -18,4 +18,6 @@ O burndown não mostra completamente o andamento, as histórias apenas não pass
 ## Métricas
 [[imgs/metrica_sprint_1.png]]
 
-Não houve merge, por isso as métricas ficaram as mesmas
+[[imgs/s1.jpg]]
+
+Métricas de código se mantiveram constantes, porém a cobertura caiu, necessário intensificar os testes.

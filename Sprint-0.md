@@ -18,4 +18,6 @@ Houve excesso de trabalho, reduzir o número de pontos.
 ## Métricas
 [[imgs/metrica_sprint_0.png]]
 
-Melhorar métricas, aplicando boas práticas
+[[imgs/s0.jpg]]
+
+Melhorar métricas, aplicando boas práticas, aumentar cobertura de código.

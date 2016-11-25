@@ -18,4 +18,6 @@ As histórias não finalizadas na sprint 1, estavam a ponto de serem finalizadas
 ## Métricas
 [[imgs/metrica_sprint_2.png]]
 
-Como não houve merge, as métricas se mantiveram.
+[[imgs/s2.jpg]]
+
+Métricas estáveis, porém necessário melhorar, testes unitários aumentaram, porém ainda é necessário maior quantidade de cobertura.
