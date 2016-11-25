@@ -60,4 +60,7 @@
 
 [EVM](https://docs.google.com/spreadsheets/d/1s6ChVd4ED6CB6sxbzhhJTSXgDbQDM66XG72UVeIKO4A/edit?usp=sharing) <br>
 
+
+[Postmortem](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Postmortem)<br>
+
 ---
