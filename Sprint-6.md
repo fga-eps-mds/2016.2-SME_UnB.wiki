@@ -16,7 +16,7 @@ Sprint 6
 Finalização do projeto com sucesso, todos os pontos propostos foram entregues, mantendo o velocity esperado.
 
 ## Métricas
-[[imgs/metrica_sprint_6.png]]
+[[imgs/metrica_sprint_6.jpg]]
 
 [[imgs/s0.jpg]]
 
