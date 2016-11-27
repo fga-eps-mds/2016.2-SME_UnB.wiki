@@ -41,8 +41,8 @@
 
 ---
 # Release 2
-[Apresentação](https://docs.google.com/presentation/d/1oNpjOODFqPkuy6W_iVCURAmE1ZBDeuNkRpV7PPb43gY/edit?usp=sharing)
-[Vídeo](https://www.dropbox.com/s/4omilfpqf8lvhzp/SME-%20Video.mp4?dl=0)
+[Apresentação](https://docs.google.com/presentation/d/1oNpjOODFqPkuy6W_iVCURAmE1ZBDeuNkRpV7PPb43gY/edit?usp=sharing) <br>
+[Vídeo](https://www.dropbox.com/s/4omilfpqf8lvhzp/SME-%20Video.mp4?dl=0) <br>
 
 [Planejamento da Release](https://github.com/fga-gpp-mds/2016.2-SME_UnB/wiki/Planejamento-da-Release) <br>
 
